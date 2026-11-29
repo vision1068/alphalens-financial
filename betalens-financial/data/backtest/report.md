@@ -1,6 +1,6 @@
 # BetaLens back-test
 
-3203 company-month observations, 627 with enough data for a signal, from 2022-09-30 to 2026-08-31. Look-back setting: 3 year(s).
+3202 company-month observations, 627 with enough data for a signal, from 2022-09-30 to 2026-08-31. Look-back setting: 3 year(s).
 
 Read this as indicative, not proof. Only today's KSE-100 members are tested, the window is a few years, and monthly samples overlap. Share returns here exclude dividends while the KSE-100 is a total-return index, so out-performance is understated by roughly each share's dividend yield.
 
@@ -15,7 +15,7 @@ Read this as indicative, not proof. Only today's KSE-100 members are tested, the
 | HOLD | 308 | 4.02 | -1.54 | 35.4 | 47.4 |
 | SELL | 192 | 5.49 | -2.23 | 38.5 | 53.1 |
 | STRONG_SELL | 57 | 9.51 | -0.52 | 40.4 | 52.6 |
-| INSUFFICIENT_DATA | 2576 | 10.9 | -0.94 | 36.8 | 60.7 |
+| INSUFFICIENT_DATA | 2575 | 10.91 | -0.94 | 36.8 | 60.7 |
 
 ### By score rank each month (Q1 = top fifth)
 
@@ -61,7 +61,7 @@ Overall score rank correlation with later out-performance: 0.145 (positive in 70
 | HOLD | 192 | 17.66 | 1.24 | 34.4 | 60.9 |
 | SELL | 151 | 12.87 | -7.45 | 33.1 | 57.6 |
 | STRONG_SELL | 45 | 16.52 | -4.43 | 37.8 | 53.3 |
-| INSUFFICIENT_DATA | 2499 | 26.26 | -0.75 | 35.6 | 69.6 |
+| INSUFFICIENT_DATA | 2498 | 26.28 | -0.74 | 35.6 | 69.6 |
 
 ### By score rank each month (Q1 = top fifth)
 
@@ -91,7 +91,7 @@ Overall score rank correlation with later out-performance: 0.237 (positive in 65
 |---|---|---|---|
 | valuation | 0.078 | 38 | 73.7 |
 | revenue_growth | 0.017 | 26 | 57.7 |
-| price_trend | -0.013 | 44 | 38.6 |
+| price_trend | -0.014 | 44 | 38.6 |
 | profitability | -0.023 | 38 | 44.7 |
 | earnings_growth | -0.031 | 26 | 42.3 |
 | dividend | -0.047 | 6 | 33.3 |
