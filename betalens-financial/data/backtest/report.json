@@ -1,6 +1,6 @@
 {
- "observations": 3202,
- "with_signal": 627,
+ "observations": 2786,
+ "with_signal": 585,
  "first_month": "2022-09-30",
  "last_month": "2026-08-31",
  "horizons": {
@@ -14,18 +14,18 @@
      "positive_pct": 46.2
     },
     "BUY": {
-     "n": 30,
-     "avg_return_pct": 3.74,
-     "avg_excess_pct": 0.82,
-     "beat_index_pct": 53.3,
-     "positive_pct": 50.0
+     "n": 23,
+     "avg_return_pct": 5.25,
+     "avg_excess_pct": -0.18,
+     "beat_index_pct": 43.5,
+     "positive_pct": 52.2
     },
     "HOLD": {
-     "n": 308,
-     "avg_return_pct": 4.02,
-     "avg_excess_pct": -1.54,
-     "beat_index_pct": 35.4,
-     "positive_pct": 47.4
+     "n": 285,
+     "avg_return_pct": 3.18,
+     "avg_excess_pct": -1.96,
+     "beat_index_pct": 36.1,
+     "positive_pct": 46.7
     },
     "SELL": {
      "n": 192,
@@ -35,128 +35,128 @@
      "positive_pct": 53.1
     },
     "STRONG_SELL": {
-     "n": 57,
-     "avg_return_pct": 9.51,
-     "avg_excess_pct": -0.52,
-     "beat_index_pct": 40.4,
-     "positive_pct": 52.6
+     "n": 45,
+     "avg_return_pct": 12.2,
+     "avg_excess_pct": 0.04,
+     "beat_index_pct": 40.0,
+     "positive_pct": 53.3
     },
     "INSUFFICIENT_DATA": {
-     "n": 2575,
-     "avg_return_pct": 10.91,
-     "avg_excess_pct": -0.94,
-     "beat_index_pct": 36.8,
-     "positive_pct": 60.7
+     "n": 2201,
+     "avg_return_pct": 11.76,
+     "avg_excess_pct": 0.13,
+     "beat_index_pct": 38.3,
+     "positive_pct": 61.1
     }
    },
    "by_quintile": {
     "Q1": {
-     "n": 153,
-     "avg_return_pct": 6.62,
-     "avg_excess_pct": -0.57,
-     "beat_index_pct": 43.1,
-     "positive_pct": 51.0
+     "n": 147,
+     "avg_return_pct": 6.3,
+     "avg_excess_pct": -1.04,
+     "beat_index_pct": 39.5,
+     "positive_pct": 48.3
     },
     "Q2": {
-     "n": 126,
-     "avg_return_pct": 5.05,
-     "avg_excess_pct": -1.42,
-     "beat_index_pct": 34.9,
-     "positive_pct": 51.6
+     "n": 106,
+     "avg_return_pct": 4.55,
+     "avg_excess_pct": -1.17,
+     "beat_index_pct": 38.7,
+     "positive_pct": 53.8
     },
     "Q3": {
-     "n": 115,
-     "avg_return_pct": 3.94,
-     "avg_excess_pct": -2.21,
-     "beat_index_pct": 34.8,
-     "positive_pct": 43.5
+     "n": 123,
+     "avg_return_pct": 4.98,
+     "avg_excess_pct": -2.48,
+     "beat_index_pct": 35.8,
+     "positive_pct": 46.3
     },
     "Q4": {
-     "n": 126,
-     "avg_return_pct": 3.38,
-     "avg_excess_pct": -3.07,
-     "beat_index_pct": 34.9,
-     "positive_pct": 50.8
+     "n": 106,
+     "avg_return_pct": 1.41,
+     "avg_excess_pct": -4.29,
+     "beat_index_pct": 34.0,
+     "positive_pct": 50.0
     },
     "Q5": {
-     "n": 106,
-     "avg_return_pct": 5.23,
-     "avg_excess_pct": -0.68,
-     "beat_index_pct": 43.4,
-     "positive_pct": 50.9
+     "n": 102,
+     "avg_return_pct": 5.81,
+     "avg_excess_pct": -0.25,
+     "beat_index_pct": 43.1,
+     "positive_pct": 50.0
     }
    },
    "by_suggested_signal": {
     "STRONG_BUY": {
-     "n": 63,
-     "avg_return_pct": 3.76,
-     "avg_excess_pct": -0.81,
-     "beat_index_pct": 47.6,
-     "positive_pct": 47.6
+     "n": 58,
+     "avg_return_pct": 4.08,
+     "avg_excess_pct": -1.21,
+     "beat_index_pct": 46.6,
+     "positive_pct": 48.3
     },
     "BUY": {
-     "n": 127,
-     "avg_return_pct": 2.21,
-     "avg_excess_pct": -1.69,
-     "beat_index_pct": 38.6,
-     "positive_pct": 48.0
+     "n": 116,
+     "avg_return_pct": 2.39,
+     "avg_excess_pct": -1.81,
+     "beat_index_pct": 37.1,
+     "positive_pct": 46.6
     },
     "HOLD": {
-     "n": 246,
-     "avg_return_pct": 5.0,
-     "avg_excess_pct": -1.94,
-     "beat_index_pct": 33.7,
-     "positive_pct": 47.6
+     "n": 232,
+     "avg_return_pct": 3.91,
+     "avg_excess_pct": -2.49,
+     "beat_index_pct": 34.5,
+     "positive_pct": 47.4
     },
     "SELL": {
-     "n": 130,
-     "avg_return_pct": 6.02,
-     "avg_excess_pct": -1.48,
+     "n": 123,
+     "avg_return_pct": 6.1,
+     "avg_excess_pct": -1.19,
      "beat_index_pct": 41.5,
-     "positive_pct": 54.6
+     "positive_pct": 55.3
     },
     "STRONG_SELL": {
-     "n": 60,
-     "avg_return_pct": 9.22,
-     "avg_excess_pct": -0.68,
+     "n": 55,
+     "avg_return_pct": 10.76,
+     "avg_excess_pct": -1.01,
      "beat_index_pct": 40.0,
-     "positive_pct": 53.3
+     "positive_pct": 52.7
     }
    },
    "factor_ic": {
     "dividend": {
-     "mean_ic": 0.046,
-     "months": 10,
-     "months_positive_pct": 60.0
+     "mean_ic": -0.005,
+     "months": 9,
+     "months_positive_pct": 55.6
     },
     "earnings_growth": {
-     "mean_ic": -0.005,
+     "mean_ic": -0.012,
      "months": 30,
-     "months_positive_pct": 43.3
+     "months_positive_pct": 40.0
     },
     "price_trend": {
-     "mean_ic": 0.015,
+     "mean_ic": 0.024,
      "months": 48,
-     "months_positive_pct": 43.8
+     "months_positive_pct": 50.0
     },
     "profitability": {
-     "mean_ic": -0.023,
+     "mean_ic": -0.006,
      "months": 42,
-     "months_positive_pct": 45.2
+     "months_positive_pct": 50.0
     },
     "revenue_growth": {
-     "mean_ic": 0.023,
+     "mean_ic": 0.005,
      "months": 30,
-     "months_positive_pct": 60.0
+     "months_positive_pct": 50.0
     },
     "valuation": {
-     "mean_ic": 0.061,
+     "mean_ic": 0.087,
      "months": 42,
-     "months_positive_pct": 71.4
+     "months_positive_pct": 73.8
     }
    },
    "score_ic": {
-    "mean_ic": 0.145,
+    "mean_ic": 0.151,
     "months": 30,
     "months_positive_pct": 70.0
    }
@@ -171,17 +171,17 @@
      "positive_pct": 67.9
     },
     "BUY": {
-     "n": 16,
-     "avg_return_pct": 3.28,
-     "avg_excess_pct": -2.46,
-     "beat_index_pct": 43.8,
-     "positive_pct": 62.5
+     "n": 12,
+     "avg_return_pct": 1.76,
+     "avg_excess_pct": -5.22,
+     "beat_index_pct": 33.3,
+     "positive_pct": 50.0
     },
     "HOLD": {
-     "n": 192,
-     "avg_return_pct": 17.66,
-     "avg_excess_pct": 1.24,
-     "beat_index_pct": 34.4,
+     "n": 174,
+     "avg_return_pct": 15.87,
+     "avg_excess_pct": 0.11,
+     "beat_index_pct": 33.9,
      "positive_pct": 60.9
     },
     "SELL": {
@@ -192,186 +192,186 @@
      "positive_pct": 57.6
     },
     "STRONG_SELL": {
-     "n": 45,
-     "avg_return_pct": 16.52,
-     "avg_excess_pct": -4.43,
+     "n": 37,
+     "avg_return_pct": 20.32,
+     "avg_excess_pct": -4.69,
      "beat_index_pct": 37.8,
-     "positive_pct": 53.3
+     "positive_pct": 56.8
     },
     "INSUFFICIENT_DATA": {
-     "n": 2498,
-     "avg_return_pct": 26.28,
-     "avg_excess_pct": -0.74,
-     "beat_index_pct": 35.6,
-     "positive_pct": 69.6
+     "n": 2148,
+     "avg_return_pct": 28.07,
+     "avg_excess_pct": 1.44,
+     "beat_index_pct": 37.9,
+     "positive_pct": 70.3
     }
    },
    "by_quintile": {
     "Q1": {
-     "n": 112,
-     "avg_return_pct": 21.99,
-     "avg_excess_pct": 2.25,
-     "beat_index_pct": 43.8,
-     "positive_pct": 67.0
+     "n": 110,
+     "avg_return_pct": 22.16,
+     "avg_excess_pct": 2.21,
+     "beat_index_pct": 42.7,
+     "positive_pct": 65.5
     },
     "Q2": {
-     "n": 87,
-     "avg_return_pct": 18.97,
-     "avg_excess_pct": 1.53,
-     "beat_index_pct": 32.2,
-     "positive_pct": 64.4
+     "n": 69,
+     "avg_return_pct": 16.05,
+     "avg_excess_pct": -0.47,
+     "beat_index_pct": 30.4,
+     "positive_pct": 65.2
     },
     "Q3": {
-     "n": 77,
-     "avg_return_pct": 9.93,
-     "avg_excess_pct": -6.46,
-     "beat_index_pct": 29.9,
-     "positive_pct": 53.2
+     "n": 87,
+     "avg_return_pct": 10.11,
+     "avg_excess_pct": -8.41,
+     "beat_index_pct": 28.7,
+     "positive_pct": 55.2
     },
     "Q4": {
-     "n": 87,
-     "avg_return_pct": 8.6,
-     "avg_excess_pct": -8.86,
-     "beat_index_pct": 29.9,
-     "positive_pct": 56.3
+     "n": 69,
+     "avg_return_pct": 7.98,
+     "avg_excess_pct": -8.57,
+     "beat_index_pct": 30.4,
+     "positive_pct": 55.1
     },
     "Q5": {
-     "n": 69,
-     "avg_return_pct": 13.64,
-     "avg_excess_pct": -3.19,
-     "beat_index_pct": 42.0,
-     "positive_pct": 52.2
+     "n": 67,
+     "avg_return_pct": 14.01,
+     "avg_excess_pct": -3.08,
+     "beat_index_pct": 41.8,
+     "positive_pct": 53.7
     }
    },
    "by_suggested_signal": {
     "STRONG_BUY": {
-     "n": 38,
+     "n": 37,
      "avg_return_pct": 12.17,
-     "avg_excess_pct": -0.47,
-     "beat_index_pct": 50.0,
-     "positive_pct": 65.8
+     "avg_excess_pct": -0.75,
+     "beat_index_pct": 48.6,
+     "positive_pct": 64.9
     },
     "BUY": {
-     "n": 70,
-     "avg_return_pct": 10.55,
-     "avg_excess_pct": -2.48,
-     "beat_index_pct": 31.4,
-     "positive_pct": 58.6
-    },
-    "HOLD": {
-     "n": 172,
-     "avg_return_pct": 20.17,
-     "avg_excess_pct": 1.45,
-     "beat_index_pct": 36.0,
-     "positive_pct": 62.2
-    },
-    "SELL": {
-     "n": 105,
-     "avg_return_pct": 11.12,
-     "avg_excess_pct": -8.92,
-     "beat_index_pct": 33.3,
+     "n": 63,
+     "avg_return_pct": 11.68,
+     "avg_excess_pct": -2.38,
+     "beat_index_pct": 30.2,
      "positive_pct": 57.1
     },
+    "HOLD": {
+     "n": 158,
+     "avg_return_pct": 17.86,
+     "avg_excess_pct": -0.04,
+     "beat_index_pct": 35.4,
+     "positive_pct": 62.0
+    },
+    "SELL": {
+     "n": 98,
+     "avg_return_pct": 10.39,
+     "avg_excess_pct": -9.2,
+     "beat_index_pct": 32.7,
+     "positive_pct": 58.2
+    },
     "STRONG_SELL": {
-     "n": 47,
-     "avg_return_pct": 15.52,
-     "avg_excess_pct": -4.78,
-     "beat_index_pct": 36.2,
-     "positive_pct": 51.1
+     "n": 46,
+     "avg_return_pct": 19.3,
+     "avg_excess_pct": -5.09,
+     "beat_index_pct": 37.0,
+     "positive_pct": 52.2
     }
    },
    "factor_ic": {
     "dividend": {
-     "mean_ic": -0.047,
-     "months": 6,
-     "months_positive_pct": 33.3
+     "mean_ic": -0.113,
+     "months": 5,
+     "months_positive_pct": 0.0
     },
     "earnings_growth": {
-     "mean_ic": -0.031,
+     "mean_ic": -0.037,
      "months": 26,
      "months_positive_pct": 42.3
     },
     "price_trend": {
-     "mean_ic": -0.014,
+     "mean_ic": -0.012,
      "months": 44,
-     "months_positive_pct": 38.6
+     "months_positive_pct": 43.2
     },
     "profitability": {
-     "mean_ic": -0.023,
+     "mean_ic": -0.007,
      "months": 38,
-     "months_positive_pct": 44.7
+     "months_positive_pct": 42.1
     },
     "revenue_growth": {
-     "mean_ic": 0.017,
+     "mean_ic": 0.011,
      "months": 26,
-     "months_positive_pct": 57.7
+     "months_positive_pct": 61.5
     },
     "valuation": {
-     "mean_ic": 0.078,
+     "mean_ic": 0.117,
      "months": 38,
-     "months_positive_pct": 73.7
+     "months_positive_pct": 76.3
     }
    },
    "score_ic": {
-    "mean_ic": 0.237,
+    "mean_ic": 0.248,
     "months": 26,
-    "months_positive_pct": 65.4
+    "months_positive_pct": 61.5
    }
   }
  },
  "suggested_thresholds": {
-  "strong_buy": 78,
+  "strong_buy": 77,
   "buy": 65,
   "hold": 42,
-  "sell": 26
+  "sell": 27
  },
  "weightings": {
   "current": {
    "3m": {
-    "top_fifth_excess_pct": 0.1,
-    "bottom_fifth_excess_pct": -0.67,
-    "spread_pct": 0.77,
-    "top_fifth_beat_index_pct": 43.5,
-    "mean_ic": 0.145
+    "top_fifth_excess_pct": -0.23,
+    "bottom_fifth_excess_pct": -0.3,
+    "spread_pct": 0.07,
+    "top_fifth_beat_index_pct": 40.8,
+    "mean_ic": 0.151
    },
    "6m": {
-    "top_fifth_excess_pct": 3.5,
-    "bottom_fifth_excess_pct": -0.84,
-    "spread_pct": 4.34,
-    "top_fifth_beat_index_pct": 44.8,
-    "mean_ic": 0.237
+    "top_fifth_excess_pct": 3.08,
+    "bottom_fifth_excess_pct": -0.7,
+    "spread_pct": 3.78,
+    "top_fifth_beat_index_pct": 42.4,
+    "mean_ic": 0.248
    }
   },
   "original": {
    "3m": {
-    "top_fifth_excess_pct": -0.66,
-    "bottom_fifth_excess_pct": -0.04,
-    "spread_pct": -0.62,
-    "top_fifth_beat_index_pct": 42.7,
-    "mean_ic": 0.091
+    "top_fifth_excess_pct": -0.77,
+    "bottom_fifth_excess_pct": 0.8,
+    "spread_pct": -1.57,
+    "top_fifth_beat_index_pct": 40.0,
+    "mean_ic": 0.101
    },
    "6m": {
-    "top_fifth_excess_pct": 1.84,
-    "bottom_fifth_excess_pct": -0.59,
-    "spread_pct": 2.43,
-    "top_fifth_beat_index_pct": 43.7,
-    "mean_ic": 0.202
+    "top_fifth_excess_pct": 1.24,
+    "bottom_fifth_excess_pct": 0.71,
+    "spread_pct": 0.53,
+    "top_fifth_beat_index_pct": 40.0,
+    "mean_ic": 0.211
    }
   },
   "equal": {
    "3m": {
-    "top_fifth_excess_pct": -0.77,
-    "bottom_fifth_excess_pct": -0.33,
-    "spread_pct": -0.44,
-    "top_fifth_beat_index_pct": 41.9,
-    "mean_ic": 0.08
+    "top_fifth_excess_pct": -1.05,
+    "bottom_fifth_excess_pct": 0.61,
+    "spread_pct": -1.66,
+    "top_fifth_beat_index_pct": 40.0,
+    "mean_ic": 0.095
    },
    "6m": {
-    "top_fifth_excess_pct": 1.58,
-    "bottom_fifth_excess_pct": -0.09,
-    "spread_pct": 1.67,
-    "top_fifth_beat_index_pct": 42.5,
-    "mean_ic": 0.168
+    "top_fifth_excess_pct": 1.2,
+    "bottom_fifth_excess_pct": 1.27,
+    "spread_pct": -0.07,
+    "top_fifth_beat_index_pct": 40.0,
+    "mean_ic": 0.191
    }
   }
  }
