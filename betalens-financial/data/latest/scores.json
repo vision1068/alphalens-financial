@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T15:59:17+00:00",
+  "generated_at": "2026-12-01T04:40:36+00:00",
   "period_years": 3,
-  "companies": 68,
+  "companies": 59,
   "errors": {},
   "universe": "Shariah-compliant (KMIALLSHR) members of KSE100, plus Shariah-compliant companies with a cash dividend closing within 30 days",
   "shariah_only": true
@@ -103,13 +103,13 @@
    ],
    "name": "Sazgar Engineering Works Limited",
    "sector": "AUTOMOBILE ASSEMBLER",
-   "price": 1421.16,
+   "price": 1420.0,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "GHNI",
-   "score": 85.7,
+   "score": 85.5,
    "coverage_pct": 62.0,
    "signal": "BUY",
    "factors": [
@@ -171,10 +171,10 @@
     },
     {
      "name": "valuation",
-     "score": 81.0,
+     "score": 80.4,
      "weight": 20,
      "reasons": [
-      "P/E 6.4",
+      "P/E 6.5",
       "0.84x the sector median P/E of 7.7"
      ]
     },
@@ -200,7 +200,7 @@
    "red_flags": [],
    "name": "Ghandhara Industries Limited",
    "sector": "AUTOMOBILE ASSEMBLER",
-   "price": 1198.99,
+   "price": 1208.0,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -297,7 +297,7 @@
    "red_flags": [],
    "name": "Fauji Fertilizer Company Limited",
    "sector": "FERTILIZER",
-   "price": 575.19,
+   "price": 575.5,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -333,11 +333,11 @@
     },
     {
      "name": "valuation",
-     "score": 71.7,
+     "score": 71.9,
      "weight": 20,
      "reasons": [
-      "P/E 6.4",
-      "0.97x the sector median P/E of 6.7"
+      "P/E 6.5",
+      "0.96x the sector median P/E of 6.7"
      ]
     },
     {
@@ -386,7 +386,106 @@
    "red_flags": [],
    "name": "Faysal Bank Limited",
    "sector": "COMMERCIAL BANKS",
-   "price": 92.75,
+   "price": 93.0,
+   "face_value": 10.0,
+   "in_base_index": true
+  },
+  {
+   "symbol": "APL",
+   "score": 78.9,
+   "coverage_pct": 62.0,
+   "signal": "BUY",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 45.0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 4.0% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 71.9,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 10.8% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 85.5,
+     "weight": 6,
+     "reasons": [
+      "Net margin 3.18% vs 2.63% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs cash flow statement data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": null,
+     "weight": 8,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": null,
+     "weight": 6,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 89.6,
+     "weight": 20,
+     "reasons": [
+      "P/E 3.6",
+      "0.72x the sector median P/E of 5.0"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 100.0,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 10.4%",
+      "Paid a cash dividend in 3 of the last 3 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 78.5,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "-2.2 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [
+    "Unusually low P/E or high dividend yield: check for a recent bonus issue, share split or one-off profit before relying on this score"
+   ],
+   "name": "Attock Petroleum Limited",
+   "sector": "OIL & GAS MARKETING COMPANIES",
+   "price": 570.93,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -424,7 +523,7 @@
      "weight": 20,
      "reasons": [
       "P/E 4.2",
-      "0.27x the sector median P/E of 15.4"
+      "0.28x the sector median P/E of 14.9"
      ]
     },
     {
@@ -457,7 +556,7 @@
    "red_flags": [],
    "name": "First Habib Modaraba",
    "sector": "MODARABAS",
-   "price": 29.0,
+   "price": 29.24,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -525,10 +624,10 @@
     },
     {
      "name": "valuation",
-     "score": 71.0,
+     "score": 71.1,
      "weight": 20,
      "reasons": [
-      "P/E 10.7",
+      "P/E 10.6",
       "0.87x the sector median P/E of 12.2"
      ]
     },
@@ -554,110 +653,13 @@
    "red_flags": [],
    "name": "Abbott Laboratories (Pakistan) Limited",
    "sector": "PHARMACEUTICALS",
-   "price": 1011.7,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "JDWS",
-   "score": 77.9,
-   "coverage_pct": 62.0,
-   "signal": "BUY",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 92.3,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 24.9% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 78.6,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 18.9% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 66.7,
-     "weight": 6,
-     "reasons": [
-      "Net margin 5.59% vs 6.71% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 97.4,
-     "weight": 20,
-     "reasons": [
-      "P/E 5.2",
-      "0.55x the sector median P/E of 9.6"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 43.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.5%",
-      "Paid a cash dividend in 3 of the last 3 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 52.5,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "+3.8 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "JDW Sugar Mills Limited",
-   "sector": "SUGAR & ALLIED INDUSTRIES",
-   "price": 913.82,
+   "price": 1009.0,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "GAL",
-   "score": 77.5,
+   "score": 77.4,
    "coverage_pct": 62.0,
    "signal": "BUY",
    "factors": [
@@ -720,10 +722,10 @@
     },
     {
      "name": "valuation",
-     "score": 66.8,
+     "score": 66.4,
      "weight": 20,
      "reasons": [
-      "P/E 7.7",
+      "P/E 7.8",
       "1.01x the sector median P/E of 7.7"
      ]
     },
@@ -749,13 +751,13 @@
    "red_flags": [],
    "name": "Ghandhara Automobiles Limited",
    "sector": "AUTOMOBILE ASSEMBLER",
-   "price": 528.93,
+   "price": 531.99,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "FCCL",
-   "score": 76.9,
+   "score": 77.1,
    "coverage_pct": 62.0,
    "signal": "BUY",
    "factors": [
@@ -817,11 +819,11 @@
     },
     {
      "name": "valuation",
-     "score": 72.6,
+     "score": 73.1,
      "weight": 20,
      "reasons": [
       "P/E 8.2",
-      "0.91x the sector median P/E of 9.0"
+      "0.90x the sector median P/E of 9.1"
      ]
     },
     {
@@ -846,7 +848,7 @@
    "red_flags": [],
    "name": "Fauji Cement Company Limited",
    "sector": "CEMENT",
-   "price": 59.63,
+   "price": 59.8,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -854,7 +856,7 @@
    "symbol": "GLAXO",
    "score": 76.0,
    "coverage_pct": 62.0,
-   "signal": "BUY",
+   "signal": "HOLD",
    "factors": [
     {
      "name": "revenue_growth",
@@ -914,11 +916,11 @@
     },
     {
      "name": "valuation",
-     "score": 78.4,
+     "score": 78.3,
      "weight": 20,
      "reasons": [
       "P/E 9.6",
-      "0.78x the sector median P/E of 12.2"
+      "0.79x the sector median P/E of 12.2"
      ]
     },
     {
@@ -943,7 +945,7 @@
    "red_flags": [],
    "name": "GlaxoSmithKline Pakistan Limited",
    "sector": "PHARMACEUTICALS",
-   "price": 331.43,
+   "price": 331.4,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -1011,7 +1013,7 @@
     },
     {
      "name": "valuation",
-     "score": 91.4,
+     "score": 91.2,
      "weight": 20,
      "reasons": [
       "P/E 5.2",
@@ -1040,7 +1042,7 @@
    "red_flags": [],
    "name": "Honda Atlas Cars (Pakistan) Limited",
    "sector": "AUTOMOBILE ASSEMBLER",
-   "price": 204.08,
+   "price": 205.01,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -1205,7 +1207,7 @@
     },
     {
      "name": "valuation",
-     "score": 69.8,
+     "score": 69.9,
      "weight": 20,
      "reasons": [
       "P/E 7.0",
@@ -1234,7 +1236,7 @@
    "red_flags": [],
    "name": "Tariq Glass Industries Limited",
    "sector": "GLASS & CERAMICS",
-   "price": 187.37,
+   "price": 187.02,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -1302,7 +1304,7 @@
     },
     {
      "name": "valuation",
-     "score": 55.9,
+     "score": 55.8,
      "weight": 20,
      "reasons": [
       "P/E 11.9",
@@ -1331,13 +1333,13 @@
    "red_flags": [],
    "name": "Engro Fertilizers Limited",
    "sector": "FERTILIZER",
-   "price": 219.58,
+   "price": 220.01,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "AIRLINK",
-   "score": 73.5,
+   "score": 73.6,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -1399,11 +1401,11 @@
     },
     {
      "name": "valuation",
-     "score": 81.4,
+     "score": 81.8,
      "weight": 20,
      "reasons": [
       "P/E 8.8",
-      "0.75x the sector median P/E of 11.7"
+      "0.74x the sector median P/E of 11.8"
      ]
     },
     {
@@ -1428,7 +1430,7 @@
    "red_flags": [],
    "name": "Air Link Communication Limited",
    "sector": "TECHNOLOGY & COMMUNICATION",
-   "price": 110.08,
+   "price": 109.51,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -1496,10 +1498,10 @@
     },
     {
      "name": "valuation",
-     "score": 94.6,
+     "score": 94.5,
      "weight": 20,
      "reasons": [
-      "P/E 7.0",
+      "P/E 7.1",
       "0.54x the sector median P/E of 13.1"
      ]
     },
@@ -1525,13 +1527,13 @@
    "red_flags": [],
    "name": "International Steels Limited",
    "sector": "ENGINEERING",
-   "price": 85.01,
+   "price": 85.45,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "IMAGE",
-   "score": 72.2,
+   "score": 72.0,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -1593,11 +1595,11 @@
     },
     {
      "name": "valuation",
-     "score": 72.6,
+     "score": 72.1,
      "weight": 20,
      "reasons": [
-      "P/E 9.2",
-      "0.88x the sector median P/E of 10.5"
+      "P/E 9.3",
+      "0.89x the sector median P/E of 10.5"
      ]
     },
     {
@@ -1622,7 +1624,7 @@
    "red_flags": [],
    "name": "Image Pakistan Limited",
    "sector": "APPAREL",
-   "price": 21.8,
+   "price": 21.94,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -1658,7 +1660,7 @@
     },
     {
      "name": "valuation",
-     "score": 36.6,
+     "score": 36.8,
      "weight": 20,
      "reasons": [
       "P/E 10.3",
@@ -1711,112 +1713,13 @@
    "red_flags": [],
    "name": "Meezan Bank Limited",
    "sector": "COMMERCIAL BANKS",
-   "price": 547.6,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "GADT",
-   "score": 70.4,
-   "coverage_pct": 62.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 58.6,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 9.4% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 48.1,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -7.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 55.5,
-     "weight": 6,
-     "reasons": [
-      "Net margin 3.46% vs 5.68% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 100.0,
-     "weight": 20,
-     "reasons": [
-      "P/E 2.6",
-      "0.37x the sector median P/E of 7.0"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 54.8,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 1.7%",
-      "Paid a cash dividend in 1 of the last 1 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 65.8,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "-21.3 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [
-    "Unusually low P/E or high dividend yield: check for a recent bonus issue, share split or one-off profit before relying on this score"
-   ],
-   "name": "Gadoon Textile Mills Limited",
-   "sector": "TEXTILE SPINNING",
-   "price": 296.58,
+   "price": 548.5,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "SSOM",
-   "score": 70.4,
+   "score": 70.3,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -1879,7 +1782,7 @@
     },
     {
      "name": "valuation",
-     "score": 71.2,
+     "score": 71.0,
      "weight": 20,
      "reasons": [
       "P/E 5.5",
@@ -1908,13 +1811,13 @@
    "red_flags": [],
    "name": "S.S.Oil Mills Limited",
    "sector": "VANASPATI & ALLIED INDUSTRIES",
-   "price": 416.17,
+   "price": 422.0,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "SHFA",
-   "score": 69.7,
+   "score": 69.6,
    "coverage_pct": 54.0,
    "signal": "INSUFFICIENT_DATA",
    "factors": [
@@ -1976,10 +1879,10 @@
     },
     {
      "name": "valuation",
-     "score": 87.3,
+     "score": 87.0,
      "weight": 20,
      "reasons": [
-      "P/E 10.0",
+      "P/E 10.1",
       "0.58x the sector median P/E of 17.4"
      ]
     },
@@ -2005,13 +1908,13 @@
    "red_flags": [],
    "name": "Shifa International Hospitals Limited",
    "sector": "MISCELLANEOUS",
-   "price": 451.96,
+   "price": 454.99,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "HINOON",
-   "score": 69.0,
+   "score": 68.9,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -2073,11 +1976,11 @@
     },
     {
      "name": "valuation",
-     "score": 57.1,
+     "score": 56.7,
      "weight": 20,
      "reasons": [
       "P/E 12.7",
-      "1.03x the sector median P/E of 12.2"
+      "1.04x the sector median P/E of 12.2"
      ]
     },
     {
@@ -2102,110 +2005,13 @@
    "red_flags": [],
    "name": "Highnoon Laboratories Limited",
    "sector": "PHARMACEUTICALS",
-   "price": 982.24,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "HALEON",
-   "score": 68.8,
-   "coverage_pct": 62.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 75.4,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 16.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 100.0,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 169.6% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 100.0,
-     "weight": 6,
-     "reasons": [
-      "Net margin 14.78% vs 1.18% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 61.3,
-     "weight": 20,
-     "reasons": [
-      "P/E 12.0",
-      "0.98x the sector median P/E of 12.2"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 71.9,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 3.6%",
-      "Paid a cash dividend in 3 of the last 3 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 2.2,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-26.8 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Haleon Pakistan Limited",
-   "sector": "PHARMACEUTICALS",
-   "price": 669.09,
+   "price": 985.98,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "HUBC",
-   "score": 67.5,
+   "score": 67.4,
    "coverage_pct": 50.0,
    "signal": "INSUFFICIENT_DATA",
    "factors": [
@@ -2267,11 +2073,11 @@
     },
     {
      "name": "valuation",
-     "score": 66.0,
+     "score": 65.8,
      "weight": 20,
      "reasons": [
       "P/E 11.1",
-      "0.93x the sector median P/E of 11.8"
+      "0.94x the sector median P/E of 11.8"
      ]
     },
     {
@@ -2296,7 +2102,7 @@
    "red_flags": [],
    "name": "The Hub Power Company Limited",
    "sector": "POWER GENERATION & DISTRIBUTION",
-   "price": 210.53,
+   "price": 211.29,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -2393,7 +2199,7 @@
    "red_flags": [],
    "name": "Dolmen City REIT",
    "sector": "REAL ESTATE INVESTMENT TRUST",
-   "price": 38.93,
+   "price": 39.0,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -2462,7 +2268,7 @@
     },
     {
      "name": "valuation",
-     "score": 66.2,
+     "score": 66.1,
      "weight": 20,
      "reasons": [
       "P/E 2.6",
@@ -2492,110 +2298,13 @@
    ],
    "name": "Cnergyico PK  Limited",
    "sector": "REFINERY",
-   "price": 11.46,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "PIBTL",
-   "score": 64.5,
-   "coverage_pct": 62.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 87.7,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 21.8% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 64.7,
-     "weight": 8,
-     "reasons": [
-      "Turned from loss to profit",
-      "At least one loss-making year in the period"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 75.0,
-     "weight": 6,
-     "reasons": [
-      "Net margin 20.58% vs -23.76% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 97.3,
-     "weight": 20,
-     "reasons": [
-      "P/E 6.5",
-      "0.46x the sector median P/E of 14.0"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 5.3,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-22.0 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Pakistan International Bulk Terminal",
-   "sector": "TRANSPORT",
-   "price": 12.95,
+   "price": 11.51,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "DGKC",
-   "score": 64.3,
+   "score": 64.4,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -2658,11 +2367,11 @@
     },
     {
      "name": "valuation",
-     "score": 78.0,
+     "score": 78.4,
      "weight": 20,
      "reasons": [
-      "P/E 7.6",
-      "0.85x the sector median P/E of 9.0"
+      "P/E 7.7",
+      "0.84x the sector median P/E of 9.1"
      ]
     },
     {
@@ -2687,38 +2396,39 @@
    "red_flags": [],
    "name": "D.G. Khan Cement Company Limited",
    "sector": "CEMENT",
-   "price": 201.57,
+   "price": 202.44,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
-   "symbol": "COLG",
-   "score": 63.3,
+   "symbol": "PIBTL",
+   "score": 64.4,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
     {
      "name": "revenue_growth",
-     "score": 62.6,
+     "score": 87.7,
      "weight": 12,
      "reasons": [
-      "Sales grew 11.0% a year over 3 year(s)"
+      "Sales grew 21.8% a year over 3 year(s)"
      ]
     },
     {
      "name": "earnings_growth",
-     "score": 92.3,
+     "score": 64.7,
      "weight": 8,
      "reasons": [
-      "EPS grew 21.4% a year over 3 year(s)"
+      "Turned from loss to profit",
+      "At least one loss-making year in the period"
      ]
     },
     {
      "name": "profitability",
-     "score": 90.4,
+     "score": 75.0,
      "weight": 6,
      "reasons": [
-      "Net margin 14.88% vs 11.38% at the start of the period"
+      "Net margin 20.58% vs -23.76% at the start of the period"
      ]
     },
     {
@@ -2755,42 +2465,41 @@
     },
     {
      "name": "valuation",
-     "score": 40.5,
+     "score": 97.2,
      "weight": 20,
      "reasons": [
-      "P/E 15.6",
-      "1.25x the sector median P/E of 12.5"
+      "P/E 6.6",
+      "0.47x the sector median P/E of 14.1"
      ]
     },
     {
      "name": "dividend",
-     "score": 83.4,
+     "score": 0.0,
      "weight": 10,
      "reasons": [
-      "Dividend yield 5.8%",
-      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
+      "Dividend yield 0.0%"
      ]
     },
     {
      "name": "price_trend",
-     "score": 41.5,
+     "score": 5.3,
      "weight": 6,
      "reasons": [
-      "Price is above its 200-day average",
-      "-12.8 points vs KSE-100 over about a year"
+      "Price is below its 200-day average",
+      "-22.0 points vs KSE-100 over about a year"
      ]
     }
    ],
    "red_flags": [],
-   "name": "Colgate-Palmolive (Pakistan) Limited",
-   "sector": "FOOD & PERSONAL CARE PRODUCTS",
-   "price": 1222.94,
+   "name": "Pakistan International Bulk Terminal",
+   "sector": "TRANSPORT",
+   "price": 13.08,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "SRVI",
-   "score": 63.3,
+   "score": 63.2,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -2852,10 +2561,10 @@
     },
     {
      "name": "valuation",
-     "score": 72.0,
+     "score": 71.4,
      "weight": 20,
      "reasons": [
-      "P/E 6.3",
+      "P/E 6.4",
       "0.97x the sector median P/E of 6.5"
      ]
     },
@@ -2881,13 +2590,13 @@
    "red_flags": [],
    "name": "Service Industries Limited",
    "sector": "LEATHER & TANNERIES",
-   "price": 169.56,
+   "price": 171.89,
    "face_value": 1.0,
    "in_base_index": true
   },
   {
    "symbol": "OGDC",
-   "score": 62.9,
+   "score": 62.8,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -2949,10 +2658,10 @@
     },
     {
      "name": "valuation",
-     "score": 78.7,
+     "score": 78.6,
      "weight": 20,
      "reasons": [
-      "P/E 5.0",
+      "P/E 5.1",
       "0.90x the sector median P/E of 5.6"
      ]
     },
@@ -2978,7 +2687,7 @@
    "red_flags": [],
    "name": "Oil & Gas Development Company Limited",
    "sector": "OIL & GAS EXPLORATION COMPANIES",
-   "price": 307.86,
+   "price": 308.85,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -3074,13 +2783,13 @@
    "red_flags": [],
    "name": "Pak Elektron Limited",
    "sector": "CABLE & ELECTRICAL GOODS",
-   "price": 33.93,
+   "price": 33.95,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "CHCC",
-   "score": 61.9,
+   "score": 62.0,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -3142,11 +2851,11 @@
     },
     {
      "name": "valuation",
-     "score": 78.2,
+     "score": 78.6,
      "weight": 20,
      "reasons": [
       "P/E 7.6",
-      "0.84x the sector median P/E of 9.0"
+      "0.84x the sector median P/E of 9.1"
      ]
     },
     {
@@ -3171,13 +2880,110 @@
    "red_flags": [],
    "name": "Cherat Cement Company Limited",
    "sector": "CEMENT",
-   "price": 288.88,
+   "price": 289.9,
+   "face_value": 10.0,
+   "in_base_index": true
+  },
+  {
+   "symbol": "PIOC",
+   "score": 61.6,
+   "coverage_pct": 62.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 40.4,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 2.2% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 94.7,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 36.2% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 100.0,
+     "weight": 6,
+     "reasons": [
+      "Net margin 17.09% vs 7.22% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs cash flow statement data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": null,
+     "weight": 8,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": null,
+     "weight": 6,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 70.2,
+     "weight": 20,
+     "reasons": [
+      "P/E 8.5",
+      "0.94x the sector median P/E of 9.1"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 37.5,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 0.0%",
+      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 33.4,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "-24.9 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Pioneer Cement Limited",
+   "sector": "CEMENT",
+   "price": 282.0,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "POWER",
-   "score": 61.5,
+   "score": 61.6,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -3240,11 +3046,11 @@
     },
     {
      "name": "valuation",
-     "score": 82.7,
+     "score": 83.1,
      "weight": 20,
      "reasons": [
       "P/E 7.1",
-      "0.79x the sector median P/E of 9.0"
+      "0.78x the sector median P/E of 9.1"
      ]
     },
     {
@@ -3269,103 +3075,6 @@
    "name": "Power Cement Limited",
    "sector": "CEMENT",
    "price": 21.77,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "PIOC",
-   "score": 61.4,
-   "coverage_pct": 62.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 40.4,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 2.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 94.7,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 36.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 100.0,
-     "weight": 6,
-     "reasons": [
-      "Net margin 17.09% vs 7.22% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 69.5,
-     "weight": 20,
-     "reasons": [
-      "P/E 8.5",
-      "0.95x the sector median P/E of 9.0"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 37.5,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%",
-      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 33.4,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "-24.9 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Pioneer Cement Limited",
-   "sector": "CEMENT",
-   "price": 282.0,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -3433,10 +3142,10 @@
     },
     {
      "name": "valuation",
-     "score": 45.5,
+     "score": 45.4,
      "weight": 20,
      "reasons": [
-      "P/E 9.7",
+      "P/E 9.8",
       "1.31x the sector median P/E of 7.4"
      ]
     },
@@ -3462,106 +3171,7 @@
    "red_flags": [],
    "name": "Interloop Limited",
    "sector": "TEXTILE COMPOSITE",
-   "price": 101.37,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "SNGP",
-   "score": 59.7,
-   "coverage_pct": 62.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 4.8,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -8.6% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 73.5,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 11.9% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 100.0,
-     "weight": 6,
-     "reasons": [
-      "Net margin 1.33% vs 0.72% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 87.7,
-     "weight": 20,
-     "reasons": [
-      "P/E 3.8",
-      "0.76x the sector median P/E of 5.0"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 70.2,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 3.3%",
-      "Paid a cash dividend in 3 of the last 3 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 0.0,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-31.8 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [
-    "Unusually low P/E or high dividend yield: check for a recent bonus issue, share split or one-off profit before relying on this score"
-   ],
-   "name": "Sui Northern Gas Pipelines Limited",
-   "sector": "OIL & GAS MARKETING COMPANIES",
-   "price": 90.04,
+   "price": 101.9,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -3629,11 +3239,11 @@
     },
     {
      "name": "valuation",
-     "score": 13.8,
+     "score": 13.7,
      "weight": 20,
      "reasons": [
       "P/E 15.3",
-      "1.98x the sector median P/E of 7.7"
+      "1.99x the sector median P/E of 7.7"
      ]
     },
     {
@@ -3658,13 +3268,112 @@
    "red_flags": [],
    "name": "Millat Tractors Limited",
    "sector": "AUTOMOBILE ASSEMBLER",
-   "price": 298.57,
+   "price": 299.0,
    "face_value": 5.0,
    "in_base_index": true
   },
   {
+   "symbol": "SNGP",
+   "score": 59.6,
+   "coverage_pct": 62.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 4.8,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -8.6% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 73.5,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 11.9% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 100.0,
+     "weight": 6,
+     "reasons": [
+      "Net margin 1.33% vs 0.72% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs cash flow statement data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": null,
+     "weight": 8,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": null,
+     "weight": 6,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 87.4,
+     "weight": 20,
+     "reasons": [
+      "P/E 3.8",
+      "0.77x the sector median P/E of 5.0"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 70.2,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 3.3%",
+      "Paid a cash dividend in 3 of the last 3 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 0.0,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-31.8 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [
+    "Unusually low P/E or high dividend yield: check for a recent bonus issue, share split or one-off profit before relying on this score"
+   ],
+   "name": "Sui Northern Gas Pipelines Limited",
+   "sector": "OIL & GAS MARKETING COMPANIES",
+   "price": 90.34,
+   "face_value": 10.0,
+   "in_base_index": true
+  },
+  {
    "symbol": "FATIMA",
-   "score": 59.1,
+   "score": 59.4,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -3726,11 +3435,11 @@
     },
     {
      "name": "valuation",
-     "score": 50.1,
+     "score": 50.8,
      "weight": 20,
      "reasons": [
-      "P/E 12.8",
-      "1.15x the sector median P/E of 11.1"
+      "P/E 12.7",
+      "1.14x the sector median P/E of 11.1"
      ]
     },
     {
@@ -3755,13 +3464,13 @@
    "red_flags": [],
    "name": "Fatima Fertilizer Company Limited",
    "sector": "FERTILIZER",
-   "price": 147.1,
+   "price": 146.1,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "PSO",
-   "score": 58.8,
+   "score": 58.6,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -3823,11 +3532,11 @@
     },
     {
      "name": "valuation",
-     "score": 66.6,
+     "score": 66.0,
      "weight": 20,
      "reasons": [
       "P/E 5.4",
-      "1.08x the sector median P/E of 5.0"
+      "1.09x the sector median P/E of 5.0"
      ]
     },
     {
@@ -3852,13 +3561,13 @@
    "red_flags": [],
    "name": "Pakistan State Oil Company Limited",
    "sector": "OIL & GAS MARKETING COMPANIES",
-   "price": 358.51,
+   "price": 359.95,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "SEARL",
-   "score": 58.5,
+   "score": 58.6,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -3921,7 +3630,7 @@
     },
     {
      "name": "valuation",
-     "score": 59.6,
+     "score": 59.7,
      "weight": 20,
      "reasons": [
       "P/E 12.2",
@@ -3950,7 +3659,7 @@
    "red_flags": [],
    "name": "The Searle Company Limited",
    "sector": "PHARMACEUTICALS",
-   "price": 80.96,
+   "price": 80.76,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -4018,10 +3727,10 @@
     },
     {
      "name": "valuation",
-     "score": 69.0,
+     "score": 68.9,
      "weight": 20,
      "reasons": [
-      "P/E 5.7",
+      "P/E 5.8",
       "1.03x the sector median P/E of 5.6"
      ]
     },
@@ -4047,7 +3756,105 @@
    "red_flags": [],
    "name": "Pakistan Petroleum Limited",
    "sector": "OIL & GAS EXPLORATION COMPANIES",
-   "price": 218.65,
+   "price": 219.25,
+   "face_value": 10.0,
+   "in_base_index": true
+  },
+  {
+   "symbol": "NCPL",
+   "score": 56.8,
+   "coverage_pct": 62.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -19.7% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 34.5,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -14.4% a year over 3 year(s)",
+      "At least one loss-making year in the period"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 73.1,
+     "weight": 6,
+     "reasons": [
+      "Net margin 26.31% vs 21.71% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs cash flow statement data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": null,
+     "weight": 8,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": null,
+     "weight": 6,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 90.2,
+     "weight": 20,
+     "reasons": [
+      "P/E 7.3",
+      "0.62x the sector median P/E of 11.8"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 76.5,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 4.5%",
+      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 40.0,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "+75.4 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Nishat Chunian Power Limited",
+   "sector": "POWER GENERATION & DISTRIBUTION",
+   "price": 49.71,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -4115,7 +3922,7 @@
     },
     {
      "name": "valuation",
-     "score": 69.2,
+     "score": 69.0,
      "weight": 20,
      "reasons": [
       "P/E 2.5",
@@ -4146,7 +3953,7 @@
    ],
    "name": "Attock Refinery Limited",
    "sector": "REFINERY",
-   "price": 913.9,
+   "price": 916.99,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -4214,10 +4021,10 @@
     },
     {
      "name": "valuation",
-     "score": 34.3,
+     "score": 34.2,
      "weight": 20,
      "reasons": [
-      "P/E 9.2",
+      "P/E 9.3",
       "1.66x the sector median P/E of 5.6"
      ]
     },
@@ -4243,38 +4050,38 @@
    "red_flags": [],
    "name": "Mari Energies Limited",
    "sector": "OIL & GAS EXPLORATION COMPANIES",
-   "price": 718.14,
+   "price": 720.99,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
-   "symbol": "THCCL",
-   "score": 51.2,
+   "symbol": "NOVENTRA",
+   "score": 53.3,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
     {
      "name": "revenue_growth",
-     "score": 54.7,
+     "score": 10.8,
      "weight": 12,
      "reasons": [
-      "Sales grew 7.9% a year over 3 year(s)"
+      "Sales grew -6.9% a year over 3 year(s)"
      ]
     },
     {
      "name": "earnings_growth",
-     "score": 80.6,
+     "score": 24.0,
      "weight": 8,
      "reasons": [
-      "EPS grew 20.3% a year over 3 year(s)"
+      "EPS grew -52.0% a year over 3 year(s)"
      ]
     },
     {
      "name": "profitability",
-     "score": 100.0,
+     "score": 50.0,
      "weight": 6,
      "reasons": [
-      "Net margin 29.56% vs 4.60% at the start of the period"
+      "Net margin 1.38% vs 10.09% at the start of the period"
      ]
     },
     {
@@ -4311,42 +4118,43 @@
     },
     {
      "name": "valuation",
-     "score": 20.6,
+     "score": 81.4,
      "weight": 20,
      "reasons": [
-      "P/E 15.9",
-      "1.77x the sector median P/E of 9.0"
+      "P/E 7.4",
+      "0.80x the sector median P/E of 9.2"
      ]
     },
     {
      "name": "dividend",
-     "score": 45.4,
+     "score": 100.0,
      "weight": 10,
      "reasons": [
-      "Dividend yield 0.8%",
-      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
+      "Dividend yield 24.6%"
      ]
     },
     {
      "name": "price_trend",
-     "score": 67.9,
+     "score": 9.3,
      "weight": 6,
      "reasons": [
-      "Price is above its 200-day average",
-      "-18.1 points vs KSE-100 over about a year"
+      "Price is below its 200-day average",
+      "-16.0 points vs KSE-100 over about a year"
      ]
     }
    ],
-   "red_flags": [],
-   "name": "Thatta Cement Company Limited",
-   "sector": "CEMENT",
-   "price": 75.59,
-   "face_value": 2.0,
+   "red_flags": [
+    "Unusually low P/E or high dividend yield: check for a recent bonus issue, share split or one-off profit before relying on this score"
+   ],
+   "name": "Noventra Limited",
+   "sector": "CHEMICAL",
+   "price": 25.0,
+   "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "AGP",
-   "score": 50.5,
+   "score": 50.4,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -4408,7 +4216,7 @@
     },
     {
      "name": "valuation",
-     "score": 6.1,
+     "score": 5.8,
      "weight": 20,
      "reasons": [
       "P/E 24.2",
@@ -4437,304 +4245,13 @@
    "red_flags": [],
    "name": "AGP Limited",
    "sector": "PHARMACEUTICALS",
-   "price": 154.62,
+   "price": 154.85,
    "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "NESTLE",
-   "score": 50.5,
-   "coverage_pct": 62.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 52.5,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 7.0% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 62.6,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 4.6% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 71.8,
-     "weight": 6,
-     "reasons": [
-      "Net margin 8.66% vs 9.26% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 30.5,
-     "weight": 20,
-     "reasons": [
-      "P/E 18.0",
-      "1.44x the sector median P/E of 12.5"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 91.8,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 7.9%",
-      "Paid a cash dividend in 3 of the last 3 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 6.6,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-20.0 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Nestle Pakistan Limited",
-   "sector": "FOOD & PERSONAL CARE PRODUCTS",
-   "price": 7012.99,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "NML",
-   "score": 50.3,
-   "coverage_pct": 62.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 56.5,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 8.6% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 24.0,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -23.3% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 50.0,
-     "weight": 6,
-     "reasons": [
-      "Net margin 3.02% vs 8.58% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 67.7,
-     "weight": 20,
-     "reasons": [
-      "P/E 7.4",
-      "1.00x the sector median P/E of 7.4"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 53.2,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 1.5%",
-      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 10.0,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-14.9 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Nishat Mills Limited",
-   "sector": "TEXTILE COMPOSITE",
-   "price": 132.2,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "LCI",
-   "score": 50.2,
-   "coverage_pct": 62.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 37.8,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 1.1% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 29.3,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -48.0% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 59.0,
-     "weight": 6,
-     "reasons": [
-      "Net margin 8.56% vs 12.58% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 63.6,
-     "weight": 20,
-     "reasons": [
-      "P/E 9.7",
-      "1.00x the sector median P/E of 9.7"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 79.8,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 5.1%",
-      "Paid a cash dividend in 3 of the last 3 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 0.0,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-47.6 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Lucky Core Industries Limited",
-   "sector": "CHEMICAL",
-   "price": 183.58,
-   "face_value": 2.0,
    "in_base_index": true
   },
   {
    "symbol": "LUCK",
-   "score": 50.1,
+   "score": 50.2,
    "coverage_pct": 62.0,
    "signal": "HOLD",
    "factors": [
@@ -4796,11 +4313,11 @@
     },
     {
      "name": "valuation",
-     "score": 38.9,
+     "score": 39.3,
      "weight": 20,
      "reasons": [
-      "P/E 12.4",
-      "1.38x the sector median P/E of 9.0"
+      "P/E 12.5",
+      "1.37x the sector median P/E of 9.1"
      ]
     },
     {
@@ -4825,7 +4342,298 @@
    "red_flags": [],
    "name": "Lucky Cement Limited",
    "sector": "CEMENT",
-   "price": 417.54,
+   "price": 418.48,
+   "face_value": 2.0,
+   "in_base_index": true
+  },
+  {
+   "symbol": "NML",
+   "score": 50.2,
+   "coverage_pct": 62.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 56.5,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 8.6% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 24.0,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -23.3% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 50.0,
+     "weight": 6,
+     "reasons": [
+      "Net margin 3.02% vs 8.58% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs cash flow statement data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": null,
+     "weight": 8,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": null,
+     "weight": 6,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 67.6,
+     "weight": 20,
+     "reasons": [
+      "P/E 7.4",
+      "1.00x the sector median P/E of 7.4"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 53.2,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 1.5%",
+      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 10.0,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-14.9 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Nishat Mills Limited",
+   "sector": "TEXTILE COMPOSITE",
+   "price": 132.79,
+   "face_value": 10.0,
+   "in_base_index": true
+  },
+  {
+   "symbol": "LCI",
+   "score": 49.1,
+   "coverage_pct": 62.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 37.8,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 1.1% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 29.3,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -48.0% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 59.0,
+     "weight": 6,
+     "reasons": [
+      "Net margin 8.56% vs 12.58% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs cash flow statement data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": null,
+     "weight": 8,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": null,
+     "weight": 6,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 60.3,
+     "weight": 20,
+     "reasons": [
+      "P/E 9.7",
+      "1.06x the sector median P/E of 9.2"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 79.8,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 5.1%",
+      "Paid a cash dividend in 3 of the last 3 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 0.0,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-47.6 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Lucky Core Industries Limited",
+   "sector": "CHEMICAL",
+   "price": 184.0,
+   "face_value": 2.0,
+   "in_base_index": true
+  },
+  {
+   "symbol": "THCCL",
+   "score": 48.9,
+   "coverage_pct": 62.0,
+   "signal": "SELL",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 54.7,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 7.9% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 80.6,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 20.3% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 100.0,
+     "weight": 6,
+     "reasons": [
+      "Net margin 29.56% vs 4.60% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs cash flow statement data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": null,
+     "weight": 8,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": null,
+     "weight": 6,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 13.9,
+     "weight": 20,
+     "reasons": [
+      "P/E 17.5",
+      "1.92x the sector median P/E of 9.1"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 44.6,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 0.7%",
+      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 67.9,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "-18.1 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Thatta Cement Company Limited",
+   "sector": "CEMENT",
+   "price": 75.66,
    "face_value": 2.0,
    "in_base_index": true
   },
@@ -4893,11 +4701,11 @@
     },
     {
      "name": "valuation",
-     "score": 57.3,
+     "score": 57.2,
      "weight": 20,
      "reasons": [
-      "P/E 13.8",
-      "1.00x the sector median P/E of 13.8"
+      "P/E 13.9",
+      "1.00x the sector median P/E of 13.9"
      ]
     },
     {
@@ -4922,109 +4730,13 @@
    "red_flags": [],
    "name": "Javedan Corporation Limited",
    "sector": "PROPERTY",
-   "price": 137.42,
+   "price": 138.0,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
-   "symbol": "KOHC",
-   "score": 47.8,
-   "coverage_pct": 62.0,
-   "signal": "SELL",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 33.8,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -0.3% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 29.3,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -26.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 100.0,
-     "weight": 6,
-     "reasons": [
-      "Net margin 27.76% vs 14.96% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 73.3,
-     "weight": 20,
-     "reasons": [
-      "P/E 8.1",
-      "0.90x the sector median P/E of 9.0"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 42.7,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "-10.9 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Kohat Cement Company Limited",
-   "sector": "CEMENT",
-   "price": 97.7,
-   "face_value": 2.0,
-   "in_base_index": true
-  },
-  {
    "symbol": "MLCF",
-   "score": 47.4,
+   "score": 47.5,
    "coverage_pct": 62.0,
    "signal": "SELL",
    "factors": [
@@ -5086,11 +4798,11 @@
     },
     {
      "name": "valuation",
-     "score": 30.2,
+     "score": 30.6,
      "weight": 20,
      "reasons": [
       "P/E 14.1",
-      "1.56x the sector median P/E of 9.0"
+      "1.55x the sector median P/E of 9.1"
      ]
     },
     {
@@ -5114,205 +4826,13 @@
    "red_flags": [],
    "name": "Maple Leaf Cement Factory Limited",
    "sector": "CEMENT",
-   "price": 107.02,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "PKGS",
-   "score": 46.6,
-   "coverage_pct": 50.0,
-   "signal": "INSUFFICIENT_DATA",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Sales figures missing"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 42.4,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -7.6% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 100.0,
-     "weight": 6,
-     "reasons": []
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 37.4,
-     "weight": 20,
-     "reasons": [
-      "P/E 17.6",
-      "1.27x the sector median P/E of 13.9"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 60.4,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 2.2%",
-      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 6.4,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-20.5 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Packages Limited",
-   "sector": "PAPER, BOARD & PACKAGING",
-   "price": 635.15,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "INIL",
-   "score": 45.3,
-   "coverage_pct": 62.0,
-   "signal": "SELL",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 41.9,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 2.8% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 38.8,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -11.0% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 57.4,
-     "weight": 6,
-     "reasons": [
-      "Net margin 5.51% vs 8.49% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 42.9,
-     "weight": 20,
-     "reasons": [
-      "P/E 15.8",
-      "1.20x the sector median P/E of 13.1"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 77.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 4.6%",
-      "Paid a cash dividend in 2 of the last 2 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 4.0,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-24.0 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "International Industries Limited",
-   "sector": "ENGINEERING",
-   "price": 152.72,
+   "price": 107.31,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "UPFL",
-   "score": 43.3,
+   "score": 43.1,
    "coverage_pct": 42.0,
    "signal": "INSUFFICIENT_DATA",
    "factors": [
@@ -5374,11 +4894,11 @@
     },
     {
      "name": "valuation",
-     "score": 16.5,
+     "score": 16.1,
      "weight": 20,
      "reasons": [
-      "P/E 21.8",
-      "1.74x the sector median P/E of 12.5"
+      "P/E 21.9",
+      "1.75x the sector median P/E of 12.5"
      ]
     },
     {
@@ -5403,13 +4923,13 @@
    "red_flags": [],
    "name": "Unilever Pakistan Foods Limited",
    "sector": "FOOD & PERSONAL CARE PRODUCTS",
-   "price": 26352.58,
+   "price": 26479.0,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "KTML",
-   "score": 42.7,
+   "score": 42.9,
    "coverage_pct": 62.0,
    "signal": "SELL",
    "factors": [
@@ -5471,11 +4991,11 @@
     },
     {
      "name": "valuation",
-     "score": 31.5,
+     "score": 32.2,
      "weight": 20,
      "reasons": [
-      "P/E 12.0",
-      "1.62x the sector median P/E of 7.4"
+      "P/E 11.9",
+      "1.60x the sector median P/E of 7.4"
      ]
     },
     {
@@ -5500,110 +5020,13 @@
    "red_flags": [],
    "name": "Kohinoor Textile Mills Limited",
    "sector": "TEXTILE COMPOSITE",
-   "price": 45.56,
+   "price": 45.25,
    "face_value": 2.0,
    "in_base_index": true
   },
   {
-   "symbol": "PSEL",
-   "score": 41.3,
-   "coverage_pct": 62.0,
-   "signal": "SELL",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 99.1,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 29.4% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 64.7,
-     "weight": 8,
-     "reasons": [
-      "Turned from loss to profit",
-      "At least one loss-making year in the period"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 75.0,
-     "weight": 6,
-     "reasons": [
-      "Net margin 2.83% vs -5.70% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 0.0,
-     "weight": 20,
-     "reasons": [
-      "P/E 54.8",
-      "3.15x the sector median P/E of 17.4"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 67.8,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "-18.4 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Pakistan Services Limited",
-   "sector": "MISCELLANEOUS",
-   "price": 1152.46,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
    "symbol": "CPHL",
-   "score": 40.4,
+   "score": 40.0,
    "coverage_pct": 62.0,
    "signal": "SELL",
    "factors": [
@@ -5665,11 +5088,11 @@
     },
     {
      "name": "valuation",
-     "score": 30.2,
+     "score": 29.0,
      "weight": 20,
      "reasons": [
-      "P/E 17.8",
-      "1.45x the sector median P/E of 12.2"
+      "P/E 18.1",
+      "1.48x the sector median P/E of 12.2"
      ]
     },
     {
@@ -5694,13 +5117,13 @@
    "red_flags": [],
    "name": "Citi Pharma Ltd.",
    "sector": "PHARMACEUTICALS",
-   "price": 63.31,
+   "price": 64.3,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
    "symbol": "SYS",
-   "score": 39.5,
+   "score": 39.4,
    "coverage_pct": 62.0,
    "signal": "SELL",
    "factors": [
@@ -5762,11 +5185,11 @@
     },
     {
      "name": "valuation",
-     "score": 5.5,
+     "score": 5.4,
      "weight": 20,
      "reasons": [
-      "P/E 23.9",
-      "2.04x the sector median P/E of 11.7"
+      "P/E 24.0",
+      "2.04x the sector median P/E of 11.8"
      ]
     },
     {
@@ -5791,7 +5214,7 @@
    "red_flags": [],
    "name": "Systems Limited",
    "sector": "TECHNOLOGY & COMMUNICATION",
-   "price": 111.75,
+   "price": 112.0,
    "face_value": 2.0,
    "in_base_index": true
   },
@@ -5860,11 +5283,11 @@
     },
     {
      "name": "valuation",
-     "score": 0.9,
+     "score": 0.8,
      "weight": 20,
      "reasons": [
-      "P/E 37.0",
-      "2.96x the sector median P/E of 12.5"
+      "P/E 37.3",
+      "2.98x the sector median P/E of 12.5"
      ]
     },
     {
@@ -5888,105 +5311,7 @@
    "red_flags": [],
    "name": "Fauji Foods Limited",
    "sector": "FOOD & PERSONAL CARE PRODUCTS",
-   "price": 14.44,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "BNWM",
-   "score": 33.3,
-   "coverage_pct": 42.0,
-   "signal": "INSUFFICIENT_DATA",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 54.1,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 7.6% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 11.3,
-     "weight": 8,
-     "reasons": [
-      "Loss-making across the period",
-      "At least one loss-making year in the period"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 62.5,
-     "weight": 6,
-     "reasons": [
-      "Net margin -9.32% vs -33.04% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": null,
-     "weight": 20,
-     "reasons": [
-      "P/E not available"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 47.1,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "-4.4 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [
-    "Loss in the latest fiscal year"
-   ],
-   "name": "Bannu Woollen Mills Limited",
-   "sector": "WOOLLEN",
-   "price": 64.18,
+   "price": 14.55,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -6081,110 +5406,13 @@
    "red_flags": [],
    "name": "Ibrahim Fibres Limited",
    "sector": "SYNTHETIC & RAYON",
-   "price": 248.22,
+   "price": 250.0,
    "face_value": 10.0,
    "in_base_index": true
   },
   {
-   "symbol": "KEL",
-   "score": 26.2,
-   "coverage_pct": 62.0,
-   "signal": "SELL",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 90.5,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 23.7% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 23.3,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -29.6% a year over 3 year(s)",
-      "At least one loss-making year in the period"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 37.5,
-     "weight": 6,
-     "reasons": [
-      "Net margin 0.67% vs 3.69% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 0.0,
-     "weight": 20,
-     "reasons": [
-      "P/E 596.0",
-      "50.38x the sector median P/E of 11.8"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 20.7,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "+1.1 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "K-Electric Limited",
-   "sector": "POWER GENERATION & DISTRIBUTION",
-   "price": 5.96,
-   "face_value": 3.5,
-   "in_base_index": true
-  },
-  {
    "symbol": "SSGC",
-   "score": 26.1,
+   "score": 25.9,
    "coverage_pct": 62.0,
    "signal": "SELL",
    "factors": [
@@ -6247,11 +5475,11 @@
     },
     {
      "name": "valuation",
-     "score": 6.0,
+     "score": 5.6,
      "weight": 20,
      "reasons": [
-      "P/E 23.3",
-      "4.67x the sector median P/E of 5.0"
+      "P/E 23.8",
+      "4.80x the sector median P/E of 5.0"
      ]
     },
     {
@@ -6276,7 +5504,7 @@
    "red_flags": [],
    "name": "Sui Southern Gas Company Limited",
    "sector": "OIL & GAS MARKETING COMPANIES",
-   "price": 24.95,
+   "price": 25.0,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -6315,8 +5543,8 @@
      "score": 0.6,
      "weight": 20,
      "reasons": [
-      "P/E 37.9",
-      "5.40x the sector median P/E of 7.0"
+      "P/E 38.1",
+      "5.30x the sector median P/E of 7.2"
      ]
     },
     {
@@ -6348,7 +5576,7 @@
    "red_flags": [],
    "name": "Engro Holdings Limited",
    "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
-   "price": 297.02,
+   "price": 298.7,
    "face_value": 10.0,
    "in_base_index": true
   },
@@ -6445,101 +5673,7 @@
    ],
    "name": "TPL REIT Fund I",
    "sector": "REAL ESTATE INVESTMENT TRUST",
-   "price": 8.88,
-   "face_value": 10.0,
-   "in_base_index": true
-  },
-  {
-   "symbol": "NOVENTRA",
-   "score": 0.0,
-   "coverage_pct": 10.0,
-   "signal": "INSUFFICIENT_DATA",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Fewer than two years of sales data"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Fewer than two years of earnings data"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "No profitability data"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs cash flow statement data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": null,
-     "weight": 20,
-     "reasons": [
-      "P/E not available"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": null,
-     "weight": 6,
-     "reasons": [
-      "Needs at least 200 days of price history"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Noventra Limited",
-   "sector": "CHEMICAL",
-   "price": 25.1,
+   "price": 9.0,
    "face_value": 10.0,
    "in_base_index": true
   }
