@@ -1,6 +1,6 @@
 # BetaLens back-test
 
-2889 company-month observations, 537 with enough data for a signal, from 2022-09-30 to 2026-08-31. Look-back setting: 3 year(s).
+3107 company-month observations, 561 with enough data for a signal, from 2022-09-30 to 2026-08-31. Look-back setting: 3 year(s).
 
 Read this as indicative, not proof. Only today's KSE-100 members are tested, the window is a few years, and monthly samples overlap. Share returns here exclude dividends while the KSE-100 is a total-return index, so out-performance is understated by roughly each share's dividend yield.
 
@@ -12,43 +12,43 @@ Read this as indicative, not proof. Only today's KSE-100 members are tested, the
 |---|---|---|---|---|---|
 | STRONG_BUY | 39 | 3.48 | -1.81 | 46.2 | 46.2 |
 | BUY | 21 | 4.71 | 0.02 | 47.6 | 52.4 |
-| HOLD | 275 | 2.93 | -1.56 | 38.2 | 46.9 |
+| HOLD | 287 | 3.9 | -1.08 | 37.6 | 47.0 |
 | SELL | 148 | 6.93 | 0.12 | 38.5 | 52.0 |
-| STRONG_SELL | 54 | 9.6 | -0.31 | 37.0 | 48.1 |
-| INSUFFICIENT_DATA | 2352 | 10.42 | -1.09 | 37.3 | 61.4 |
+| STRONG_SELL | 66 | 7.75 | -0.73 | 37.9 | 48.5 |
+| INSUFFICIENT_DATA | 2546 | 10.88 | -0.87 | 36.6 | 61.0 |
 
 ### By score rank each month (Q1 = top fifth)
 
 | Quintile | Observations | Avg return % | Avg vs KSE-100 % | Beat index % | Rose % |
 |---|---|---|---|---|---|
-| Q1 | 114 | 4.37 | -1.05 | 43.0 | 50.0 |
-| Q2 | 106 | 4.92 | -0.8 | 41.5 | 50.9 |
-| Q3 | 107 | 3.7 | -2.01 | 38.3 | 46.7 |
-| Q4 | 106 | 4.56 | -1.16 | 33.0 | 49.1 |
-| Q5 | 104 | 6.61 | 0.41 | 39.4 | 46.2 |
+| Q1 | 128 | 5.22 | -1.35 | 43.0 | 51.6 |
+| Q2 | 108 | 4.73 | -0.81 | 38.0 | 47.2 |
+| Q3 | 112 | 4.62 | -0.97 | 37.5 | 47.3 |
+| Q4 | 108 | 6.93 | 1.39 | 36.1 | 50.9 |
+| Q5 | 105 | 4.25 | -1.83 | 39.0 | 45.7 |
 
 ### By signal (suggested thresholds)
 
 | Signal | Observations | Avg return % | Avg vs KSE-100 % | Beat index % | Rose % |
 |---|---|---|---|---|---|
-| STRONG_BUY | 53 | 4.05 | -1.2 | 47.2 | 49.1 |
-| BUY | 103 | 1.8 | -1.89 | 38.8 | 49.5 |
-| HOLD | 218 | 3.12 | -2.21 | 36.7 | 46.3 |
-| SELL | 109 | 9.06 | 2.36 | 41.3 | 52.3 |
-| STRONG_SELL | 54 | 9.6 | -0.31 | 37.0 | 48.1 |
+| STRONG_BUY | 58 | 4.08 | -1.21 | 46.6 | 48.3 |
+| BUY | 114 | 2.45 | -1.71 | 38.6 | 49.1 |
+| HOLD | 214 | 4.09 | -1.66 | 36.0 | 46.7 |
+| SELL | 118 | 9.74 | 2.84 | 39.8 | 51.7 |
+| STRONG_SELL | 57 | 6.13 | -2.21 | 40.4 | 49.1 |
 
-Overall score rank correlation with later out-performance: 0.147 (positive in 63.3% of 30 months).
+Overall score rank correlation with later out-performance: 0.127 (positive in 63.3% of 30 months).
 
 ### Which factors predicted out-performance
 
 | Factor | Rank correlation | Months | Months positive % |
 |---|---|---|---|
-| dividend | 0.102 | 11 | 63.6 |
-| valuation | 0.062 | 42 | 71.4 |
-| revenue_growth | 0.039 | 30 | 66.7 |
-| price_trend | 0.032 | 48 | 52.1 |
-| profitability | -0.029 | 42 | 38.1 |
-| earnings_growth | -0.047 | 30 | 36.7 |
+| dividend | 0.097 | 11 | 63.6 |
+| valuation | 0.046 | 42 | 66.7 |
+| revenue_growth | 0.045 | 30 | 66.7 |
+| price_trend | 0.03 | 48 | 56.2 |
+| profitability | -0.035 | 42 | 40.5 |
+| earnings_growth | -0.047 | 30 | 33.3 |
 
 ## 6m after the signal
 
@@ -58,43 +58,43 @@ Overall score rank correlation with later out-performance: 0.147 (positive in 63
 |---|---|---|---|---|---|
 | STRONG_BUY | 30 | 13.44 | -0.52 | 53.3 | 66.7 |
 | BUY | 14 | 1.94 | -3.56 | 42.9 | 57.1 |
-| HOLD | 183 | 10.81 | -1.4 | 35.5 | 58.5 |
+| HOLD | 195 | 13.47 | 0.09 | 36.4 | 59.0 |
 | SELL | 122 | 14.56 | -3.12 | 35.2 | 59.0 |
-| STRONG_SELL | 41 | 18.34 | -3.7 | 36.6 | 56.1 |
-| INSUFFICIENT_DATA | 2315 | 25.26 | -0.88 | 37.1 | 70.4 |
+| STRONG_SELL | 51 | 14.73 | -3.38 | 37.3 | 52.9 |
+| INSUFFICIENT_DATA | 2497 | 26.22 | -0.31 | 35.8 | 69.6 |
 
 ### By score rank each month (Q1 = top fifth)
 
 | Quintile | Observations | Avg return % | Avg vs KSE-100 % | Beat index % | Rose % |
 |---|---|---|---|---|---|
-| Q1 | 82 | 13.81 | -0.38 | 45.1 | 62.2 |
-| Q2 | 77 | 16.71 | 1.74 | 37.7 | 66.2 |
-| Q3 | 78 | 11.66 | -3.09 | 32.1 | 61.5 |
-| Q4 | 77 | 9.23 | -5.74 | 33.8 | 54.5 |
-| Q5 | 76 | 11.8 | -3.6 | 36.8 | 50.0 |
+| Q1 | 97 | 14.46 | -1.45 | 42.3 | 64.9 |
+| Q2 | 79 | 19.25 | 4.64 | 39.2 | 60.8 |
+| Q3 | 81 | 12.25 | -2.12 | 32.1 | 60.5 |
+| Q4 | 79 | 10.8 | -3.81 | 36.7 | 57.0 |
+| Q5 | 76 | 10.72 | -4.67 | 36.8 | 48.7 |
 
 ### By signal (suggested thresholds)
 
 | Signal | Observations | Avg return % | Avg vs KSE-100 % | Beat index % | Rose % |
 |---|---|---|---|---|---|
-| STRONG_BUY | 40 | 9.95 | -1.87 | 47.5 | 62.5 |
-| BUY | 64 | 5.28 | -4.28 | 31.2 | 54.7 |
-| HOLD | 152 | 13.31 | -1.31 | 37.5 | 61.2 |
-| SELL | 93 | 15.32 | -1.64 | 36.6 | 58.1 |
-| STRONG_SELL | 41 | 18.34 | -3.7 | 36.6 | 56.1 |
+| STRONG_BUY | 42 | 10.0 | -1.57 | 50.0 | 64.3 |
+| BUY | 72 | 8.04 | -2.88 | 31.9 | 56.9 |
+| HOLD | 154 | 15.64 | -0.02 | 37.7 | 60.4 |
+| SELL | 98 | 15.78 | -1.48 | 35.7 | 58.2 |
+| STRONG_SELL | 46 | 13.7 | -3.92 | 39.1 | 52.2 |
 
-Overall score rank correlation with later out-performance: 0.243 (positive in 74.1% of 27 months).
+Overall score rank correlation with later out-performance: 0.225 (positive in 66.7% of 27 months).
 
 ### Which factors predicted out-performance
 
 | Factor | Rank correlation | Months | Months positive % |
 |---|---|---|---|
-| valuation | 0.078 | 39 | 69.2 |
-| dividend | 0.052 | 8 | 25.0 |
-| revenue_growth | 0.043 | 27 | 66.7 |
-| price_trend | -0.002 | 45 | 51.1 |
-| profitability | -0.038 | 39 | 41.0 |
-| earnings_growth | -0.06 | 27 | 33.3 |
+| valuation | 0.057 | 39 | 61.5 |
+| dividend | 0.048 | 8 | 25.0 |
+| revenue_growth | 0.036 | 27 | 70.4 |
+| price_trend | 0.003 | 45 | 44.4 |
+| profitability | -0.045 | 39 | 35.9 |
+| earnings_growth | -0.064 | 27 | 40.7 |
 
 ## Alternative factor weightings
 
@@ -102,12 +102,12 @@ Top fifth and bottom fifth of scores each month, average return vs the KSE-100.
 
 | Weighting | Horizon | Top fifth % | Bottom fifth % | Spread % | Top fifth beat index % | Rank correlation |
 |---|---|---|---|---|---|---|
-| current | 3m | -1.11 | 0.41 | -1.52 | 43.3 | 0.147 |
-| current | 6m | -0.5 | -3.6 | 3.1 | 44.7 | 0.243 |
-| original | 3m | -1.41 | 2.95 | -4.36 | 43.3 | 0.103 |
-| original | 6m | -1.14 | -1.28 | 0.14 | 46.1 | 0.213 |
-| equal | 3m | -1.87 | 2.25 | -4.12 | 42.3 | 0.091 |
-| equal | 6m | -1.91 | -0.12 | -1.79 | 44.7 | 0.192 |
+| current | 3m | -1.0 | -1.83 | 0.83 | 43.8 | 0.127 |
+| current | 6m | -0.5 | -4.67 | 4.17 | 44.7 | 0.225 |
+| original | 3m | -1.47 | 0.27 | -1.74 | 42.9 | 0.079 |
+| original | 6m | -1.14 | -3.18 | 2.04 | 46.1 | 0.195 |
+| equal | 3m | -1.95 | -0.31 | -1.64 | 41.9 | 0.065 |
+| equal | 6m | -1.91 | -1.91 | 0.0 | 44.7 | 0.159 |
 
 - `original`: valuation 12, revenue_growth 10, dividend 8, earnings_growth 12, profitability 12, price_trend 8
 - `equal`: valuation 10, revenue_growth 10, dividend 10, earnings_growth 10, profitability 11, price_trend 11
@@ -118,7 +118,7 @@ Set so that about 10% of scores are Strong Buy, 20% Buy, 40% Hold, 20% Sell, 10%
 
 | Band | Current | Suggested |
 |---|---|---|
-| strong_buy | 87 | 79 |
-| buy | 76 | 67 |
+| strong_buy | 87 | 78 |
+| buy | 76 | 66 |
 | hold | 49 | 43 |
-| sell | 24 | 24 |
+| sell | 24 | 23 |
