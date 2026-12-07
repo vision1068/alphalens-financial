@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T14:16:13+00:00",
+  "generated_at": "2026-12-07T05:07:49+00:00",
   "market": "US",
   "universe": "S&P 500",
   "period_years": 3,
@@ -1250,7 +1250,7 @@
    "sector": "FINANCIALS",
    "price": 416.28,
    "market": "US",
-   "change_pct": -0.21
+   "change_pct": 0.27
   },
   {
    "symbol": "QCOM",
@@ -1518,7 +1518,7 @@
     },
     {
      "name": "valuation",
-     "score": 89.0,
+     "score": 88.9,
      "weight": 20,
      "reasons": [
       "P/E 17.4",
@@ -1952,7 +1952,7 @@
   },
   {
    "symbol": "LVS",
-   "score": 78.2,
+   "score": 78.3,
    "coverage_pct": 88.0,
    "signal": "STRONG_BUY",
    "factors": [
@@ -2015,16 +2015,16 @@
     },
     {
      "name": "valuation",
-     "score": 87.1,
+     "score": 87.3,
      "weight": 20,
      "reasons": [
-      "P/E 15.5",
-      "0.64x the sector median P/E of 24.4"
+      "P/E 15.4",
+      "0.63x the sector median P/E of 24.3"
      ]
     },
     {
      "name": "dividend",
-     "score": 68.4,
+     "score": 68.5,
      "weight": 10,
      "reasons": [
       "Dividend yield 2.8%",
@@ -2045,9 +2045,9 @@
    "red_flags": [],
    "name": "Las Vegas Sands",
    "sector": "CONSUMER DISCRETIONARY",
-   "price": 36.36,
+   "price": 36.2,
    "market": "US",
-   "change_pct": 2.16
+   "change_pct": -0.44
   },
   {
    "symbol": "SPG",
@@ -2515,11 +2515,11 @@
     },
     {
      "name": "valuation",
-     "score": 68.3,
+     "score": 68.2,
      "weight": 20,
      "reasons": [
       "P/E 21.1",
-      "0.87x the sector median P/E of 24.4"
+      "0.87x the sector median P/E of 24.3"
      ]
     },
     {
@@ -3217,7 +3217,7 @@
     },
     {
      "name": "valuation",
-     "score": 68.7,
+     "score": 68.6,
      "weight": 20,
      "reasons": [
       "P/E 25.6",
@@ -3691,7 +3691,7 @@
     },
     {
      "name": "valuation",
-     "score": 67.9,
+     "score": 67.8,
      "weight": 20,
      "reasons": [
       "P/E 25.9",
@@ -4118,9 +4118,9 @@
    "red_flags": [],
    "name": "Emcor",
    "sector": "INDUSTRIALS",
-   "price": 669.82,
+   "price": 670.01,
    "market": "US",
-   "change_pct": -3.17
+   "change_pct": 0.03
   },
   {
    "symbol": "LII",
@@ -4594,7 +4594,7 @@
    "sector": "REAL ESTATE",
    "price": 25.38,
    "market": "US",
-   "change_pct": -0.08
+   "change_pct": 1.04
   },
   {
    "symbol": "NVDA",
@@ -4862,7 +4862,7 @@
     },
     {
      "name": "valuation",
-     "score": 73.1,
+     "score": 73.0,
      "weight": 20,
      "reasons": [
       "P/E 23.8",
@@ -5262,11 +5262,11 @@
     },
     {
      "name": "valuation",
-     "score": 49.1,
+     "score": 49.0,
      "weight": 20,
      "reasons": [
       "P/E 26.5",
-      "1.09x the sector median P/E of 24.4"
+      "1.09x the sector median P/E of 24.3"
      ]
     },
     {
@@ -5664,7 +5664,7 @@
      "weight": 20,
      "reasons": [
       "P/E 8.7",
-      "0.36x the sector median P/E of 24.4"
+      "0.36x the sector median P/E of 24.3"
      ]
     },
     {
@@ -5759,19 +5759,19 @@
     },
     {
      "name": "valuation",
-     "score": 95.9,
+     "score": 95.8,
      "weight": 20,
      "reasons": [
-      "P/E 13.4",
-      "0.46x the sector median P/E of 29.0"
+      "P/E 13.5",
+      "0.47x the sector median P/E of 29.0"
      ]
     },
     {
      "name": "dividend",
-     "score": 71.3,
+     "score": 71.2,
      "weight": 10,
      "reasons": [
-      "Dividend yield 1.7%",
+      "Dividend yield 1.6%",
       "Paid a cash dividend in 5 of the last 5 fiscal years on record",
       "Pays out 22% of earnings"
      ]
@@ -5789,9 +5789,9 @@
    "red_flags": [],
    "name": "CF Industries",
    "sector": "MATERIALS",
-   "price": 120.31,
+   "price": 121.24,
    "market": "US",
-   "change_pct": 0.06
+   "change_pct": 0.77
   },
   {
    "symbol": "ABNB",
@@ -5991,106 +5991,6 @@
    "change_pct": -2.17
   },
   {
-   "symbol": "KMB",
-   "score": 72.8,
-   "coverage_pct": 100.0,
-   "signal": "BUY",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 12.0,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -6.6% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 53.3,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 2.0% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 95.0,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 134.6%",
-      "Net margin 12.29% vs 9.59% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 1.55x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 100,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle -24 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 88.9,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.46x equity",
-      "Profit covers interest 9.2x"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 24.5,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 0.75"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 80.4,
-     "weight": 20,
-     "reasons": [
-      "P/E 18.1",
-      "0.71x the sector median P/E of 25.4"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 83.5,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 4.6%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 83% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 80.3,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "+0.4 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Kimberly-Clark",
-   "sector": "CONSUMER STAPLES",
-   "price": 109.77,
-   "market": "US",
-   "change_pct": 0.19
-  },
-  {
    "symbol": "SYF",
    "score": 72.8,
    "coverage_pct": 83.8,
@@ -6229,7 +6129,7 @@
     },
     {
      "name": "valuation",
-     "score": 83.9,
+     "score": 83.8,
      "weight": 20,
      "reasons": [
       "P/E 16.0",
@@ -6258,9 +6158,109 @@
    "red_flags": [],
    "name": "Fox Corporation (Class B)",
    "sector": "COMMUNICATION SERVICES",
-   "price": 61.31,
+   "price": 61.5,
    "market": "US",
-   "change_pct": 1.95
+   "change_pct": 0.31
+  },
+  {
+   "symbol": "KMB",
+   "score": 72.7,
+   "coverage_pct": 100.0,
+   "signal": "BUY",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 12.0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -6.6% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 53.3,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 2.0% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 95.0,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 134.6%",
+      "Net margin 12.29% vs 9.59% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 1.55x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 100,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle -24 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 88.9,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.46x equity",
+      "Profit covers interest 9.2x"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 24.5,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 0.75"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 80.0,
+     "weight": 20,
+     "reasons": [
+      "P/E 18.2",
+      "0.72x the sector median P/E of 25.4"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 83.3,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 4.5%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 83% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 80.3,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "+0.4 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Kimberly-Clark",
+   "sector": "CONSUMER STAPLES",
+   "price": 110.66,
+   "market": "US",
+   "change_pct": 2.2
   },
   {
    "symbol": "ADBE",
@@ -6530,7 +6530,7 @@
      "weight": 20,
      "reasons": [
       "P/E 11.5",
-      "0.47x the sector median P/E of 24.4"
+      "0.47x the sector median P/E of 24.3"
      ]
     },
     {
@@ -7700,7 +7700,7 @@
      "weight": 20,
      "reasons": [
       "P/E 0.9",
-      "0.04x the sector median P/E of 24.4"
+      "0.04x the sector median P/E of 24.3"
      ]
     },
     {
@@ -7831,105 +7831,6 @@
    "change_pct": 0.7
   },
   {
-   "symbol": "BBY",
-   "score": 71.1,
-   "coverage_pct": 88.0,
-   "signal": "BUY",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 23.0,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -3.4% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 42.9,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -7.1% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 84.9,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 36.1%",
-      "Net margin 2.56% vs 3.06% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 1.76x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 100,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 15 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": null,
-     "weight": 12,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 56.4,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 1.11"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 68.9,
-     "weight": 20,
-     "reasons": [
-      "P/E 21.0",
-      "0.86x the sector median P/E of 24.4"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 80.9,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 3.6%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 75% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 100.0,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "+36.2 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Best Buy",
-   "sector": "CONSUMER DISCRETIONARY",
-   "price": 105.61,
-   "market": "US",
-   "change_pct": 1.13
-  },
-  {
    "symbol": "NOC",
    "score": 71.1,
    "coverage_pct": 100.0,
@@ -8027,6 +7928,105 @@
    "price": 586.8,
    "market": "US",
    "change_pct": 0.2
+  },
+  {
+   "symbol": "BBY",
+   "score": 71.0,
+   "coverage_pct": 88.0,
+   "signal": "BUY",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 23.0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -3.4% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 42.9,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -7.1% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 84.9,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 36.1%",
+      "Net margin 2.56% vs 3.06% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 1.76x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 100,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 15 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": null,
+     "weight": 12,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 56.4,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 1.11"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 68.8,
+     "weight": 20,
+     "reasons": [
+      "P/E 21.0",
+      "0.86x the sector median P/E of 24.3"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 80.9,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 3.6%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 75% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 100.0,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "+36.2 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Best Buy",
+   "sector": "CONSUMER DISCRETIONARY",
+   "price": 105.61,
+   "market": "US",
+   "change_pct": 1.13
   },
   {
    "symbol": "JNJ",
@@ -8196,7 +8196,7 @@
      "weight": 20,
      "reasons": [
       "P/E 18.0",
-      "0.56x the sector median P/E of 31.8"
+      "0.57x the sector median P/E of 31.8"
      ]
     },
     {
@@ -8225,105 +8225,6 @@
    "price": 71.2,
    "market": "US",
    "change_pct": 0.58
-  },
-  {
-   "symbol": "WM",
-   "score": 71.0,
-   "coverage_pct": 100.0,
-   "signal": "BUY",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 56.4,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 8.6% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 66.9,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 7.5% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 83.5,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 27.1%",
-      "Net margin 10.74% vs 11.36% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 2.08x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 100,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 4 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 97.2,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.07x equity"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 38.9,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 0.89"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 39.6,
-     "weight": 20,
-     "reasons": [
-      "P/E 36.5",
-      "1.15x the sector median P/E of 31.8"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 68.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 1.4%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 49% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 85.5,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "+8.3 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Waste Management",
-   "sector": "INDUSTRIALS",
-   "price": 244.42,
-   "market": "US",
-   "change_pct": 0.95
   },
   {
    "symbol": "CRH",
@@ -8426,6 +8327,105 @@
    "change_pct": -0.38
   },
   {
+   "symbol": "WM",
+   "score": 70.9,
+   "coverage_pct": 100.0,
+   "signal": "BUY",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 56.4,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 8.6% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 66.9,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 7.5% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 83.5,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 27.1%",
+      "Net margin 10.74% vs 11.36% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 2.08x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 100,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 4 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 97.2,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.07x equity"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 38.9,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 0.89"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 39.3,
+     "weight": 20,
+     "reasons": [
+      "P/E 36.6",
+      "1.15x the sector median P/E of 31.8"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 68.0,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 1.4%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 49% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 85.5,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "+8.3 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Waste Management",
+   "sector": "INDUSTRIALS",
+   "price": 245.1895,
+   "market": "US",
+   "change_pct": 1.66
+  },
+  {
    "symbol": "TPR",
    "score": 70.8,
    "coverage_pct": 100.0,
@@ -8491,16 +8491,16 @@
     },
     {
      "name": "valuation",
-     "score": 80.3,
+     "score": 80.2,
      "weight": 20,
      "reasons": [
-      "P/E 17.6",
-      "0.72x the sector median P/E of 24.4"
+      "P/E 17.7",
+      "0.73x the sector median P/E of 24.3"
      ]
     },
     {
      "name": "dividend",
-     "score": 66.7,
+     "score": 66.5,
      "weight": 10,
      "reasons": [
       "Dividend yield 1.2%",
@@ -8521,9 +8521,9 @@
    "red_flags": [],
    "name": "Tapestry, Inc.",
    "sector": "CONSUMER DISCRETIONARY",
-   "price": 128.29,
+   "price": 128.6,
    "market": "US",
-   "change_pct": -2.77
+   "change_pct": -2.19
   },
   {
    "symbol": "ADP",
@@ -8789,11 +8789,11 @@
     },
     {
      "name": "valuation",
-     "score": 34.6,
+     "score": 34.5,
      "weight": 20,
      "reasons": [
       "P/E 31.0",
-      "1.27x the sector median P/E of 24.4"
+      "1.28x the sector median P/E of 24.3"
      ]
     },
     {
@@ -8891,11 +8891,11 @@
     },
     {
      "name": "valuation",
-     "score": 96.4,
+     "score": 96.7,
      "weight": 20,
      "reasons": [
-      "P/E 13.0",
-      "0.37x the sector median P/E of 35.4"
+      "P/E 12.7",
+      "0.36x the sector median P/E of 35.4"
      ]
     },
     {
@@ -8921,9 +8921,9 @@
    "red_flags": [],
    "name": "Western Digital",
    "sector": "INFORMATION TECHNOLOGY",
-   "price": 315.64,
+   "price": 309.47,
    "market": "US",
-   "change_pct": -4.29
+   "change_pct": -6.11
   },
   {
    "symbol": "ELV",
@@ -8991,11 +8991,11 @@
     },
     {
      "name": "valuation",
-     "score": 93.5,
+     "score": 93.3,
      "weight": 20,
      "reasons": [
-      "P/E 15.4",
-      "0.47x the sector median P/E of 32.8"
+      "P/E 15.6",
+      "0.48x the sector median P/E of 32.8"
      ]
     },
     {
@@ -9020,9 +9020,9 @@
    "red_flags": [],
    "name": "Elevance Health",
    "sector": "HEALTH CARE",
-   "price": 388.96,
+   "price": 393.4632,
    "market": "US",
-   "change_pct": 0.38
+   "change_pct": 2.0
   },
   {
    "symbol": "KDP",
@@ -9192,7 +9192,7 @@
      "weight": 20,
      "reasons": [
       "P/E 7.7",
-      "0.32x the sector median P/E of 24.4"
+      "0.32x the sector median P/E of 24.3"
      ]
     },
     {
@@ -9291,7 +9291,7 @@
      "weight": 20,
      "reasons": [
       "P/E 26.6",
-      "0.83x the sector median P/E of 31.8"
+      "0.84x the sector median P/E of 31.8"
      ]
     },
     {
@@ -9663,11 +9663,11 @@
     },
     {
      "name": "valuation",
-     "score": 78.8,
+     "score": 78.7,
      "weight": 20,
      "reasons": [
       "P/E 18.2",
-      "0.75x the sector median P/E of 24.4"
+      "0.75x the sector median P/E of 24.3"
      ]
     },
     {
@@ -9696,106 +9696,6 @@
    "price": 37.39,
    "market": "US",
    "change_pct": -0.95
-  },
-  {
-   "symbol": "UNP",
-   "score": 70.2,
-   "coverage_pct": 100.0,
-   "signal": "BUY",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 33.3,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -0.5% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 59.0,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 2.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 89.4,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 38.7%",
-      "Net margin 29.12% vs 28.13% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 1.33x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 100,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 16 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 56.4,
-     "weight": 12,
-     "reasons": [
-      "Debt is 1.72x equity",
-      "Profit covers interest 7.5x"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 40.8,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 0.91"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 69.6,
-     "weight": 20,
-     "reasons": [
-      "P/E 25.2",
-      "0.79x the sector median P/E of 31.8"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 72.5,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 1.8%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 45% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 94.8,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "+22.3 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Union Pacific Corporation",
-   "sector": "INDUSTRIALS",
-   "price": 302.24,
-   "market": "US",
-   "change_pct": 0.09
   },
   {
    "symbol": "COR",
@@ -9897,6 +9797,106 @@
    "change_pct": 1.88
   },
   {
+   "symbol": "UNP",
+   "score": 70.1,
+   "coverage_pct": 100.0,
+   "signal": "BUY",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 33.3,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -0.5% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 59.0,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 2.2% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 89.4,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 38.7%",
+      "Net margin 29.12% vs 28.13% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 1.33x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 100,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 16 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 56.4,
+     "weight": 12,
+     "reasons": [
+      "Debt is 1.72x equity",
+      "Profit covers interest 7.5x"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 40.8,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 0.91"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 69.2,
+     "weight": 20,
+     "reasons": [
+      "P/E 25.4",
+      "0.80x the sector median P/E of 31.8"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 72.4,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 1.8%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 45% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 94.8,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "+22.3 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Union Pacific Corporation",
+   "sector": "INDUSTRIALS",
+   "price": 304.29,
+   "market": "US",
+   "change_pct": 1.25
+  },
+  {
    "symbol": "BF.B",
    "score": 70.0,
    "coverage_pct": 86.0,
@@ -9991,9 +9991,9 @@
    "red_flags": [],
    "name": "Brown\u2013Forman",
    "sector": "CONSUMER STAPLES",
-   "price": 30.45,
+   "price": 30.46,
    "market": "US",
-   "change_pct": 4.6
+   "change_pct": 2.87
   },
   {
    "symbol": "IBM",
@@ -10160,10 +10160,10 @@
     },
     {
      "name": "valuation",
-     "score": 86.9,
+     "score": 87.0,
      "weight": 20,
      "reasons": [
-      "P/E 18.2",
+      "P/E 18.1",
       "0.57x the sector median P/E of 31.8"
      ]
     },
@@ -10190,9 +10190,9 @@
    "red_flags": [],
    "name": "United Parcel Service",
    "sector": "INDUSTRIALS",
-   "price": 119.1,
+   "price": 118.81,
    "market": "US",
-   "change_pct": -0.03
+   "change_pct": -0.24
   },
   {
    "symbol": "PG",
@@ -10462,11 +10462,11 @@
     },
     {
      "name": "valuation",
-     "score": 90.6,
+     "score": 90.5,
      "weight": 20,
      "reasons": [
       "P/E 14.4",
-      "0.59x the sector median P/E of 24.4"
+      "0.59x the sector median P/E of 24.3"
      ]
     },
     {
@@ -10560,11 +10560,11 @@
     },
     {
      "name": "valuation",
-     "score": 83.8,
+     "score": 83.7,
      "weight": 20,
      "reasons": [
       "P/E 16.5",
-      "0.68x the sector median P/E of 24.4"
+      "0.68x the sector median P/E of 24.3"
      ]
     },
     {
@@ -10690,9 +10690,9 @@
    "red_flags": [],
    "name": "Trane Technologies",
    "sector": "INDUSTRIALS",
-   "price": 422.35,
+   "price": 422.02,
    "market": "US",
-   "change_pct": -2.58
+   "change_pct": -2.42
   },
   {
    "symbol": "BMY",
@@ -11231,11 +11231,11 @@
     },
     {
      "name": "valuation",
-     "score": 42.4,
+     "score": 42.3,
      "weight": 20,
      "reasons": [
       "P/E 28.5",
-      "1.17x the sector median P/E of 24.4"
+      "1.17x the sector median P/E of 24.3"
      ]
     },
     {
@@ -11900,11 +11900,11 @@
     },
     {
      "name": "valuation",
-     "score": 59.6,
+     "score": 59.5,
      "weight": 20,
      "reasons": [
       "P/E 23.4",
-      "0.96x the sector median P/E of 24.4"
+      "0.96x the sector median P/E of 24.3"
      ]
     },
     {
@@ -12476,7 +12476,7 @@
      "weight": 20,
      "reasons": [
       "P/E 11.4",
-      "0.47x the sector median P/E of 24.4"
+      "0.47x the sector median P/E of 24.3"
      ]
     },
     {
@@ -13515,7 +13515,7 @@
     },
     {
      "name": "valuation",
-     "score": 57.6,
+     "score": 57.5,
      "weight": 20,
      "reasons": [
       "P/E 29.2",
@@ -14511,11 +14511,11 @@
     },
     {
      "name": "valuation",
-     "score": 54.3,
+     "score": 54.4,
      "weight": 20,
      "reasons": [
-      "P/E 24.9",
-      "1.02x the sector median P/E of 24.4"
+      "P/E 24.8",
+      "1.02x the sector median P/E of 24.3"
      ]
     },
     {
@@ -14540,9 +14540,9 @@
    "red_flags": [],
    "name": "eBay Inc.",
    "sector": "CONSUMER DISCRETIONARY",
-   "price": 108.01,
+   "price": 107.79,
    "market": "US",
-   "change_pct": 0.58
+   "change_pct": 0.66
   },
   {
    "symbol": "PODD",
@@ -14708,10 +14708,10 @@
     },
     {
      "name": "valuation",
-     "score": 50.6,
+     "score": 50.8,
      "weight": 20,
      "reasons": [
-      "P/E 31.7",
+      "P/E 31.6",
       "0.99x the sector median P/E of 31.8"
      ]
     },
@@ -14738,9 +14738,9 @@
    "red_flags": [],
    "name": "L3Harris",
    "sector": "INDUSTRIALS",
-   "price": 270.15,
+   "price": 269.5,
    "market": "US",
-   "change_pct": 0.12
+   "change_pct": 0.35
   },
   {
    "symbol": "SOLV",
@@ -15083,7 +15083,7 @@
      "weight": 20,
      "reasons": [
       "P/E 26.3",
-      "1.08x the sector median P/E of 24.4"
+      "1.08x the sector median P/E of 24.3"
      ]
     },
     {
@@ -15277,7 +15277,7 @@
     },
     {
      "name": "valuation",
-     "score": 68.2,
+     "score": 68.4,
      "weight": 20,
      "reasons": [
       "P/E 20.0",
@@ -15307,9 +15307,9 @@
    "red_flags": [],
    "name": "Dominion Energy",
    "sector": "UTILITIES",
-   "price": 69.17,
+   "price": 69.03,
    "market": "US",
-   "change_pct": -0.95
+   "change_pct": -0.19
   },
   {
    "symbol": "ATO",
@@ -15477,7 +15477,7 @@
     },
     {
      "name": "valuation",
-     "score": 48.0,
+     "score": 47.9,
      "weight": 20,
      "reasons": [
       "P/E 32.8",
@@ -15576,16 +15576,16 @@
     },
     {
      "name": "valuation",
-     "score": 28.1,
+     "score": 28.2,
      "weight": 20,
      "reasons": [
-      "P/E 41.6",
-      "1.31x the sector median P/E of 31.8"
+      "P/E 41.5",
+      "1.30x the sector median P/E of 31.8"
      ]
     },
     {
      "name": "dividend",
-     "score": 67.2,
+     "score": 67.3,
      "weight": 10,
      "reasons": [
       "Dividend yield 1.3%",
@@ -15606,9 +15606,9 @@
    "red_flags": [],
    "name": "RTX Corporation",
    "sector": "INDUSTRIALS",
-   "price": 206.26,
+   "price": 205.64,
    "market": "US",
-   "change_pct": 0.37
+   "change_pct": -0.3
   },
   {
    "symbol": "AEP",
@@ -15778,7 +15778,7 @@
      "score": 83.8,
      "weight": 20,
      "reasons": [
-      "P/E 20.6",
+      "P/E 20.5",
       "0.58x the sector median P/E of 35.4"
      ]
     },
@@ -15805,9 +15805,9 @@
    "red_flags": [],
    "name": "Gen Digital",
    "sector": "INFORMATION TECHNOLOGY",
-   "price": 32.27,
+   "price": 32.25,
    "market": "US",
-   "change_pct": 3.03
+   "change_pct": -0.06
   },
   {
    "symbol": "Q",
@@ -16109,7 +16109,7 @@
   },
   {
    "symbol": "URI",
-   "score": 65.7,
+   "score": 65.6,
    "coverage_pct": 100.0,
    "signal": "HOLD",
    "factors": [
@@ -16172,7 +16172,7 @@
     },
     {
      "name": "valuation",
-     "score": 56.7,
+     "score": 56.6,
      "weight": 20,
      "reasons": [
       "P/E 29.5",
@@ -16473,7 +16473,7 @@
      "weight": 20,
      "reasons": [
       "P/E 96.3",
-      "3.02x the sector median P/E of 31.8"
+      "3.03x the sector median P/E of 31.8"
      ]
     },
     {
@@ -18353,11 +18353,11 @@
     },
     {
      "name": "valuation",
-     "score": 71.2,
+     "score": 71.1,
      "weight": 20,
      "reasons": [
       "P/E 20.4",
-      "0.84x the sector median P/E of 24.4"
+      "0.84x the sector median P/E of 24.3"
      ]
     },
     {
@@ -18487,6 +18487,81 @@
    "change_pct": 1.66
   },
   {
+   "symbol": "PYPL",
+   "score": 64.2,
+   "coverage_pct": 100.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 51.1,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 6.4% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 100.0,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 37.3% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 94.3,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 25.8%",
+      "Net margin 15.78% vs 8.79% at the start of the period"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 94.1,
+     "weight": 20,
+     "reasons": [
+      "P/E 10.6",
+      "0.61x the sector median P/E of 17.3"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 29.2,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 0.2%",
+      "Paid a cash dividend in 1 of the last 5 fiscal years on record",
+      "Pays out 3% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 70.8,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "-13.8 points vs KSE-100 over about a year"
+     ]
+    },
+    {
+     "name": "price_to_book",
+     "score": 14.6,
+     "weight": 12,
+     "reasons": [
+      "Price is 2.35x book value (2025)"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "PayPal",
+   "sector": "FINANCIALS",
+   "price": 57.22,
+   "market": "US",
+   "change_pct": -1.16
+  },
+  {
    "symbol": "BAC",
    "score": 64.1,
    "coverage_pct": 100.0,
@@ -18557,9 +18632,9 @@
    "red_flags": [],
    "name": "Bank of America",
    "sector": "FINANCIALS",
-   "price": 46.8,
+   "price": 46.73,
    "market": "US",
-   "change_pct": -1.45
+   "change_pct": -0.93
   },
   {
    "symbol": "NCLH",
@@ -18632,7 +18707,7 @@
      "weight": 20,
      "reasons": [
       "P/E 20.3",
-      "0.83x the sector median P/E of 24.4"
+      "0.83x the sector median P/E of 24.3"
      ]
     },
     {
@@ -18660,81 +18735,6 @@
    "price": 18.64,
    "market": "US",
    "change_pct": -2.61
-  },
-  {
-   "symbol": "PYPL",
-   "score": 64.1,
-   "coverage_pct": 100.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 51.1,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 6.4% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 100.0,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 37.3% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 94.3,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 25.8%",
-      "Net margin 15.78% vs 8.79% at the start of the period"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 93.9,
-     "weight": 20,
-     "reasons": [
-      "P/E 10.6",
-      "0.61x the sector median P/E of 17.3"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 29.2,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.2%",
-      "Paid a cash dividend in 1 of the last 5 fiscal years on record",
-      "Pays out 3% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 70.8,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "-13.8 points vs KSE-100 over about a year"
-     ]
-    },
-    {
-     "name": "price_to_book",
-     "score": 14.2,
-     "weight": 12,
-     "reasons": [
-      "Price is 2.36x book value (2025)"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "PayPal",
-   "sector": "FINANCIALS",
-   "price": 57.51,
-   "market": "US",
-   "change_pct": -0.9
   },
   {
    "symbol": "AMT",
@@ -19981,7 +19981,7 @@
      "weight": 20,
      "reasons": [
       "P/E 35.5",
-      "1.46x the sector median P/E of 24.4"
+      "1.46x the sector median P/E of 24.3"
      ]
     },
     {
@@ -21045,11 +21045,11 @@
     },
     {
      "name": "valuation",
-     "score": 65.5,
+     "score": 65.4,
      "weight": 20,
      "reasons": [
       "P/E 21.9",
-      "0.90x the sector median P/E of 24.4"
+      "0.90x the sector median P/E of 24.3"
      ]
     },
     {
@@ -21542,7 +21542,7 @@
      "weight": 20,
      "reasons": [
       "P/E 14.8",
-      "0.61x the sector median P/E of 24.4"
+      "0.61x the sector median P/E of 24.3"
      ]
     },
     {
@@ -22081,11 +22081,11 @@
     },
     {
      "name": "valuation",
-     "score": 51.3,
+     "score": 51.6,
      "weight": 20,
      "reasons": [
-      "P/E 25.8",
-      "1.06x the sector median P/E of 24.4"
+      "P/E 25.7",
+      "1.06x the sector median P/E of 24.3"
      ]
     },
     {
@@ -22111,9 +22111,9 @@
    "red_flags": [],
    "name": "General Motors",
    "sector": "CONSUMER DISCRETIONARY",
-   "price": 84.39,
+   "price": 84.02,
    "market": "US",
-   "change_pct": 3.44
+   "change_pct": 3.22
   },
   {
    "symbol": "HSIC",
@@ -22213,106 +22213,6 @@
    "price": 84.75,
    "market": "US",
    "change_pct": 0.95
-  },
-  {
-   "symbol": "MPC",
-   "score": 61.9,
-   "coverage_pct": 100.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 2.7,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -9.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 29.3,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -22.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 68.2,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 23.4%",
-      "Net margin 3.05% vs 8.18% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 2.00x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 100,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 20 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 89.4,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.14x equity",
-      "Profit covers interest 5.6x"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 65.6,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 1.26"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 41.0,
-     "weight": 20,
-     "reasons": [
-      "P/E 28.5",
-      "1.20x the sector median P/E of 23.8"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 63.2,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 1.0%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 28% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 100.0,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "+91.3 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Marathon Petroleum",
-   "sector": "ENERGY",
-   "price": 376.21,
-   "market": "US",
-   "change_pct": 0.11
   },
   {
    "symbol": "MDLZ",
@@ -22612,6 +22512,106 @@
    "price": 196.5,
    "market": "US",
    "change_pct": -6.85
+  },
+  {
+   "symbol": "MPC",
+   "score": 61.8,
+   "coverage_pct": 100.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 2.7,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -9.2% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 29.3,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -22.2% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 68.2,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 23.4%",
+      "Net margin 3.05% vs 8.18% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 2.00x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 100,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 20 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 89.4,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.14x equity",
+      "Profit covers interest 5.6x"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 65.6,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 1.26"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 40.3,
+     "weight": 20,
+     "reasons": [
+      "P/E 28.7",
+      "1.20x the sector median P/E of 23.8"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 63.1,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 1.0%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 28% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 100.0,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "+91.3 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Marathon Petroleum",
+   "sector": "ENERGY",
+   "price": 379.0,
+   "market": "US",
+   "change_pct": 0.74
   },
   {
    "symbol": "DGX",
@@ -23102,9 +23102,110 @@
    "red_flags": [],
    "name": "Halliburton",
    "sector": "ENERGY",
-   "price": 31.66,
+   "price": 31.3961,
    "market": "US",
-   "change_pct": 0.29
+   "change_pct": -0.83
+  },
+  {
+   "symbol": "MOS",
+   "score": 61.6,
+   "coverage_pct": 100.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -14.3% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 29.3,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -44.7% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 32.5,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 4.5%",
+      "Net margin 4.49% vs 18.73% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 90.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 3.67x reported profit",
+      "Free cash flow negative in at least one year"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 45.0,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 111 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 82.9,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.06x equity",
+      "Profit covers interest 3.4x"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 68.9,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 1.32"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 97.0,
+     "weight": 20,
+     "reasons": [
+      "P/E 12.5",
+      "0.43x the sector median P/E of 29.0"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 88.2,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 4.1%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 52% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 9.7,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-15.5 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Mosaic Company (The)",
+   "sector": "MATERIALS",
+   "price": 21.27,
+   "market": "US",
+   "change_pct": -1.8
   },
   {
    "symbol": "LNT",
@@ -23272,7 +23373,7 @@
     },
     {
      "name": "valuation",
-     "score": 62.9,
+     "score": 62.8,
      "weight": 20,
      "reasons": [
       "P/E 27.5",
@@ -23405,107 +23506,6 @@
    "price": 555.99,
    "market": "US",
    "change_pct": -0.92
-  },
-  {
-   "symbol": "MOS",
-   "score": 61.5,
-   "coverage_pct": 100.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 0,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -14.3% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 29.3,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -44.7% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 32.5,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 4.5%",
-      "Net margin 4.49% vs 18.73% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 90.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 3.67x reported profit",
-      "Free cash flow negative in at least one year"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 45.0,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 111 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 82.9,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.06x equity",
-      "Profit covers interest 3.4x"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 68.9,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 1.32"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 96.9,
-     "weight": 20,
-     "reasons": [
-      "P/E 12.6",
-      "0.43x the sector median P/E of 29.0"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 88.1,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 4.1%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 52% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 9.7,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-15.5 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Mosaic Company (The)",
-   "sector": "MATERIALS",
-   "price": 21.41,
-   "market": "US",
-   "change_pct": -2.15
   },
   {
    "symbol": "DIS",
@@ -23770,11 +23770,11 @@
     },
     {
      "name": "valuation",
-     "score": 43.3,
+     "score": 43.2,
      "weight": 20,
      "reasons": [
       "P/E 34.9",
-      "1.09x the sector median P/E of 31.8"
+      "1.10x the sector median P/E of 31.8"
      ]
     },
     {
@@ -23906,6 +23906,105 @@
    "change_pct": -0.42
   },
   {
+   "symbol": "CHRW",
+   "score": 61.2,
+   "coverage_pct": 100.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -13.1% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 41.7,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -13.3% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 87.5,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 31.8%",
+      "Net margin 3.62% vs 3.81% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 1.63x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 100,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 26 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 75.5,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.59x equity"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 81.1,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 1.53"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 53.9,
+     "weight": 20,
+     "reasons": [
+      "P/E 30.4",
+      "0.96x the sector median P/E of 31.8"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 71.7,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 1.7%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 52% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 11.6,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-12.6 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "C.H. Robinson",
+   "sector": "INDUSTRIALS",
+   "price": 146.9,
+   "market": "US",
+   "change_pct": -0.14
+  },
+  {
    "symbol": "ROP",
    "score": 61.2,
    "coverage_pct": 92.0,
@@ -24004,204 +24103,6 @@
    "price": 492.57,
    "market": "US",
    "change_pct": 1.46
-  },
-  {
-   "symbol": "CHRW",
-   "score": 61.1,
-   "coverage_pct": 100.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 0,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -13.1% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 41.7,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -13.3% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 87.5,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 31.8%",
-      "Net margin 3.62% vs 3.81% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 1.63x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 100,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 26 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 75.5,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.59x equity"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 81.1,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 1.53"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 53.8,
-     "weight": 20,
-     "reasons": [
-      "P/E 30.5",
-      "0.96x the sector median P/E of 31.8"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 71.6,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 1.7%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 52% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 11.6,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-12.6 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "C.H. Robinson",
-   "sector": "INDUSTRIALS",
-   "price": 147.1,
-   "market": "US",
-   "change_pct": -0.44
-  },
-  {
-   "symbol": "HWM",
-   "score": 61.1,
-   "coverage_pct": 100.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 68.4,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 13.4% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 100.0,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 49.5% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 97.5,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 28.2%",
-      "Net margin 18.27% vs 8.28% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 94.6,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 1.18x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 64.0,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 79 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 76.5,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.57x equity"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 100,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 2.13"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 2.2,
-     "weight": 20,
-     "reasons": [
-      "P/E 61.6",
-      "1.94x the sector median P/E of 31.8"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 52.5,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.2%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 12% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 29.0,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "+13.5 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Howmet Aerospace",
-   "sector": "INDUSTRIALS",
-   "price": 228.64,
-   "market": "US",
-   "change_pct": -1.17
   },
   {
    "symbol": "NI",
@@ -24505,6 +24406,105 @@
    "change_pct": 2.56
   },
   {
+   "symbol": "HWM",
+   "score": 61.0,
+   "coverage_pct": 100.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 68.4,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 13.4% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 100.0,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 49.5% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 97.5,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 28.2%",
+      "Net margin 18.27% vs 8.28% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 94.6,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 1.18x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 64.0,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 79 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 76.5,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.57x equity"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 100,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 2.13"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 1.5,
+     "weight": 20,
+     "reasons": [
+      "P/E 62.3",
+      "1.96x the sector median P/E of 31.8"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 52.5,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 0.2%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 12% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 29.0,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "+13.5 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Howmet Aerospace",
+   "sector": "INDUSTRIALS",
+   "price": 230.9878,
+   "market": "US",
+   "change_pct": 1.03
+  },
+  {
    "symbol": "WMB",
    "score": 61.0,
    "coverage_pct": 100.0,
@@ -24673,7 +24673,7 @@
      "weight": 20,
      "reasons": [
       "P/E 33.9",
-      "1.39x the sector median P/E of 24.4"
+      "1.39x the sector median P/E of 24.3"
      ]
     },
     {
@@ -24811,10 +24811,10 @@
     },
     {
      "name": "valuation",
-     "score": 86.1,
+     "score": 86.0,
      "weight": 20,
      "reasons": [
-      "P/E 12.6",
+      "P/E 12.7",
       "0.73x the sector median P/E of 17.3"
      ]
     },
@@ -24839,7 +24839,7 @@
     },
     {
      "name": "price_to_book",
-     "score": 65.3,
+     "score": 65.2,
      "weight": 12,
      "reasons": [
       "Price is 1.00x book value (2025)"
@@ -24849,9 +24849,107 @@
    "red_flags": [],
    "name": "KeyCorp",
    "sector": "FINANCIALS",
-   "price": 19.22,
+   "price": 19.25,
    "market": "US",
-   "change_pct": -1.28
+   "change_pct": 0.16
+  },
+  {
+   "symbol": "NWSA",
+   "score": 60.8,
+   "coverage_pct": 100.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 24.6,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -3.0% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 94.7,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 58.2% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 60.1,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 6.7%",
+      "Net margin 6.35% vs 1.51% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 4.13x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 71.2,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 67 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 90.7,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.23x equity"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 84.9,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 1.62"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 51.1,
+     "weight": 20,
+     "reasons": [
+      "P/E 24.9",
+      "1.08x the sector median P/E of 23.1"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 0.0,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 0.0%",
+      "Paid a cash dividend in 0 of the last 5 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 46.3,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-5.6 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "News Corp (Class A)",
+   "sector": "COMMUNICATION SERVICES",
+   "price": 25.62,
+   "market": "US",
+   "change_pct": -2.21
   },
   {
    "symbol": "TMO",
@@ -25253,104 +25351,6 @@
    "change_pct": 0.22
   },
   {
-   "symbol": "NWSA",
-   "score": 60.4,
-   "coverage_pct": 100.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 24.6,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -3.0% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 94.7,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 58.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 60.1,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 6.7%",
-      "Net margin 6.35% vs 1.51% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 4.13x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 71.2,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 67 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 90.7,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.23x equity"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 84.9,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 1.62"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 49.2,
-     "weight": 20,
-     "reasons": [
-      "P/E 25.4",
-      "1.10x the sector median P/E of 23.1"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%",
-      "Paid a cash dividend in 0 of the last 5 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 46.3,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-5.6 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "News Corp (Class A)",
-   "sector": "COMMUNICATION SERVICES",
-   "price": 26.2,
-   "market": "US",
-   "change_pct": 1.43
-  },
-  {
    "symbol": "ODFL",
    "score": 60.4,
    "coverage_pct": 100.0,
@@ -25415,7 +25415,7 @@
     },
     {
      "name": "valuation",
-     "score": 37.1,
+     "score": 37.0,
      "weight": 20,
      "reasons": [
       "P/E 37.6",
@@ -25615,7 +25615,7 @@
     },
     {
      "name": "valuation",
-     "score": 63.8,
+     "score": 63.9,
      "weight": 20,
      "reasons": [
       "P/E 23.0",
@@ -25645,9 +25645,9 @@
    "red_flags": [],
    "name": "PepsiCo",
    "sector": "CONSUMER STAPLES",
-   "price": 138.17,
+   "price": 138.03,
    "market": "US",
-   "change_pct": -0.96
+   "change_pct": 0.0
   },
   {
    "symbol": "O",
@@ -25912,11 +25912,11 @@
     },
     {
      "name": "valuation",
-     "score": 53.7,
+     "score": 53.6,
      "weight": 20,
      "reasons": [
       "P/E 25.1",
-      "1.03x the sector median P/E of 24.4"
+      "1.03x the sector median P/E of 24.3"
      ]
     },
     {
@@ -26563,8 +26563,8 @@
      "score": 0.0,
      "weight": 20,
      "reasons": [
-      "P/E 204.4",
-      "5.77x the sector median P/E of 35.4"
+      "P/E 200.8",
+      "5.66x the sector median P/E of 35.4"
      ]
     },
     {
@@ -26589,9 +26589,9 @@
    "red_flags": [],
    "name": "Everpure",
    "sector": "INFORMATION TECHNOLOGY",
-   "price": 112.41,
+   "price": 110.44,
    "market": "US",
-   "change_pct": -5.79
+   "change_pct": -1.75
   },
   {
    "symbol": "GEV",
@@ -26663,7 +26663,7 @@
      "weight": 20,
      "reasons": [
       "P/E 44.4",
-      "1.39x the sector median P/E of 31.8"
+      "1.40x the sector median P/E of 31.8"
      ]
     },
     {
@@ -26891,7 +26891,7 @@
    "sector": "INDUSTRIALS",
    "price": 241.52,
    "market": "US",
-   "change_pct": -0.65
+   "change_pct": -0.51
   },
   {
    "symbol": "CMS",
@@ -27408,7 +27408,7 @@
     },
     {
      "name": "valuation",
-     "score": 40.2,
+     "score": 40.1,
      "weight": 20,
      "reasons": [
       "P/E 36.2",
@@ -27508,7 +27508,7 @@
     },
     {
      "name": "valuation",
-     "score": 32.7,
+     "score": 32.6,
      "weight": 20,
      "reasons": [
       "P/E 39.5",
@@ -27883,7 +27883,7 @@
     },
     {
      "name": "valuation",
-     "score": 15.3,
+     "score": 15.2,
      "weight": 20,
      "reasons": [
       "P/E 49.8",
@@ -28156,11 +28156,11 @@
     },
     {
      "name": "valuation",
-     "score": 49.6,
+     "score": 49.5,
      "weight": 20,
      "reasons": [
       "P/E 26.3",
-      "1.08x the sector median P/E of 24.4"
+      "1.08x the sector median P/E of 24.3"
      ]
     },
     {
@@ -28354,7 +28354,7 @@
     },
     {
      "name": "valuation",
-     "score": 75.8,
+     "score": 75.7,
      "weight": 20,
      "reasons": [
       "P/E 22.6",
@@ -28384,9 +28384,9 @@
    "red_flags": [],
    "name": "Otis Worldwide",
    "sector": "INDUSTRIALS",
-   "price": 79.24,
+   "price": 79.25,
    "market": "US",
-   "change_pct": 1.05
+   "change_pct": 0.01
   },
   {
    "symbol": "WEC",
@@ -29098,11 +29098,11 @@
     },
     {
      "name": "valuation",
-     "score": 71.7,
+     "score": 71.6,
      "weight": 20,
      "reasons": [
       "P/E 20.2",
-      "0.83x the sector median P/E of 24.4"
+      "0.83x the sector median P/E of 24.3"
      ]
     },
     {
@@ -29131,106 +29131,6 @@
    "price": 239.53,
    "market": "US",
    "change_pct": 0.61
-  },
-  {
-   "symbol": "CARR",
-   "score": 58.2,
-   "coverage_pct": 100.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 40.3,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 2.1% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 29.3,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -25.1% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 45.5,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 10.5%",
-      "Net margin 6.82% vs 17.31% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 97.3,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 1.24x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 91.2,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 41 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 68.2,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.84x equity",
-      "Profit covers interest 4.7x"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 62.0,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 1.20"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 48.5,
-     "weight": 20,
-     "reasons": [
-      "P/E 32.6",
-      "1.02x the sector median P/E of 31.8"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 66.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 1.2%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 39% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 18.0,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-3.0 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Carrier Global",
-   "sector": "INDUSTRIALS",
-   "price": 56.04,
-   "market": "US",
-   "change_pct": -0.71
   },
   {
    "symbol": "EQIX",
@@ -29430,6 +29330,106 @@
    "price": 29.43,
    "market": "US",
    "change_pct": 1.8
+  },
+  {
+   "symbol": "CARR",
+   "score": 58.1,
+   "coverage_pct": 100.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 40.3,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 2.1% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 29.3,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -25.1% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 45.5,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 10.5%",
+      "Net margin 6.82% vs 17.31% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 97.3,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 1.24x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 91.2,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 41 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 68.2,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.84x equity",
+      "Profit covers interest 4.7x"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 62.0,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 1.20"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 48.4,
+     "weight": 20,
+     "reasons": [
+      "P/E 32.6",
+      "1.02x the sector median P/E of 31.8"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 66.0,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 1.2%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 39% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 18.0,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-3.0 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Carrier Global",
+   "sector": "INDUSTRIALS",
+   "price": 56.04,
+   "market": "US",
+   "change_pct": -0.71
   },
   {
    "symbol": "STT",
@@ -30144,7 +30144,7 @@
     },
     {
      "name": "valuation",
-     "score": 49.6,
+     "score": 49.5,
      "weight": 20,
      "reasons": [
       "P/E 32.1",
@@ -30848,7 +30848,7 @@
   },
   {
    "symbol": "MCD",
-   "score": 57.3,
+   "score": 57.2,
    "coverage_pct": 92.0,
    "signal": "HOLD",
    "factors": [
@@ -30910,11 +30910,11 @@
     },
     {
      "name": "valuation",
-     "score": 58.1,
+     "score": 58.0,
      "weight": 20,
      "reasons": [
       "P/E 23.8",
-      "0.98x the sector median P/E of 24.4"
+      "0.98x the sector median P/E of 24.3"
      ]
     },
     {
@@ -31517,104 +31517,6 @@
    "change_pct": -5.6
   },
   {
-   "symbol": "WYNN",
-   "score": 56.4,
-   "coverage_pct": 100.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 90.8,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 23.9% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 65.3,
-     "weight": 8,
-     "reasons": [
-      "Turned from loss to profit",
-      "At least one loss-making year in the period"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 87.5,
-     "weight": 6,
-     "reasons": [
-      "Net margin 4.59% vs -11.28% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 2.90x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 100,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 12 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 0.0,
-     "weight": 12,
-     "reasons": [
-      "Negative equity"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 85.3,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 1.63"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 49.4,
-     "weight": 20,
-     "reasons": [
-      "P/E 26.4",
-      "1.08x the sector median P/E of 24.4"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%",
-      "Paid a cash dividend in 0 of the last 5 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 0.0,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-40.2 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Wynn Resorts",
-   "sector": "CONSUMER DISCRETIONARY",
-   "price": 82.85,
-   "market": "US",
-   "change_pct": 1.16
-  },
-  {
    "symbol": "AKAM",
    "score": 56.3,
    "coverage_pct": 88.0,
@@ -31911,6 +31813,104 @@
    "change_pct": 8.31
   },
   {
+   "symbol": "WYNN",
+   "score": 56.3,
+   "coverage_pct": 100.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 90.8,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 23.9% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 65.3,
+     "weight": 8,
+     "reasons": [
+      "Turned from loss to profit",
+      "At least one loss-making year in the period"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 87.5,
+     "weight": 6,
+     "reasons": [
+      "Net margin 4.59% vs -11.28% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 2.90x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 100,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 12 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 0.0,
+     "weight": 12,
+     "reasons": [
+      "Negative equity"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 85.3,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 1.63"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 49.3,
+     "weight": 20,
+     "reasons": [
+      "P/E 26.4",
+      "1.08x the sector median P/E of 24.3"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 0.0,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 0.0%",
+      "Paid a cash dividend in 0 of the last 5 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 0.0,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-40.2 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Wynn Resorts",
+   "sector": "CONSUMER DISCRETIONARY",
+   "price": 82.85,
+   "market": "US",
+   "change_pct": 1.16
+  },
+  {
    "symbol": "VRT",
    "score": 56.2,
    "coverage_pct": 100.0,
@@ -31981,7 +31981,7 @@
      "weight": 20,
      "reasons": [
       "P/E 56.2",
-      "1.76x the sector median P/E of 31.8"
+      "1.77x the sector median P/E of 31.8"
      ]
     },
     {
@@ -32178,7 +32178,7 @@
      "weight": 20,
      "reasons": [
       "P/E 10.0",
-      "0.41x the sector median P/E of 24.4"
+      "0.41x the sector median P/E of 24.3"
      ]
     },
     {
@@ -32471,11 +32471,11 @@
     },
     {
      "name": "valuation",
-     "score": 28.8,
+     "score": 28.7,
      "weight": 20,
      "reasons": [
       "P/E 33.8",
-      "1.39x the sector median P/E of 24.4"
+      "1.39x the sector median P/E of 24.3"
      ]
     },
     {
@@ -33042,7 +33042,7 @@
      "weight": 20,
      "reasons": [
       "P/E 13.0",
-      "0.53x the sector median P/E of 24.4"
+      "0.53x the sector median P/E of 24.3"
      ]
     },
     {
@@ -33203,10 +33203,10 @@
     },
     {
      "name": "valuation",
-     "score": 54.3,
+     "score": 54.4,
      "weight": 20,
      "reasons": [
-      "P/E 19.3",
+      "P/E 19.2",
       "1.11x the sector median P/E of 17.3"
      ]
     },
@@ -33231,7 +33231,7 @@
     },
     {
      "name": "price_to_book",
-     "score": 14.4,
+     "score": 14.5,
      "weight": 12,
      "reasons": [
       "Price is 2.35x book value (2025)"
@@ -33241,9 +33241,9 @@
    "red_flags": [],
    "name": "Northern Trust",
    "sector": "FINANCIALS",
-   "price": 168.4,
+   "price": 168.08,
    "market": "US",
-   "change_pct": -1.16
+   "change_pct": -0.83
   },
   {
    "symbol": "EXC",
@@ -33339,9 +33339,9 @@
    "red_flags": [],
    "name": "Exelon",
    "sector": "UTILITIES",
-   "price": 45.96,
+   "price": 45.92,
    "market": "US",
-   "change_pct": -0.65
+   "change_pct": 0.17
   },
   {
    "symbol": "AMP",
@@ -33713,6 +33713,104 @@
    "change_pct": -5.4
   },
   {
+   "symbol": "JBL",
+   "score": 54.5,
+   "coverage_pct": 92.0,
+   "signal": "HOLD",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 38.0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 1.2% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 81.8,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 17.4% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 93.8,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 64.6%",
+      "Net margin 2.90% vs 2.36% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 1.88x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": null,
+     "weight": 8,
+     "reasons": [
+      "Needs balance sheet data (not on the free portal page)"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 18.1,
+     "weight": 12,
+     "reasons": [
+      "Debt is 2.09x equity"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 49.3,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 0.99"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 74.3,
+     "weight": 20,
+     "reasons": [
+      "P/E 24.8",
+      "0.70x the sector median P/E of 35.4"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 0.0,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 0.0%",
+      "Paid a cash dividend in 0 of the last 5 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 23.6,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "+5.5 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Jabil",
+   "sector": "INFORMATION TECHNOLOGY",
+   "price": 242.08,
+   "market": "US",
+   "change_pct": -1.47
+  },
+  {
    "symbol": "HLT",
    "score": 54.3,
    "coverage_pct": 88.0,
@@ -33780,7 +33878,7 @@
      "weight": 20,
      "reasons": [
       "P/E 60.4",
-      "2.48x the sector median P/E of 24.4"
+      "2.48x the sector median P/E of 24.3"
      ]
     },
     {
@@ -33809,104 +33907,6 @@
    "price": 369.84,
    "market": "US",
    "change_pct": 0.25
-  },
-  {
-   "symbol": "JBL",
-   "score": 54.3,
-   "coverage_pct": 92.0,
-   "signal": "HOLD",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 38.0,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 1.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 81.8,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 17.4% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 93.8,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 64.6%",
-      "Net margin 2.90% vs 2.36% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 1.88x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": null,
-     "weight": 8,
-     "reasons": [
-      "Needs balance sheet data (not on the free portal page)"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 18.1,
-     "weight": 12,
-     "reasons": [
-      "Debt is 2.09x equity"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 49.3,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 0.99"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 73.5,
-     "weight": 20,
-     "reasons": [
-      "P/E 25.2",
-      "0.71x the sector median P/E of 35.4"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%",
-      "Paid a cash dividend in 0 of the last 5 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 23.6,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "+5.5 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Jabil",
-   "sector": "INFORMATION TECHNOLOGY",
-   "price": 245.68,
-   "market": "US",
-   "change_pct": -4.68
   },
   {
    "symbol": "FANG",
@@ -35117,11 +35117,11 @@
     },
     {
      "name": "valuation",
-     "score": 36.4,
+     "score": 36.3,
      "weight": 20,
      "reasons": [
       "P/E 30.4",
-      "1.25x the sector median P/E of 24.4"
+      "1.25x the sector median P/E of 24.3"
      ]
     },
     {
@@ -35390,7 +35390,7 @@
     },
     {
      "name": "valuation",
-     "score": 28.5,
+     "score": 28.4,
      "weight": 20,
      "reasons": [
       "P/E 41.4",
@@ -35689,7 +35689,7 @@
     },
     {
      "name": "valuation",
-     "score": 3.4,
+     "score": 3.3,
      "weight": 20,
      "reasons": [
       "P/E 60.6",
@@ -35820,6 +35820,82 @@
    "price": 208.37,
    "market": "US",
    "change_pct": 2.16
+  },
+  {
+   "symbol": "APO",
+   "score": 52.4,
+   "coverage_pct": 100.0,
+   "signal": "SELL",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 100,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 43.0% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 65.3,
+     "weight": 8,
+     "reasons": [
+      "Turned from loss to profit",
+      "At least one loss-making year in the period"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 71.1,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 15.0%",
+      "Net margin 10.90% vs -29.29% at the start of the period"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 45.3,
+     "weight": 20,
+     "reasons": [
+      "P/E 21.3",
+      "1.23x the sector median P/E of 17.3"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 71.6,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 1.7%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 36% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 7.4,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-18.9 points vs KSE-100 over about a year"
+     ]
+    },
+    {
+     "name": "price_to_book",
+     "score": 5.1,
+     "weight": 12,
+     "reasons": [
+      "Price is 2.99x book value (2025)"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Apollo Global Management",
+   "sector": "FINANCIALS",
+   "price": 118.07,
+   "market": "US",
+   "change_pct": -2.02
   },
   {
    "symbol": "OXY",
@@ -36484,7 +36560,7 @@
      "weight": 20,
      "reasons": [
       "P/E 380.2",
-      "15.61x the sector median P/E of 24.4"
+      "15.63x the sector median P/E of 24.3"
      ]
     },
     {
@@ -36684,82 +36760,6 @@
    "price": 332.15,
    "market": "US",
    "change_pct": 0.99
-  },
-  {
-   "symbol": "APO",
-   "score": 51.7,
-   "coverage_pct": 100.0,
-   "signal": "SELL",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 100,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 43.0% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 65.3,
-     "weight": 8,
-     "reasons": [
-      "Turned from loss to profit",
-      "At least one loss-making year in the period"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 71.1,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 15.0%",
-      "Net margin 10.90% vs -29.29% at the start of the period"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 43.4,
-     "weight": 20,
-     "reasons": [
-      "P/E 21.8",
-      "1.26x the sector median P/E of 17.3"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 71.2,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 1.6%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 36% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 7.4,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-18.9 points vs KSE-100 over about a year"
-     ]
-    },
-    {
-     "name": "price_to_book",
-     "score": 4.5,
-     "weight": 12,
-     "reasons": [
-      "Price is 3.05x book value (2025)"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Apollo Global Management",
-   "sector": "FINANCIALS",
-   "price": 120.51,
-   "market": "US",
-   "change_pct": -3.03
   },
   {
    "symbol": "AON",
@@ -37233,7 +37233,7 @@
   },
   {
    "symbol": "MMM",
-   "score": 51.2,
+   "score": 51.1,
    "coverage_pct": 100.0,
    "signal": "SELL",
    "factors": [
@@ -37298,7 +37298,7 @@
     },
     {
      "name": "valuation",
-     "score": 49.8,
+     "score": 49.7,
      "weight": 20,
      "reasons": [
       "P/E 32.0",
@@ -37396,11 +37396,11 @@
     },
     {
      "name": "valuation",
-     "score": 70.2,
+     "score": 70.1,
      "weight": 20,
      "reasons": [
       "P/E 20.6",
-      "0.85x the sector median P/E of 24.4"
+      "0.85x the sector median P/E of 24.3"
      ]
     },
     {
@@ -37598,7 +37598,7 @@
      "weight": 20,
      "reasons": [
       "P/E 80.5",
-      "3.30x the sector median P/E of 24.4"
+      "3.31x the sector median P/E of 24.3"
      ]
     },
     {
@@ -39689,6 +39689,106 @@
    "change_pct": -4.58
   },
   {
+   "symbol": "WY",
+   "score": 48.6,
+   "coverage_pct": 100.0,
+   "signal": "SELL",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -12.1% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 24.0,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -43.8% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 30.2,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 3.4%",
+      "Net margin 4.69% vs 18.46% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 2.00x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 95.4,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 36 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 65.3,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.59x equity",
+      "Profit covers interest 2.7x"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 67.6,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 1.29"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 29.3,
+     "weight": 20,
+     "reasons": [
+      "P/E 44.5",
+      "1.26x the sector median P/E of 35.3"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 68.5,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 4.2%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 187% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 11.3,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-13.0 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Weyerhaeuser",
+   "sector": "REAL ESTATE",
+   "price": 20.04,
+   "market": "US",
+   "change_pct": -2.53
+  },
+  {
    "symbol": "LUV",
    "score": 48.5,
    "coverage_pct": 100.0,
@@ -39755,7 +39855,7 @@
     },
     {
      "name": "valuation",
-     "score": 4.3,
+     "score": 4.2,
      "weight": 20,
      "reasons": [
       "P/E 59.8",
@@ -39788,106 +39888,6 @@
    "price": 47.23,
    "market": "US",
    "change_pct": 0.21
-  },
-  {
-   "symbol": "WY",
-   "score": 48.5,
-   "coverage_pct": 100.0,
-   "signal": "SELL",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 0,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -12.1% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 24.0,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -43.8% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 30.2,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 3.4%",
-      "Net margin 4.69% vs 18.46% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 2.00x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 95.4,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 36 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 65.3,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.59x equity",
-      "Profit covers interest 2.7x"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 67.6,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 1.29"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 28.5,
-     "weight": 20,
-     "reasons": [
-      "P/E 44.9",
-      "1.27x the sector median P/E of 35.3"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 68.3,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 4.2%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 187% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 11.3,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-13.0 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Weyerhaeuser",
-   "sector": "REAL ESTATE",
-   "price": 20.21,
-   "market": "US",
-   "change_pct": -2.7
   },
   {
    "symbol": "TPL",
@@ -41290,6 +41290,81 @@
    "change_pct": -5.86
   },
   {
+   "symbol": "SCHW",
+   "score": 46.4,
+   "coverage_pct": 100.0,
+   "signal": "SELL",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 47.1,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 4.8% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 70.6,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 9.9% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 72.6,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 17.9%",
+      "Net margin 37.01% vs 34.60% at the start of the period"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 54.3,
+     "weight": 20,
+     "reasons": [
+      "P/E 19.3",
+      "1.11x the sector median P/E of 17.3"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 66.1,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 1.2%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 23% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 13.1,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "-10.4 points vs KSE-100 over about a year"
+     ]
+    },
+    {
+     "name": "price_to_book",
+     "score": 3.7,
+     "weight": 12,
+     "reasons": [
+      "Price is 3.13x book value (2025)"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Charles Schwab Corporation",
+   "sector": "FINANCIALS",
+   "price": 89.6,
+   "market": "US",
+   "change_pct": -0.32
+  },
+  {
    "symbol": "KKR",
    "score": 46.4,
    "coverage_pct": 62.2,
@@ -41360,82 +41435,7 @@
    "sector": "FINANCIALS",
    "price": 94.77,
    "market": "US",
-   "change_pct": -2.06
-  },
-  {
-   "symbol": "SCHW",
-   "score": 46.3,
-   "coverage_pct": 100.0,
-   "signal": "SELL",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 47.1,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 4.8% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 70.6,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 9.9% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 72.6,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 17.9%",
-      "Net margin 37.01% vs 34.60% at the start of the period"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 54.0,
-     "weight": 20,
-     "reasons": [
-      "P/E 19.3",
-      "1.12x the sector median P/E of 17.3"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 66.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 1.2%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 23% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 13.1,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "-10.4 points vs KSE-100 over about a year"
-     ]
-    },
-    {
-     "name": "price_to_book",
-     "score": 3.6,
-     "weight": 12,
-     "reasons": [
-      "Price is 3.14x book value (2025)"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Charles Schwab Corporation",
-   "sector": "FINANCIALS",
-   "price": 89.89,
-   "market": "US",
-   "change_pct": -0.71
+   "change_pct": 0.0
   },
   {
    "symbol": "BLK",
@@ -41583,9 +41583,9 @@
    "red_flags": [],
    "name": "Intercontinental Exchange",
    "sector": "FINANCIALS",
-   "price": 176.49,
+   "price": 176.48,
    "market": "US",
-   "change_pct": -0.1
+   "change_pct": -0.01
   },
   {
    "symbol": "KR",
@@ -41682,9 +41682,9 @@
    "red_flags": [],
    "name": "Kroger",
    "sector": "CONSUMER STAPLES",
-   "price": 70.3,
+   "price": 70.25,
    "market": "US",
-   "change_pct": 3.76
+   "change_pct": -0.07
   },
   {
    "symbol": "SWKS",
@@ -41881,7 +41881,7 @@
     }
    ],
    "red_flags": [],
-   "name": "Vistra Corp .",
+   "name": "Vistra Corp.",
    "sector": "UTILITIES",
    "price": 129.05,
    "market": "US",
@@ -42356,7 +42356,7 @@
    "sector": "CONSUMER STAPLES",
    "price": 25.54,
    "market": "US",
-   "change_pct": 0.35
+   "change_pct": 1.96
   },
   {
    "symbol": "PFG",
@@ -42634,105 +42634,6 @@
    "change_pct": 0.87
   },
   {
-   "symbol": "KEYS",
-   "score": 44.9,
-   "coverage_pct": 100.0,
-   "signal": "SELL",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 34.0,
-     "weight": 12,
-     "reasons": [
-      "Sales grew -0.3% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 42.6,
-     "weight": 8,
-     "reasons": [
-      "EPS grew -7.4% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 59.0,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 14.5%",
-      "Net margin 15.81% vs 20.74% at the start of the period"
-     ]
-    },
-    {
-     "name": "cash_flow_quality",
-     "score": 100.0,
-     "weight": 12,
-     "reasons": [
-      "Operating cash flow is 1.57x reported profit"
-     ]
-    },
-    {
-     "name": "cash_conversion_cycle",
-     "score": 5.9,
-     "weight": 8,
-     "reasons": [
-      "Cash conversion cycle 188 days"
-     ]
-    },
-    {
-     "name": "debt",
-     "score": 89.7,
-     "weight": 12,
-     "reasons": [
-      "Debt is 0.43x equity",
-      "Profit covers interest 9.1x"
-     ]
-    },
-    {
-     "name": "liquidity",
-     "score": 100,
-     "weight": 6,
-     "reasons": [
-      "Current ratio 2.35"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 11.3,
-     "weight": 20,
-     "reasons": [
-      "P/E 59.4",
-      "1.68x the sector median P/E of 35.4"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 0.0,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.0%",
-      "Paid a cash dividend in 0 of the last 5 fiscal years on record"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 40.0,
-     "weight": 6,
-     "reasons": [
-      "Price is below its 200-day average",
-      "+32.4 points vs KSE-100 over about a year"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Keysight Technologies",
-   "sector": "INFORMATION TECHNOLOGY",
-   "price": 291.74,
-   "market": "US",
-   "change_pct": -3.73
-  },
-  {
    "symbol": "CIEN",
    "score": 44.8,
    "coverage_pct": 100.0,
@@ -42801,8 +42702,8 @@
      "score": 0.0,
      "weight": 20,
      "reasons": [
-      "P/E 327.1",
-      "9.23x the sector median P/E of 35.4"
+      "P/E 320.0",
+      "9.03x the sector median P/E of 35.4"
      ]
     },
     {
@@ -42827,9 +42728,9 @@
    "red_flags": [],
    "name": "Ciena",
    "sector": "INFORMATION TECHNOLOGY",
-   "price": 278.01,
+   "price": 272.04,
    "market": "US",
-   "change_pct": -5.25
+   "change_pct": -2.15
   },
   {
    "symbol": "EL",
@@ -43200,13 +43101,13 @@
      "score": 0.0,
      "weight": 20,
      "reasons": [
-      "P/E 266.5",
-      "10.94x the sector median P/E of 24.4"
+      "P/E 269.2",
+      "11.07x the sector median P/E of 24.3"
      ]
     },
     {
      "name": "dividend",
-     "score": 64.0,
+     "score": 63.8,
      "weight": 10,
      "reasons": [
       "Dividend yield 3.3%",
@@ -43227,9 +43128,108 @@
    "red_flags": [],
    "name": "Genuine Parts Company",
    "sector": "CONSUMER DISCRETIONARY",
-   "price": 125.25,
+   "price": 126.54,
    "market": "US",
-   "change_pct": 1.96
+   "change_pct": 1.03
+  },
+  {
+   "symbol": "KEYS",
+   "score": 44.5,
+   "coverage_pct": 100.0,
+   "signal": "SELL",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 34.0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew -0.3% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 42.6,
+     "weight": 8,
+     "reasons": [
+      "EPS grew -7.4% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 59.0,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 14.5%",
+      "Net margin 15.81% vs 20.74% at the start of the period"
+     ]
+    },
+    {
+     "name": "cash_flow_quality",
+     "score": 100.0,
+     "weight": 12,
+     "reasons": [
+      "Operating cash flow is 1.57x reported profit"
+     ]
+    },
+    {
+     "name": "cash_conversion_cycle",
+     "score": 5.9,
+     "weight": 8,
+     "reasons": [
+      "Cash conversion cycle 188 days"
+     ]
+    },
+    {
+     "name": "debt",
+     "score": 89.7,
+     "weight": 12,
+     "reasons": [
+      "Debt is 0.43x equity",
+      "Profit covers interest 9.1x"
+     ]
+    },
+    {
+     "name": "liquidity",
+     "score": 100,
+     "weight": 6,
+     "reasons": [
+      "Current ratio 2.35"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 9.1,
+     "weight": 20,
+     "reasons": [
+      "P/E 61.6",
+      "1.74x the sector median P/E of 35.4"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 0.0,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 0.0%",
+      "Paid a cash dividend in 0 of the last 5 fiscal years on record"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 40.0,
+     "weight": 6,
+     "reasons": [
+      "Price is below its 200-day average",
+      "+32.4 points vs KSE-100 over about a year"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Keysight Technologies",
+   "sector": "INFORMATION TECHNOLOGY",
+   "price": 302.66,
+   "market": "US",
+   "change_pct": 3.74
   },
   {
    "symbol": "MCO",
@@ -43470,11 +43470,11 @@
     },
     {
      "name": "valuation",
-     "score": 35.6,
+     "score": 35.5,
      "weight": 20,
      "reasons": [
       "P/E 30.7",
-      "1.26x the sector median P/E of 24.4"
+      "1.26x the sector median P/E of 24.3"
      ]
     },
     {
@@ -43502,81 +43502,6 @@
    "price": 91.07,
    "market": "US",
    "change_pct": 0.24
-  },
-  {
-   "symbol": "CBOE",
-   "score": 44.0,
-   "coverage_pct": 100.0,
-   "signal": "SELL",
-   "factors": [
-    {
-     "name": "revenue_growth",
-     "score": 50.0,
-     "weight": 12,
-     "reasons": [
-      "Sales grew 6.0% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "earnings_growth",
-     "score": 100.0,
-     "weight": 8,
-     "reasons": [
-      "EPS grew 68.2% a year over 3 year(s)"
-     ]
-    },
-    {
-     "name": "profitability",
-     "score": 88.3,
-     "weight": 6,
-     "reasons": [
-      "Return on equity 21.4%",
-      "Net margin 23.33% vs 5.94% at the start of the period"
-     ]
-    },
-    {
-     "name": "valuation",
-     "score": 6.5,
-     "weight": 20,
-     "reasons": [
-      "P/E 35.6",
-      "2.06x the sector median P/E of 17.3"
-     ]
-    },
-    {
-     "name": "dividend",
-     "score": 59.7,
-     "weight": 10,
-     "reasons": [
-      "Dividend yield 0.7%",
-      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
-      "Pays out 26% of earnings"
-     ]
-    },
-    {
-     "name": "price_trend",
-     "score": 100.0,
-     "weight": 6,
-     "reasons": [
-      "Price is above its 200-day average",
-      "+40.7 points vs KSE-100 over about a year"
-     ]
-    },
-    {
-     "name": "price_to_book",
-     "score": 0,
-     "weight": 12,
-     "reasons": [
-      "Price is 7.54x book value (2025)"
-     ]
-    }
-   ],
-   "red_flags": [],
-   "name": "Cboe Global Markets",
-   "sector": "FINANCIALS",
-   "price": 371.25,
-   "market": "US",
-   "change_pct": 0.41
   },
   {
    "symbol": "SBUX",
@@ -43646,7 +43571,7 @@
      "weight": 20,
      "reasons": [
       "P/E 49.5",
-      "2.03x the sector median P/E of 24.4"
+      "2.03x the sector median P/E of 24.3"
      ]
     },
     {
@@ -43675,6 +43600,81 @@
    "price": 109.37,
    "market": "US",
    "change_pct": -0.03
+  },
+  {
+   "symbol": "CBOE",
+   "score": 43.9,
+   "coverage_pct": 100.0,
+   "signal": "STRONG_SELL",
+   "factors": [
+    {
+     "name": "revenue_growth",
+     "score": 50.0,
+     "weight": 12,
+     "reasons": [
+      "Sales grew 6.0% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "earnings_growth",
+     "score": 100.0,
+     "weight": 8,
+     "reasons": [
+      "EPS grew 68.2% a year over 3 year(s)"
+     ]
+    },
+    {
+     "name": "profitability",
+     "score": 88.3,
+     "weight": 6,
+     "reasons": [
+      "Return on equity 21.4%",
+      "Net margin 23.33% vs 5.94% at the start of the period"
+     ]
+    },
+    {
+     "name": "valuation",
+     "score": 6.3,
+     "weight": 20,
+     "reasons": [
+      "P/E 36.0",
+      "2.08x the sector median P/E of 17.3"
+     ]
+    },
+    {
+     "name": "dividend",
+     "score": 59.6,
+     "weight": 10,
+     "reasons": [
+      "Dividend yield 0.7%",
+      "Paid a cash dividend in 5 of the last 5 fiscal years on record",
+      "Pays out 26% of earnings"
+     ]
+    },
+    {
+     "name": "price_trend",
+     "score": 100.0,
+     "weight": 6,
+     "reasons": [
+      "Price is above its 200-day average",
+      "+40.7 points vs KSE-100 over about a year"
+     ]
+    },
+    {
+     "name": "price_to_book",
+     "score": 0,
+     "weight": 12,
+     "reasons": [
+      "Price is 7.62x book value (2025)"
+     ]
+    }
+   ],
+   "red_flags": [],
+   "name": "Cboe Global Markets",
+   "sector": "FINANCIALS",
+   "price": 375.4518,
+   "market": "US",
+   "change_pct": 1.13
   },
   {
    "symbol": "MAR",
@@ -43740,11 +43740,11 @@
     },
     {
      "name": "valuation",
-     "score": 8.6,
+     "score": 8.5,
      "weight": 20,
      "reasons": [
       "P/E 44.5",
-      "1.83x the sector median P/E of 24.4"
+      "1.83x the sector median P/E of 24.3"
      ]
     },
     {
@@ -43939,7 +43939,7 @@
     },
     {
      "name": "valuation",
-     "score": 32.6,
+     "score": 32.5,
      "weight": 20,
      "reasons": [
       "P/E 39.6",
@@ -44516,7 +44516,7 @@
      "weight": 20,
      "reasons": [
       "P/E 43.1",
-      "1.77x the sector median P/E of 24.4"
+      "1.77x the sector median P/E of 24.3"
      ]
     },
     {
@@ -44990,7 +44990,7 @@
      "weight": 20,
      "reasons": [
       "P/E 50.6",
-      "2.08x the sector median P/E of 24.4"
+      "2.08x the sector median P/E of 24.3"
      ]
     },
     {
@@ -45361,11 +45361,11 @@
     },
     {
      "name": "valuation",
-     "score": 56.8,
+     "score": 56.7,
      "weight": 20,
      "reasons": [
       "P/E 29.4",
-      "0.92x the sector median P/E of 31.8"
+      "0.93x the sector median P/E of 31.8"
      ]
     },
     {
@@ -45636,8 +45636,8 @@
      "score": 0.0,
      "weight": 20,
      "reasons": [
-      "P/E 84.6",
-      "2.66x the sector median P/E of 31.8"
+      "P/E 84.0",
+      "2.64x the sector median P/E of 31.8"
      ]
     },
     {
@@ -45662,9 +45662,9 @@
    "red_flags": [],
    "name": "Generac",
    "sector": "INDUSTRIALS",
-   "price": 227.56,
+   "price": 226.02,
    "market": "US",
-   "change_pct": -3.07
+   "change_pct": -0.68
   },
   {
    "symbol": "NDAQ",
@@ -45739,7 +45739,7 @@
    "sector": "FINANCIALS",
    "price": 111.24,
    "market": "US",
-   "change_pct": -0.3
+   "change_pct": -0.03
   },
   {
    "symbol": "FDS",
@@ -46063,9 +46063,9 @@
    ],
    "name": "Centene Corporation",
    "sector": "HEALTH CARE",
-   "price": 65.27,
+   "price": 65.8304,
    "market": "US",
-   "change_pct": 0.55
+   "change_pct": 0.86
   },
   {
    "symbol": "ABBV",

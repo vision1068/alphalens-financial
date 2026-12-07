@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T13:52:27+00:00",
+  "generated_at": "2026-12-07T04:40:32+00:00",
   "period_years": 3,
-  "companies": 66,
+  "companies": 64,
   "errors": {},
   "universe": "Shariah-compliant (KMIALLSHR) members of KSE100, plus Shariah-compliant companies with a cash dividend closing within 30 days",
   "shariah_only": true
  },
  "summary": {
-  "events": 194,
+  "events": 192,
   "median_drop_ratio": 0.89,
   "quick_recovery_share": 0.68,
   "median_recovery_days": 4
@@ -2213,41 +2213,6 @@
     }
    ]
   },
-  "PKGS": {
-   "events": 2,
-   "median_drop_ratio": 1.2850000000000001,
-   "median_recovery_days": 19.0,
-   "quick_recovery_share": 0.5,
-   "avg_capture_10d_pct": -1.5,
-   "recent": [
-    {
-     "ex_date": "2026-04-22",
-     "last_buy_date": "2026-04-21",
-     "amount_per_share": 16.0,
-     "cum_close": 758.64,
-     "yield_pct": 2.11,
-     "drop_ratio": 0.96,
-     "recovery_days": 23,
-     "recovery_known": true,
-     "capture_5d_pct": -3.21,
-     "capture_10d_pct": -1.87,
-     "capture_20d_pct": 0.95
-    },
-    {
-     "ex_date": "2025-04-21",
-     "last_buy_date": "2025-04-18",
-     "amount_per_share": 15.0,
-     "cum_close": 524.03,
-     "yield_pct": 2.86,
-     "drop_ratio": 1.61,
-     "recovery_days": 15,
-     "recovery_known": true,
-     "capture_5d_pct": -4.19,
-     "capture_10d_pct": -1.14,
-     "capture_20d_pct": 1.96
-    }
-   ]
-  },
   "PPL": {
    "events": 8,
    "median_drop_ratio": 0.02999999999999997,
@@ -2859,37 +2824,37 @@
  "diagnostics": {
   "t1_since_feb_2026": {
    "ex_0_days_before_closure": {
-    "events": 89,
-    "median_drop_ratio": 0.1
+    "events": 88,
+    "median_drop_ratio": 0.10500000000000001
    },
    "ex_1_days_before_closure": {
-    "events": 89,
-    "median_drop_ratio": 0.89
+    "events": 88,
+    "median_drop_ratio": 0.88
    },
    "ex_2_days_before_closure": {
-    "events": 89,
-    "median_drop_ratio": -0.03
+    "events": 88,
+    "median_drop_ratio": -0.045
    },
    "ex_3_days_before_closure": {
-    "events": 89,
-    "median_drop_ratio": -0.12
+    "events": 88,
+    "median_drop_ratio": -0.125
    }
   },
   "t2_before": {
    "ex_0_days_before_closure": {
-    "events": 105,
-    "median_drop_ratio": 0.17
+    "events": 104,
+    "median_drop_ratio": 0.18
    },
    "ex_1_days_before_closure": {
-    "events": 105,
+    "events": 104,
     "median_drop_ratio": 0.12
    },
    "ex_2_days_before_closure": {
-    "events": 105,
-    "median_drop_ratio": 0.92
+    "events": 104,
+    "median_drop_ratio": 0.905
    },
    "ex_3_days_before_closure": {
-    "events": 105,
+    "events": 104,
     "median_drop_ratio": -0.1
    }
   }
