@@ -1,17 +1,17 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T04:40:41+00:00",
+  "generated_at": "2026-12-09T18:14:41+00:00",
   "period_years": 3,
-  "companies": 63,
+  "companies": 66,
   "errors": {},
   "universe": "Shariah-compliant (KMIALLSHR) members of KSE100, plus Shariah-compliant companies with a cash dividend closing within 30 days",
   "shariah_only": true
  },
  "summary": {
-  "events": 188,
+  "events": 193,
   "median_drop_ratio": 0.89,
-  "quick_recovery_share": 0.68,
-  "median_recovery_days": 4
+  "quick_recovery_share": 0.67,
+  "median_recovery_days": 4.0
  },
  "upcoming": [],
  "companies": {
@@ -47,6 +47,67 @@
      "capture_5d_pct": -1.42,
      "capture_10d_pct": -6.01,
      "capture_20d_pct": -11.48
+    }
+   ]
+  },
+  "AGP": {
+   "events": 4,
+   "median_drop_ratio": 1.615,
+   "median_recovery_days": 8.0,
+   "quick_recovery_share": 0.75,
+   "avg_capture_10d_pct": -1.81,
+   "recent": [
+    {
+     "ex_date": "2026-09-02",
+     "last_buy_date": "2026-09-01",
+     "amount_per_share": 2.0,
+     "cum_close": 168.2,
+     "yield_pct": 1.19,
+     "drop_ratio": 1.79,
+     "recovery_days": 32,
+     "recovery_known": true,
+     "capture_5d_pct": -2.92,
+     "capture_10d_pct": -9.54,
+     "capture_20d_pct": -5.84
+    },
+    {
+     "ex_date": "2026-04-13",
+     "last_buy_date": "2026-04-10",
+     "amount_per_share": 6.0,
+     "cum_close": 197.7,
+     "yield_pct": 3.03,
+     "drop_ratio": 1.49,
+     "recovery_days": 4,
+     "recovery_known": true,
+     "capture_5d_pct": 0.54,
+     "capture_10d_pct": -3.72,
+     "capture_20d_pct": -4.36
+    },
+    {
+     "ex_date": "2025-09-02",
+     "last_buy_date": "2025-09-01",
+     "amount_per_share": 2.0,
+     "cum_close": 192.02,
+     "yield_pct": 1.04,
+     "drop_ratio": 1.74,
+     "recovery_days": 12,
+     "recovery_known": true,
+     "capture_5d_pct": -0.37,
+     "capture_10d_pct": -0.62,
+     "capture_20d_pct": 5.18
+    },
+    {
+     "ex_date": "2025-03-26",
+     "last_buy_date": "2025-03-25",
+     "amount_per_share": 4.0,
+     "cum_close": 191.51,
+     "yield_pct": 2.09,
+     "drop_ratio": 0.83,
+     "recovery_days": 2,
+     "recovery_known": true,
+     "capture_5d_pct": 1.31,
+     "capture_10d_pct": 6.65,
+     "capture_20d_pct": 10.03
     }
    ]
   },
@@ -1188,6 +1249,41 @@
     }
    ]
   },
+  "HINOON": {
+   "events": 2,
+   "median_drop_ratio": 1.24,
+   "median_recovery_days": 46.5,
+   "quick_recovery_share": 0.0,
+   "avg_capture_10d_pct": -3.38,
+   "recent": [
+    {
+     "ex_date": "2026-04-22",
+     "last_buy_date": "2026-04-21",
+     "amount_per_share": 50.0,
+     "cum_close": 1035.7,
+     "yield_pct": 4.83,
+     "drop_ratio": 1.23,
+     "recovery_days": 46,
+     "recovery_known": true,
+     "capture_5d_pct": -4.4,
+     "capture_10d_pct": -2.53,
+     "capture_20d_pct": -4.09
+    },
+    {
+     "ex_date": "2025-04-18",
+     "last_buy_date": "2025-04-17",
+     "amount_per_share": 40.0,
+     "cum_close": 986.21,
+     "yield_pct": 4.06,
+     "drop_ratio": 1.25,
+     "recovery_days": 47,
+     "recovery_known": true,
+     "capture_5d_pct": -3.73,
+     "capture_10d_pct": -4.24,
+     "capture_20d_pct": -3.1
+    }
+   ]
+  },
   "HUBC": {
    "events": 7,
    "median_drop_ratio": 0.93,
@@ -1499,28 +1595,6 @@
      "capture_5d_pct": -6.13,
      "capture_10d_pct": -8.68,
      "capture_20d_pct": -9.9
-    }
-   ]
-  },
-  "KTML": {
-   "events": 1,
-   "median_drop_ratio": -3.73,
-   "median_recovery_days": 0,
-   "quick_recovery_share": 1.0,
-   "avg_capture_10d_pct": -2.98,
-   "recent": [
-    {
-     "ex_date": "2025-10-08",
-     "last_buy_date": "2025-10-07",
-     "amount_per_share": 0.4,
-     "cum_close": 68.16,
-     "yield_pct": 0.59,
-     "drop_ratio": -3.73,
-     "recovery_days": 0,
-     "recovery_known": true,
-     "capture_5d_pct": -2.79,
-     "capture_10d_pct": -2.98,
-     "capture_20d_pct": -23.81
     }
    ]
   },
@@ -2173,7 +2247,8 @@
      "recovery_days": null,
      "recovery_known": false,
      "capture_5d_pct": -1.33,
-     "capture_10d_pct": -0.98
+     "capture_10d_pct": -0.98,
+     "capture_20d_pct": -7.89
     },
     {
      "ex_date": "2026-10-20",
@@ -2768,37 +2843,37 @@
  "diagnostics": {
   "t1_since_feb_2026": {
    "ex_0_days_before_closure": {
-    "events": 86,
-    "median_drop_ratio": 0.11499999999999999
+    "events": 89,
+    "median_drop_ratio": 0.1
    },
    "ex_1_days_before_closure": {
-    "events": 86,
-    "median_drop_ratio": 0.865
+    "events": 89,
+    "median_drop_ratio": 0.89
    },
    "ex_2_days_before_closure": {
-    "events": 86,
-    "median_drop_ratio": 0.005
+    "events": 89,
+    "median_drop_ratio": -0.03
    },
    "ex_3_days_before_closure": {
-    "events": 86,
-    "median_drop_ratio": -0.125
+    "events": 89,
+    "median_drop_ratio": -0.12
    }
   },
   "t2_before": {
    "ex_0_days_before_closure": {
-    "events": 102,
-    "median_drop_ratio": 0.18
+    "events": 104,
+    "median_drop_ratio": 0.17
    },
    "ex_1_days_before_closure": {
-    "events": 102,
-    "median_drop_ratio": 0.12
+    "events": 104,
+    "median_drop_ratio": 0.135
    },
    "ex_2_days_before_closure": {
-    "events": 102,
-    "median_drop_ratio": 0.905
+    "events": 104,
+    "median_drop_ratio": 0.925
    },
    "ex_3_days_before_closure": {
-    "events": 102,
+    "events": 104,
     "median_drop_ratio": -0.1
    }
   }
