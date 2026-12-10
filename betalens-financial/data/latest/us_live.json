@@ -1,1731 +1,111 @@
 {
- "as_of": "2026-12-10T18:07:35+00:00",
+ "as_of": "2026-12-10T18:37:29+00:00",
  "prices": {
-  "APA": {
-   "price": 43.645,
-   "change": -1.245,
-   "change_pct": -2.77,
-   "volume": 2041936.0,
-   "previous_close": 44.89,
+  "PSX": {
+   "price": 244.69,
+   "change": -4.98,
+   "change_pct": -1.99,
+   "volume": 1026520.0,
+   "previous_close": 249.67,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "BLK": {
-   "price": 1111.44,
-   "change": -28.07,
-   "change_pct": -2.46,
-   "volume": 211980.0,
-   "previous_close": 1139.51,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CI": {
-   "price": 266.05,
-   "change": -2.14,
-   "change_pct": -0.8,
-   "volume": 570825.0,
-   "previous_close": 268.19,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PNR": {
-   "price": 68.32,
-   "change": -2.21,
-   "change_pct": -3.13,
-   "volume": 562166.0,
-   "previous_close": 70.53,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "COST": {
-   "price": 1071.205,
-   "change": -10.045,
-   "change_pct": -0.93,
-   "volume": 730094.0,
-   "previous_close": 1081.25,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BNY": {
-   "price": 140.295,
-   "change": -2.135,
-   "change_pct": -1.5,
-   "volume": 945696.0,
-   "previous_close": 142.43,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TRMB": {
-   "price": 53.45,
-   "change": -1.01,
-   "change_pct": -1.85,
-   "volume": 973652.0,
-   "previous_close": 54.46,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ALB": {
-   "price": 78.345,
-   "change": -3.495,
-   "change_pct": -4.27,
-   "volume": 909216.0,
-   "previous_close": 81.84,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NCLH": {
-   "price": 18.82,
-   "change": -0.25,
-   "change_pct": -1.31,
-   "volume": 5729707.0,
-   "previous_close": 19.07,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FISV": {
-   "price": 49.4,
-   "change": -2.18,
-   "change_pct": -4.23,
-   "volume": 3120497.0,
-   "previous_close": 51.58,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LNT": {
-   "price": 72.03,
-   "change": -0.46,
-   "change_pct": -0.63,
-   "volume": 989314.0,
-   "previous_close": 72.49,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GPN": {
-   "price": 87.06,
-   "change": -5.12,
-   "change_pct": -5.55,
-   "volume": 1403691.0,
-   "previous_close": 92.18,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GL": {
-   "price": 150.04,
-   "change": -4.43,
-   "change_pct": -2.87,
-   "volume": 123134.0,
-   "previous_close": 154.47,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PNC": {
-   "price": 203.05,
-   "change": -4.9,
-   "change_pct": -2.36,
-   "volume": 672992.0,
-   "previous_close": 207.95,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ALL": {
-   "price": 263.32,
-   "change": -1.82,
-   "change_pct": -0.69,
-   "volume": 413173.0,
-   "previous_close": 265.14,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EXR": {
-   "price": 158.215,
-   "change": -1.545,
-   "change_pct": -0.97,
-   "volume": 192223.0,
-   "previous_close": 159.76,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AOS": {
-   "price": 63.815,
-   "change": -1.655,
-   "change_pct": -2.53,
-   "volume": 300851.0,
-   "previous_close": 65.47,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PPL": {
-   "price": 33.965,
-   "change": -0.49,
-   "change_pct": -1.42,
-   "volume": 3486452.0,
-   "previous_close": 34.455,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DECK": {
-   "price": 74.48,
-   "change": -3.94,
-   "change_pct": -5.02,
-   "volume": 1668478.0,
-   "previous_close": 78.42,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "P": {
-   "price": 110.14,
-   "change": -3.14,
-   "change_pct": -2.77,
-   "volume": 771502.0,
-   "previous_close": 113.28,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TYL": {
-   "price": 416.165,
-   "change": -6.215,
-   "change_pct": -1.47,
-   "volume": 204279.0,
-   "previous_close": 422.38,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "KIM": {
-   "price": 25.15,
-   "change": -0.14,
-   "change_pct": -0.55,
-   "volume": 6717724.0,
-   "previous_close": 25.29,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SHW": {
-   "price": 346.7,
-   "change": -12.44,
-   "change_pct": -3.46,
-   "volume": 453151.0,
-   "previous_close": 359.14,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WELL": {
-   "price": 250.325,
-   "change": -2.085,
-   "change_pct": -0.83,
-   "volume": 618571.0,
-   "previous_close": 252.41,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "KDP": {
-   "price": 32.875,
-   "change": -1.305,
-   "change_pct": -3.82,
-   "volume": 8739965.0,
-   "previous_close": 34.18,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MDT": {
-   "price": 90.405,
-   "change": -2.595,
-   "change_pct": -2.79,
-   "volume": 3708512.0,
-   "previous_close": 93.0,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GPC": {
-   "price": 127.35,
-   "change": 3.13,
-   "change_pct": 2.52,
-   "volume": 2106427.0,
-   "previous_close": 124.22,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GEHC": {
-   "price": 77.885,
-   "change": -2.645,
-   "change_pct": -3.28,
-   "volume": 1087741.0,
-   "previous_close": 80.53,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BAC": {
-   "price": 45.55,
-   "change": -0.89,
-   "change_pct": -1.92,
-   "volume": 24478864.0,
-   "previous_close": 46.44,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DG": {
-   "price": 133.685,
-   "change": -0.985,
-   "change_pct": -0.73,
-   "volume": 928881.0,
-   "previous_close": 134.67,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DOC": {
-   "price": 20.085,
-   "change": -0.115,
-   "change_pct": -0.57,
-   "volume": 2101658.0,
-   "previous_close": 20.2,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PODD": {
-   "price": 133.22,
-   "change": -4.02,
-   "change_pct": -2.93,
-   "volume": 522326.0,
-   "previous_close": 137.24,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LDOS": {
-   "price": 143.03,
-   "change": 0.64,
-   "change_pct": 0.45,
-   "volume": 323013.0,
-   "previous_close": 142.39,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DHI": {
-   "price": 143.765,
-   "change": -4.545,
-   "change_pct": -3.06,
-   "volume": 961258.0,
-   "previous_close": 148.31,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LEN": {
-   "price": 76.39,
-   "change": -2.83,
-   "change_pct": -3.57,
-   "volume": 1571352.0,
-   "previous_close": 79.22,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MOS": {
-   "price": 20.76,
-   "change": 0.6,
-   "change_pct": 2.98,
-   "volume": 8323190.0,
-   "previous_close": 20.16,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ZBH": {
-   "price": 105.195,
-   "change": -1.915,
-   "change_pct": -1.79,
-   "volume": 593462.0,
-   "previous_close": 107.11,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PHM": {
-   "price": 123.595,
-   "change": -4.455,
-   "change_pct": -3.48,
-   "volume": 644177.0,
-   "previous_close": 128.05,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CCL": {
-   "price": 29.14,
-   "change": -0.66,
-   "change_pct": -2.21,
-   "volume": 7591554.0,
-   "previous_close": 29.8,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NRG": {
-   "price": 99.03,
-   "change": -2.42,
-   "change_pct": -2.39,
-   "volume": 1483103.0,
-   "previous_close": 101.45,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ROL": {
-   "price": 36.08,
-   "change": -1.29,
+  "IRM": {
+   "price": 103.02,
+   "change": -3.68,
    "change_pct": -3.45,
-   "volume": 2985915.0,
-   "previous_close": 37.37,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ZTS": {
-   "price": 81.055,
-   "change": -2.325,
-   "change_pct": -2.79,
-   "volume": 1112903.0,
-   "previous_close": 83.38,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ADBE": {
-   "price": 200.38,
-   "change": -7.72,
-   "change_pct": -3.71,
-   "volume": 8959561.0,
-   "previous_close": 208.1,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CARR": {
-   "price": 52.295,
-   "change": -1.875,
-   "change_pct": -3.46,
-   "volume": 2460241.0,
-   "previous_close": 54.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CHRW": {
-   "price": 145.25,
-   "change": 0.25,
-   "change_pct": 0.17,
-   "volume": 2815070.0,
-   "previous_close": 145.0,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "IDXX": {
-   "price": 704.99,
-   "change": -14.48,
-   "change_pct": -2.01,
-   "volume": 117280.0,
-   "previous_close": 719.47,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TDG": {
-   "price": 1269.43,
-   "change": -8.56,
-   "change_pct": -0.67,
-   "volume": 194585.0,
-   "previous_close": 1277.99,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MS": {
-   "price": 163.395,
-   "change": -5.045,
-   "change_pct": -3.0,
-   "volume": 2492585.0,
-   "previous_close": 168.44,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AEP": {
-   "price": 124.545,
-   "change": -3.125,
-   "change_pct": -2.45,
-   "volume": 1294020.0,
-   "previous_close": 127.67,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CRWD": {
-   "price": 236.405,
-   "change": -9.965,
-   "change_pct": -4.04,
-   "volume": 4350778.0,
-   "previous_close": 246.37,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ROST": {
-   "price": 190.225,
-   "change": -4.765,
-   "change_pct": -2.44,
-   "volume": 818626.0,
-   "previous_close": 194.99,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DDOG": {
-   "price": 179.23,
-   "change": -5.6,
-   "change_pct": -3.03,
-   "volume": 1811928.0,
-   "previous_close": 184.83,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PFE": {
-   "price": 28.435,
-   "change": 0.065,
-   "change_pct": 0.23,
-   "volume": 16052407.0,
-   "previous_close": 28.37,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PKG": {
-   "price": 239.12,
-   "change": -6.18,
-   "change_pct": -2.52,
-   "volume": 169394.0,
-   "previous_close": 245.3,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LOW": {
-   "price": 229.47,
-   "change": -5.68,
-   "change_pct": -2.42,
-   "volume": 933870.0,
-   "previous_close": 235.15,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "JBL": {
-   "price": 232.66,
-   "change": -7.53,
-   "change_pct": -3.14,
-   "volume": 268703.0,
-   "previous_close": 240.19,
+   "volume": 818686.0,
+   "previous_close": 106.7,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "CRH": {
-   "price": 91.205,
-   "change": -4.605,
-   "change_pct": -4.81,
-   "volume": 1818265.0,
+   "price": 90.72,
+   "change": -5.09,
+   "change_pct": -5.31,
+   "volume": 1955164.0,
    "previous_close": 95.81,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "CNP": {
-   "price": 41.2,
-   "change": -0.53,
-   "change_pct": -1.27,
-   "volume": 5165901.0,
-   "previous_close": 41.73,
+  "ULTA": {
+   "price": 634.12,
+   "change": -23.84,
+   "change_pct": -3.62,
+   "volume": 367393.0,
+   "previous_close": 657.96,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "HST": {
-   "price": 25.2401,
-   "change": -0.4199,
-   "change_pct": -1.64,
-   "volume": 3988587.0,
-   "previous_close": 25.66,
+  "ZBH": {
+   "price": 105.23,
+   "change": -1.88,
+   "change_pct": -1.76,
+   "volume": 639824.0,
+   "previous_close": 107.11,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "T": {
-   "price": 22.3288,
-   "change": -0.0012,
-   "change_pct": -0.01,
-   "volume": 22282760.0,
-   "previous_close": 22.33,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CTSH": {
-   "price": 62.78,
-   "change": -0.81,
-   "change_pct": -1.27,
-   "volume": 1358247.0,
-   "previous_close": 63.59,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "STLD": {
-   "price": 216.47,
-   "change": -8.7,
-   "change_pct": -3.86,
-   "volume": 272301.0,
-   "previous_close": 225.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FAST": {
-   "price": 52.3,
-   "change": -1.14,
-   "change_pct": -2.13,
-   "volume": 2097874.0,
-   "previous_close": 53.44,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "IP": {
-   "price": 29.92,
-   "change": -1.29,
-   "change_pct": -4.13,
-   "volume": 2716709.0,
-   "previous_close": 31.21,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ABNB": {
-   "price": 184.59,
+  "ALLE": {
+   "price": 183.64,
    "change": -4.99,
-   "change_pct": -2.63,
-   "volume": 2000539.0,
-   "previous_close": 189.58,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ETR": {
-   "price": 105.6,
-   "change": -1.42,
-   "change_pct": -1.33,
-   "volume": 956704.0,
-   "previous_close": 107.02,
+   "change_pct": -2.65,
+   "volume": 292593.0,
+   "previous_close": 188.63,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "VZ": {
-   "price": 47.895,
-   "change": -0.505,
-   "change_pct": -1.04,
-   "volume": 7897893.0,
+   "price": 47.9,
+   "change": -0.5,
+   "change_pct": -1.03,
+   "volume": 8493838.0,
    "previous_close": 48.4,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "FFIV": {
-   "price": 392.99,
-   "change": -8.32,
-   "change_pct": -2.07,
-   "volume": 342955.0,
-   "previous_close": 401.31,
+  "ROK": {
+   "price": 387.89,
+   "change": -11.42,
+   "change_pct": -2.86,
+   "volume": 514529.0,
+   "previous_close": 399.31,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "ILMN": {
-   "price": 203.47,
-   "change": -8.47,
-   "change_pct": -4.0,
-   "volume": 404349.0,
-   "previous_close": 211.94,
+  "PEG": {
+   "price": 73.645,
+   "change": -1.345,
+   "change_pct": -1.79,
+   "volume": 946565.0,
+   "previous_close": 74.99,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "MRSH": {
-   "price": 208.33,
-   "change": -4.84,
-   "change_pct": -2.27,
-   "volume": 964619.0,
-   "previous_close": 213.17,
+  "DVA": {
+   "price": 160.13,
+   "change": -0.95,
+   "change_pct": -0.59,
+   "volume": 176714.0,
+   "previous_close": 161.08,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "WFC": {
-   "price": 77.18,
-   "change": -2.19,
-   "change_pct": -2.76,
-   "volume": 5075377.0,
-   "previous_close": 79.37,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LLY": {
-   "price": 1378.25,
-   "change": -29.44,
-   "change_pct": -2.09,
-   "volume": 1121982.0,
-   "previous_close": 1407.69,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "KMI": {
-   "price": 32.295,
-   "change": -0.615,
-   "change_pct": -1.87,
-   "volume": 4613549.0,
-   "previous_close": 32.91,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "APH": {
-   "price": 73.875,
-   "change": -3.445,
-   "change_pct": -4.46,
-   "volume": 4204371.0,
-   "previous_close": 77.32,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TGT": {
-   "price": 165.38,
-   "change": -6.39,
-   "change_pct": -3.72,
-   "volume": 2124536.0,
-   "previous_close": 171.77,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "KMB": {
-   "price": 107.89,
-   "change": -0.32,
-   "change_pct": -0.3,
-   "volume": 5776005.0,
-   "previous_close": 108.21,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "COO": {
-   "price": 59.88,
-   "change": -1.25,
-   "change_pct": -2.04,
-   "volume": 642132.0,
-   "previous_close": 61.13,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SWK": {
-   "price": 102.2,
-   "change": -4.78,
-   "change_pct": -4.47,
-   "volume": 981858.0,
-   "previous_close": 106.98,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ETN": {
-   "price": 323.84,
-   "change": -12.72,
-   "change_pct": -3.78,
-   "volume": 869220.0,
-   "previous_close": 336.56,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DTE": {
-   "price": 135.89,
-   "change": -1.11,
-   "change_pct": -0.81,
-   "volume": 362991.0,
-   "previous_close": 137.0,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DELL": {
-   "price": 338.3901,
-   "change": -15.6199,
-   "change_pct": -4.41,
-   "volume": 3146657.0,
-   "previous_close": 354.01,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HONA": {
-   "price": 164.95,
-   "change": -6.44,
-   "change_pct": -3.76,
-   "volume": 1298311.0,
-   "previous_close": 171.39,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "UBER": {
-   "price": 61.085,
-   "change": -0.485,
-   "change_pct": -0.79,
-   "volume": 10320807.0,
-   "previous_close": 61.57,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CMG": {
-   "price": 39.085,
-   "change": -1.715,
-   "change_pct": -4.2,
-   "volume": 6908736.0,
-   "previous_close": 40.8,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ESS": {
-   "price": 269.52,
-   "change": 0.45,
-   "change_pct": 0.17,
-   "volume": 203917.0,
-   "previous_close": 269.07,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BRO": {
-   "price": 73.24,
-   "change": -1.56,
-   "change_pct": -2.09,
-   "volume": 735911.0,
-   "previous_close": 74.8,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CSGP": {
-   "price": 32.32,
-   "change": -1.36,
-   "change_pct": -4.04,
-   "volume": 1347301.0,
-   "previous_close": 33.68,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GNRC": {
-   "price": 209.08,
-   "change": -12.75,
-   "change_pct": -5.75,
-   "volume": 382472.0,
-   "previous_close": 221.83,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MGM": {
-   "price": 32.68,
-   "change": -0.62,
-   "change_pct": -1.86,
-   "volume": 1174001.0,
-   "previous_close": 33.3,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MRK": {
-   "price": 140.36,
-   "change": -1.55,
-   "change_pct": -1.09,
-   "volume": 3105872.0,
-   "previous_close": 141.91,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "JKHY": {
-   "price": 162.02,
-   "change": -0.08,
-   "change_pct": -0.05,
-   "volume": 340240.0,
-   "previous_close": 162.1,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GOOGL": {
-   "price": 272.82,
-   "change": -9.72,
-   "change_pct": -3.44,
-   "volume": 16251190.0,
-   "previous_close": 282.54,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SPGI": {
-   "price": 460.635,
-   "change": -14.335,
-   "change_pct": -3.02,
-   "volume": 492519.0,
-   "previous_close": 474.97,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BMY": {
-   "price": 61.765,
-   "change": -0.585,
-   "change_pct": -0.94,
-   "volume": 4354701.0,
-   "previous_close": 62.35,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SWKS": {
-   "price": 76.724,
-   "change": -1.596,
-   "change_pct": -2.04,
-   "volume": 516409.0,
-   "previous_close": 78.32,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AIZ": {
-   "price": 306.5998,
-   "change": -6.6202,
-   "change_pct": -2.11,
-   "volume": 136899.0,
-   "previous_close": 313.22,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CVS": {
-   "price": 82.43,
-   "change": -1.33,
-   "change_pct": -1.59,
-   "volume": 2910176.0,
-   "previous_close": 83.76,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EMR": {
-   "price": 154.79,
-   "change": -6.67,
-   "change_pct": -4.13,
-   "volume": 1386367.0,
-   "previous_close": 161.46,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "APTV": {
-   "price": 36.0075,
-   "change": -0.7925,
-   "change_pct": -2.15,
-   "volume": 1280123.0,
-   "previous_close": 36.8,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SKYD": {
-   "price": 6.89,
-   "change": 0.44,
-   "change_pct": 6.82,
-   "volume": 13595083.0,
-   "previous_close": 6.45,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SNA": {
-   "price": 347.2457,
-   "change": -7.4943,
-   "change_pct": -2.11,
-   "volume": 108054.0,
-   "previous_close": 354.74,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EW": {
-   "price": 105.35,
-   "change": -0.96,
-   "change_pct": -0.9,
-   "volume": 745911.0,
-   "previous_close": 106.31,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ACN": {
-   "price": 240.37,
-   "change": -3.33,
-   "change_pct": -1.37,
-   "volume": 1333583.0,
-   "previous_close": 243.7,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EIX": {
-   "price": 63.0,
-   "change": -0.73,
-   "change_pct": -1.15,
-   "volume": 719480.0,
-   "previous_close": 63.73,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TWLO": {
-   "price": 175.33,
-   "change": -5.59,
-   "change_pct": -3.09,
-   "volume": 836583.0,
-   "previous_close": 180.92,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VRSK": {
-   "price": 210.56,
-   "change": 2.01,
-   "change_pct": 0.96,
-   "volume": 1060796.0,
-   "previous_close": 208.55,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WTW": {
-   "price": 343.56,
-   "change": -12.03,
-   "change_pct": -3.38,
-   "volume": 253314.0,
-   "previous_close": 355.59,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NSC": {
-   "price": 324.86,
-   "change": -4.91,
-   "change_pct": -1.49,
-   "volume": 293669.0,
-   "previous_close": 329.77,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "USB": {
-   "price": 53.8897,
-   "change": -1.4803,
-   "change_pct": -2.67,
-   "volume": 3324120.0,
-   "previous_close": 55.37,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WY": {
-   "price": 20.5,
-   "change": 0.38,
-   "change_pct": 1.89,
-   "volume": 8158799.0,
-   "previous_close": 20.12,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MSFT": {
-   "price": 445.135,
-   "change": -12.755,
-   "change_pct": -2.79,
-   "volume": 9591712.0,
-   "previous_close": 457.89,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "UNP": {
-   "price": 291.0,
-   "change": -3.0,
-   "change_pct": -1.02,
-   "volume": 1915790.0,
-   "previous_close": 294.0,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "COF": {
-   "price": 169.605,
-   "change": -4.055,
-   "change_pct": -2.34,
-   "volume": 2327395.0,
-   "previous_close": 173.66,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "KKR": {
-   "price": 89.44,
-   "change": -3.45,
-   "change_pct": -3.71,
-   "volume": 2122857.0,
-   "previous_close": 92.89,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CIEN": {
-   "price": 230.82,
-   "change": -33.43,
-   "change_pct": -12.65,
-   "volume": 3598013.0,
-   "previous_close": 264.25,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CF": {
-   "price": 115.37,
-   "change": -1.79,
-   "change_pct": -1.53,
-   "volume": 510426.0,
-   "previous_close": 117.16,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BDX": {
-   "price": 204.805,
-   "change": -5.645,
-   "change_pct": -2.68,
-   "volume": 614279.0,
-   "previous_close": 210.45,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "INTC": {
-   "price": 54.2486,
-   "change": -3.3014,
-   "change_pct": -5.74,
-   "volume": 45728084.0,
-   "previous_close": 57.55,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DXCM": {
-   "price": 76.6,
-   "change": -1.26,
-   "change_pct": -1.62,
-   "volume": 1540926.0,
-   "previous_close": 77.86,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AON": {
-   "price": 320.06,
-   "change": -12.9,
-   "change_pct": -3.87,
-   "volume": 680234.0,
-   "previous_close": 332.96,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CB": {
-   "price": 367.43,
-   "change": -4.69,
-   "change_pct": -1.26,
-   "volume": 614976.0,
-   "previous_close": 372.12,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CAH": {
-   "price": 265.3575,
-   "change": -2.1025,
-   "change_pct": -0.79,
-   "volume": 449306.0,
-   "previous_close": 267.46,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "JBHT": {
-   "price": 225.09,
-   "change": -7.95,
-   "change_pct": -3.41,
-   "volume": 675457.0,
-   "previous_close": 233.04,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EME": {
-   "price": 637.165,
-   "change": -29.885,
-   "change_pct": -4.48,
-   "volume": 113591.0,
-   "previous_close": 667.05,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NKE": {
-   "price": 34.37,
-   "change": -0.88,
-   "change_pct": -2.5,
-   "volume": 13525565.0,
-   "previous_close": 35.25,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CVNA": {
-   "price": 74.21,
-   "change": -1.73,
-   "change_pct": -2.28,
-   "volume": 1909979.0,
-   "previous_close": 75.94,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DD": {
-   "price": 154.79,
-   "change": -4.6,
-   "change_pct": -2.89,
-   "volume": 301192.0,
-   "previous_close": 159.39,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NOC": {
-   "price": 573.02,
-   "change": 0.89,
-   "change_pct": 0.16,
-   "volume": 172859.0,
-   "previous_close": 572.13,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BXP": {
-   "price": 62.46,
-   "change": -0.8,
-   "change_pct": -1.26,
-   "volume": 414452.0,
-   "previous_close": 63.26,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MAR": {
-   "price": 420.72,
-   "change": -5.61,
-   "change_pct": -1.32,
-   "volume": 436943.0,
-   "previous_close": 426.33,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BKNG": {
-   "price": 153.22,
-   "change": -2.2,
-   "change_pct": -1.42,
-   "volume": 1898066.0,
-   "previous_close": 155.42,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LITE": {
-   "price": 565.025,
-   "change": -17.595,
-   "change_pct": -3.02,
-   "volume": 2214113.0,
-   "previous_close": 582.62,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TFC": {
-   "price": 43.325,
-   "change": -1.125,
-   "change_pct": -2.53,
-   "volume": 2987590.0,
-   "previous_close": 44.45,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WST": {
-   "price": 364.9,
-   "change": 4.51,
-   "change_pct": 1.25,
-   "volume": 305825.0,
-   "previous_close": 360.39,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HAS": {
-   "price": 118.92,
-   "change": -1.28,
-   "change_pct": -1.06,
-   "volume": 1608387.0,
-   "previous_close": 120.2,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FICO": {
-   "price": 608.94,
-   "change": -34.23,
-   "change_pct": -5.32,
-   "volume": 189959.0,
-   "previous_close": 643.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "KEYS": {
-   "price": 291.71,
-   "change": -8.96,
-   "change_pct": -2.98,
-   "volume": 270884.0,
-   "previous_close": 300.67,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "RF": {
-   "price": 25.2849,
-   "change": -0.4951,
-   "change_pct": -1.92,
-   "volume": 5973853.0,
-   "previous_close": 25.78,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DHR": {
-   "price": 224.315,
-   "change": -6.335,
-   "change_pct": -2.75,
-   "volume": 883913.0,
-   "previous_close": 230.65,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FCX": {
-   "price": 51.795,
-   "change": -2.095,
-   "change_pct": -3.89,
-   "volume": 5435058.0,
-   "previous_close": 53.89,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CMCSA": {
-   "price": 26.58,
-   "change": -0.59,
+  "PANW": {
+   "price": 445.97,
+   "change": -9.9,
    "change_pct": -2.17,
-   "volume": 10457686.0,
-   "previous_close": 27.17,
+   "volume": 3517164.0,
+   "previous_close": 455.87,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "XEL": {
-   "price": 78.445,
-   "change": -0.845,
-   "change_pct": -1.07,
-   "volume": 3879918.0,
-   "previous_close": 79.29,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MAS": {
-   "price": 83.18,
-   "change": -2.18,
-   "change_pct": -2.55,
-   "volume": 505805.0,
-   "previous_close": 85.36,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SW": {
-   "price": 38.855,
-   "change": -2.305,
-   "change_pct": -5.6,
-   "volume": 1456906.0,
-   "previous_close": 41.16,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NWS": {
-   "price": 29.48,
-   "change": -0.93,
-   "change_pct": -3.06,
-   "volume": 255707.0,
-   "previous_close": 30.41,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AVGO": {
-   "price": 324.68,
-   "change": 8.31,
-   "change_pct": 2.63,
-   "volume": 31344737.0,
-   "previous_close": 316.37,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BX": {
-   "price": 113.33,
-   "change": -5.6,
-   "change_pct": -4.71,
-   "volume": 2271245.0,
-   "previous_close": 118.93,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "STE": {
-   "price": 249.3,
-   "change": -7.74,
-   "change_pct": -3.01,
-   "volume": 148501.0,
-   "previous_close": 257.04,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ADSK": {
-   "price": 231.135,
-   "change": -6.305,
-   "change_pct": -2.66,
-   "volume": 429511.0,
-   "previous_close": 237.44,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "RJF": {
-   "price": 155.725,
-   "change": -2.815,
-   "change_pct": -1.78,
-   "volume": 408663.0,
-   "previous_close": 158.54,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PH": {
-   "price": 934.155,
-   "change": -31.745,
-   "change_pct": -3.29,
-   "volume": 181363.0,
-   "previous_close": 965.9,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TTWO": {
-   "price": 224.92,
-   "change": -15.59,
-   "change_pct": -6.48,
-   "volume": 2099541.0,
-   "previous_close": 240.51,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TSN": {
-   "price": 62.64,
-   "change": 0.03,
-   "change_pct": 0.05,
-   "volume": 666375.0,
-   "previous_close": 62.61,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HAL": {
-   "price": 30.545,
-   "change": -0.925,
-   "change_pct": -2.94,
-   "volume": 3767873.0,
-   "previous_close": 31.47,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GIS": {
-   "price": 31.385,
-   "change": -0.665,
-   "change_pct": -2.07,
-   "volume": 4367548.0,
-   "previous_close": 32.05,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HWM": {
-   "price": 226.76,
-   "change": -6.41,
-   "change_pct": -2.75,
-   "volume": 516280.0,
-   "previous_close": 233.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "IFF": {
-   "price": 80.69,
-   "change": -2.24,
-   "change_pct": -2.7,
-   "volume": 572604.0,
-   "previous_close": 82.93,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EBAY": {
-   "price": 106.6661,
-   "change": -1.4839,
-   "change_pct": -1.37,
-   "volume": 4507524.0,
-   "previous_close": 108.15,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ECL": {
-   "price": 301.53,
-   "change": -8.28,
-   "change_pct": -2.67,
-   "volume": 406818.0,
-   "previous_close": 309.81,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AMGN": {
-   "price": 472.52,
-   "change": -9.4,
-   "change_pct": -1.95,
-   "volume": 697586.0,
-   "previous_close": 481.92,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TEL": {
-   "price": 203.9,
-   "change": -6.12,
-   "change_pct": -2.91,
-   "volume": 531961.0,
-   "previous_close": 210.02,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TRV": {
-   "price": 394.0951,
-   "change": -10.8149,
-   "change_pct": -2.67,
-   "volume": 462158.0,
-   "previous_close": 404.91,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CHTR": {
-   "price": 176.57,
-   "change": -5.5,
-   "change_pct": -3.02,
-   "volume": 1085258.0,
-   "previous_close": 182.07,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AMP": {
-   "price": 477.99,
-   "change": -12.11,
-   "change_pct": -2.47,
-   "volume": 177472.0,
-   "previous_close": 490.1,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DE": {
-   "price": 640.8,
-   "change": -23.08,
-   "change_pct": -3.48,
-   "volume": 378547.0,
-   "previous_close": 663.88,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PCG": {
-   "price": 14.0686,
-   "change": -0.2614,
-   "change_pct": -1.82,
-   "volume": 7999814.0,
-   "previous_close": 14.33,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "INTU": {
-   "price": 274.35,
-   "change": -10.09,
-   "change_pct": -3.55,
-   "volume": 1908616.0,
-   "previous_close": 284.44,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TKO": {
-   "price": 203.54,
-   "change": -9.74,
-   "change_pct": -4.57,
-   "volume": 820567.0,
-   "previous_close": 213.28,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HD": {
-   "price": 343.565,
-   "change": -7.055,
-   "change_pct": -2.01,
-   "volume": 1310612.0,
-   "previous_close": 350.62,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AME": {
-   "price": 236.18,
-   "change": 0.53,
-   "change_pct": 0.22,
-   "volume": 1370705.0,
-   "previous_close": 235.65,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "RCL": {
-   "price": 328.015,
-   "change": -8.315,
-   "change_pct": -2.47,
-   "volume": 510773.0,
-   "previous_close": 336.33,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HCA": {
-   "price": 471.02,
-   "change": -5.03,
-   "change_pct": -1.06,
-   "volume": 473101.0,
-   "previous_close": 476.05,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ISRG": {
-   "price": 396.87,
-   "change": -15.76,
-   "change_pct": -3.82,
-   "volume": 903268.0,
-   "previous_close": 412.63,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NEM": {
-   "price": 108.825,
-   "change": -5.755,
-   "change_pct": -5.02,
-   "volume": 2808516.0,
-   "previous_close": 114.58,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AFL": {
-   "price": 120.49,
-   "change": -4.04,
-   "change_pct": -3.24,
-   "volume": 399745.0,
-   "previous_close": 124.53,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MKC": {
-   "price": 47.6455,
-   "change": -0.5245,
-   "change_pct": -1.09,
-   "volume": 959219.0,
-   "previous_close": 48.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CTAS": {
-   "price": 221.37,
-   "change": -2.65,
-   "change_pct": -1.18,
-   "volume": 634693.0,
-   "previous_close": 224.02,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FERG": {
-   "price": 249.01,
-   "change": -10.81,
-   "change_pct": -4.16,
-   "volume": 268783.0,
-   "previous_close": 259.82,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ERIE": {
-   "price": 265.96,
-   "change": -8.49,
-   "change_pct": -3.09,
-   "volume": 31646.0,
-   "previous_close": 274.45,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CBOE": {
-   "price": 376.06,
-   "change": -7.76,
-   "change_pct": -2.02,
-   "volume": 301272.0,
-   "previous_close": 383.82,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CVX": {
-   "price": 211.075,
-   "change": -1.295,
-   "change_pct": -0.61,
-   "volume": 2871721.0,
-   "previous_close": 212.37,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CME": {
-   "price": 320.25,
-   "change": -3.11,
-   "change_pct": -0.96,
-   "volume": 713270.0,
-   "previous_close": 323.36,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PG": {
-   "price": 173.99,
-   "change": -2.54,
-   "change_pct": -1.44,
-   "volume": 2564793.0,
-   "previous_close": 176.53,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ON": {
-   "price": 62.41,
-   "change": -2.08,
-   "change_pct": -3.23,
-   "volume": 3247371.0,
-   "previous_close": 64.49,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SYK": {
-   "price": 296.83,
-   "change": -9.02,
-   "change_pct": -2.95,
-   "volume": 873169.0,
-   "previous_close": 305.85,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MCD": {
-   "price": 281.82,
-   "change": -0.48,
-   "change_pct": -0.17,
-   "volume": 1078765.0,
-   "previous_close": 282.3,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "XYZ": {
-   "price": 74.06,
-   "change": -3.46,
-   "change_pct": -4.46,
-   "volume": 1522199.0,
-   "previous_close": 77.52,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NVDA": {
-   "price": 126.43,
-   "change": -6.39,
-   "change_pct": -4.81,
-   "volume": 151063713.0,
-   "previous_close": 132.82,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GS": {
-   "price": 800.05,
-   "change": -16.16,
-   "change_pct": -1.98,
-   "volume": 883389.0,
-   "previous_close": 816.21,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ELV": {
-   "price": 384.99,
-   "change": 1.97,
-   "change_pct": 0.51,
-   "volume": 1737853.0,
-   "previous_close": 383.02,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PEP": {
-   "price": 134.77,
-   "change": -2.33,
-   "change_pct": -1.7,
-   "volume": 6255592.0,
-   "previous_close": 137.1,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "C": {
-   "price": 110.31,
-   "change": -2.24,
-   "change_pct": -1.99,
-   "volume": 5397261.0,
-   "previous_close": 112.55,
+  "PRU": {
+   "price": 110.775,
+   "change": -6.875,
+   "change_pct": -5.84,
+   "volume": 1008061.0,
+   "previous_close": 117.65,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
@@ -1738,255 +118,1407 @@
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "Q": {
-   "price": 105.6,
-   "change": -5.45,
-   "change_pct": -4.91,
-   "volume": 451244.0,
-   "previous_close": 111.05,
+  "DD": {
+   "price": 154.21,
+   "change": -5.18,
+   "change_pct": -3.25,
+   "volume": 338027.0,
+   "previous_close": 159.39,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "EL": {
-   "price": 107.39,
-   "change": -5.03,
-   "change_pct": -4.47,
-   "volume": 1560072.0,
-   "previous_close": 112.42,
+  "GE": {
+   "price": 336.69,
+   "change": -9.43,
+   "change_pct": -2.72,
+   "volume": 1663512.0,
+   "previous_close": 346.12,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "MTB": {
-   "price": 197.045,
-   "change": -3.485,
-   "change_pct": -1.74,
-   "volume": 292996.0,
-   "previous_close": 200.53,
+  "SCHW": {
+   "price": 92.38,
+   "change": -1.03,
+   "change_pct": -1.1,
+   "volume": 5467383.0,
+   "previous_close": 93.41,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "FDX": {
-   "price": 299.8698,
-   "change": -7.2902,
-   "change_pct": -2.37,
-   "volume": 419198.0,
-   "previous_close": 307.16,
+  "ECHO": {
+   "price": 93.85,
+   "change": -2.58,
+   "change_pct": -2.68,
+   "volume": 1459187.0,
+   "previous_close": 96.43,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "AXP": {
-   "price": 304.52,
+  "EXC": {
+   "price": 44.735,
+   "change": -0.425,
+   "change_pct": -0.94,
+   "volume": 2472044.0,
+   "previous_close": 45.16,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ARE": {
+   "price": 37.56,
+   "change": -0.58,
+   "change_pct": -1.52,
+   "volume": 958728.0,
+   "previous_close": 38.14,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GEN": {
+   "price": 32.03,
+   "change": -0.63,
+   "change_pct": -1.93,
+   "volume": 2133819.0,
+   "previous_close": 32.66,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SMCI": {
+   "price": 22.36,
+   "change": -1.51,
+   "change_pct": -6.33,
+   "volume": 21212202.0,
+   "previous_close": 23.87,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MO": {
+   "price": 77.46,
+   "change": -1.1,
+   "change_pct": -1.4,
+   "volume": 2522219.0,
+   "previous_close": 78.56,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TGT": {
+   "price": 165.43,
+   "change": -6.34,
+   "change_pct": -3.69,
+   "volume": 2288841.0,
+   "previous_close": 171.77,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FFIV": {
+   "price": 390.53,
+   "change": -10.78,
+   "change_pct": -2.69,
+   "volume": 380016.0,
+   "previous_close": 401.31,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NTRS": {
+   "price": 158.29,
+   "change": -10.98,
+   "change_pct": -6.49,
+   "volume": 1692516.0,
+   "previous_close": 169.27,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ORCL": {
+   "price": 96.8212,
+   "change": -2.5288,
+   "change_pct": -2.55,
+   "volume": 21038870.0,
+   "previous_close": 99.35,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TSLA": {
+   "price": 346.72,
+   "change": -2.3,
+   "change_pct": -0.66,
+   "volume": 19878535.0,
+   "previous_close": 349.02,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NDSN": {
+   "price": 319.62,
+   "change": -11.85,
+   "change_pct": -3.57,
+   "volume": 106018.0,
+   "previous_close": 331.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ERIE": {
+   "price": 266.57,
+   "change": -7.88,
+   "change_pct": -2.87,
+   "volume": 35055.0,
+   "previous_close": 274.45,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "QCOM": {
+   "price": 153.77,
    "change": -7.2,
-   "change_pct": -2.31,
-   "volume": 1049589.0,
-   "previous_close": 311.72,
+   "change_pct": -4.47,
+   "volume": 3068906.0,
+   "previous_close": 160.97,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "J": {
-   "price": 150.515,
-   "change": -1.585,
-   "change_pct": -1.04,
-   "volume": 142348.0,
-   "previous_close": 152.1,
+  "NSC": {
+   "price": 323.345,
+   "change": -6.425,
+   "change_pct": -1.95,
+   "volume": 311792.0,
+   "previous_close": 329.77,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "BSX": {
-   "price": 42.785,
-   "change": -1.085,
-   "change_pct": -2.47,
-   "volume": 4824253.0,
-   "previous_close": 43.87,
+  "NKE": {
+   "price": 34.2751,
+   "change": -0.9749,
+   "change_pct": -2.77,
+   "volume": 14436761.0,
+   "previous_close": 35.25,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "VTR": {
-   "price": 88.165,
-   "change": -0.625,
-   "change_pct": -0.7,
-   "volume": 988396.0,
-   "previous_close": 88.79,
+  "ADP": {
+   "price": 316.175,
+   "change": -5.715,
+   "change_pct": -1.78,
+   "volume": 732404.0,
+   "previous_close": 321.89,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "VLO": {
-   "price": 345.97,
-   "change": -1.59,
-   "change_pct": -0.46,
-   "volume": 858970.0,
-   "previous_close": 347.56,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TT": {
-   "price": 407.87,
-   "change": -0.82,
-   "change_pct": -0.2,
-   "volume": 1166230.0,
-   "previous_close": 408.69,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "UDR": {
-   "price": 36.455,
-   "change": 0.005,
-   "change_pct": 0.01,
-   "volume": 942949.0,
-   "previous_close": 36.45,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CSCO": {
-   "price": 117.75,
-   "change": -2.82,
-   "change_pct": -2.34,
-   "volume": 10671847.0,
-   "previous_close": 120.57,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "APD": {
-   "price": 300.34,
-   "change": -8.68,
-   "change_pct": -2.81,
-   "volume": 290393.0,
-   "previous_close": 309.02,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TRGP": {
-   "price": 308.57,
-   "change": -4.02,
-   "change_pct": -1.29,
-   "volume": 331909.0,
-   "previous_close": 312.59,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HBAN": {
-   "price": 13.695,
-   "change": -0.325,
-   "change_pct": -2.32,
-   "volume": 10095546.0,
-   "previous_close": 14.02,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WEC": {
-   "price": 117.6,
-   "change": -0.49,
-   "change_pct": -0.41,
-   "volume": 430949.0,
-   "previous_close": 118.09,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NVR": {
-   "price": 5328.94,
-   "change": -236.21,
-   "change_pct": -4.24,
-   "volume": 16293.0,
-   "previous_close": 5565.15,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VRSN": {
-   "price": 324.74,
-   "change": -2.51,
-   "change_pct": -0.77,
-   "volume": 155159.0,
-   "previous_close": 327.25,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GLW": {
-   "price": 101.06,
-   "change": -7.45,
-   "change_pct": -6.87,
-   "volume": 4015688.0,
-   "previous_close": 108.51,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "URI": {
-   "price": 1076.99,
-   "change": -91.48,
-   "change_pct": -7.83,
-   "volume": 283921.0,
-   "previous_close": 1168.47,
+  "CVNA": {
+   "price": 73.83,
+   "change": -2.11,
+   "change_pct": -2.78,
+   "volume": 2097650.0,
+   "previous_close": 75.94,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "AEE": {
-   "price": 109.35,
-   "change": -1.2,
-   "change_pct": -1.09,
-   "volume": 565159.0,
+   "price": 109.59,
+   "change": -0.96,
+   "change_pct": -0.87,
+   "volume": 625420.0,
    "previous_close": 110.55,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "BBY": {
-   "price": 99.25,
-   "change": -1.67,
-   "change_pct": -1.65,
-   "volume": 724296.0,
-   "previous_close": 100.92,
+  "MTD": {
+   "price": 1670.03,
+   "change": -42.67,
+   "change_pct": -2.49,
+   "volume": 31527.0,
+   "previous_close": 1712.7,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "XYZ": {
+   "price": 73.59,
+   "change": -3.93,
+   "change_pct": -5.07,
+   "volume": 1690272.0,
+   "previous_close": 77.52,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GS": {
+   "price": 796.55,
+   "change": -19.66,
+   "change_pct": -2.41,
+   "volume": 1032828.0,
+   "previous_close": 816.21,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ISRG": {
+   "price": 395.835,
+   "change": -16.795,
+   "change_pct": -4.07,
+   "volume": 977358.0,
+   "previous_close": 412.63,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BEN": {
+   "price": 32.68,
+   "change": -1.15,
+   "change_pct": -3.4,
+   "volume": 1309136.0,
+   "previous_close": 33.83,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "XEL": {
+   "price": 78.58,
+   "change": -0.71,
+   "change_pct": -0.9,
+   "volume": 4348194.0,
+   "previous_close": 79.29,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "APA": {
+   "price": 43.345,
+   "change": -1.545,
+   "change_pct": -3.44,
+   "volume": 2288445.0,
+   "previous_close": 44.89,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EXPD": {
+   "price": 201.88,
+   "change": -2.02,
+   "change_pct": -0.99,
+   "volume": 315109.0,
+   "previous_close": 203.9,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AOS": {
+   "price": 63.705,
+   "change": -1.765,
+   "change_pct": -2.7,
+   "volume": 330036.0,
+   "previous_close": 65.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CB": {
+   "price": 367.84,
+   "change": -4.28,
+   "change_pct": -1.15,
+   "volume": 654328.0,
+   "previous_close": 372.12,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LNT": {
+   "price": 72.21,
+   "change": -0.28,
+   "change_pct": -0.39,
+   "volume": 1124296.0,
+   "previous_close": 72.49,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "EXE": {
-   "price": 83.855,
-   "change": -0.935,
-   "change_pct": -1.1,
-   "volume": 1471297.0,
+   "price": 83.51,
+   "change": -1.28,
+   "change_pct": -1.51,
+   "volume": 1653545.0,
    "previous_close": 84.79,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "A": {
-   "price": 177.08,
-   "change": -5.66,
-   "change_pct": -3.1,
-   "volume": 680914.0,
-   "previous_close": 182.74,
+  "CTAS": {
+   "price": 221.42,
+   "change": -2.6,
+   "change_pct": -1.16,
+   "volume": 695616.0,
+   "previous_close": 224.02,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "ABT": {
-   "price": 102.87,
-   "change": -2.21,
-   "change_pct": -2.1,
-   "volume": 1899991.0,
-   "previous_close": 105.08,
+  "HST": {
+   "price": 25.215,
+   "change": -0.445,
+   "change_pct": -1.73,
+   "volume": 4267468.0,
+   "previous_close": 25.66,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "CCI": {
-   "price": 86.045,
-   "change": -1.215,
-   "change_pct": -1.39,
-   "volume": 704810.0,
-   "previous_close": 87.26,
+  "MMM": {
+   "price": 186.56,
+   "change": -6.17,
+   "change_pct": -3.2,
+   "volume": 1591744.0,
+   "previous_close": 192.73,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "IBKR": {
-   "price": 77.038,
-   "change": -2.692,
-   "change_pct": -3.38,
-   "volume": 2306391.0,
-   "previous_close": 79.73,
+  "TRMB": {
+   "price": 53.135,
+   "change": -1.325,
+   "change_pct": -2.43,
+   "volume": 1092208.0,
+   "previous_close": 54.46,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FITB": {
+   "price": 47.385,
+   "change": -1.475,
+   "change_pct": -3.02,
+   "volume": 2854444.0,
+   "previous_close": 48.86,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TRV": {
+   "price": 394.03,
+   "change": -10.88,
+   "change_pct": -2.69,
+   "volume": 526356.0,
+   "previous_close": 404.91,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "USB": {
+   "price": 53.715,
+   "change": -1.655,
+   "change_pct": -2.99,
+   "volume": 3886850.0,
+   "previous_close": 55.37,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BA": {
+   "price": 157.54,
+   "change": -4.86,
+   "change_pct": -2.99,
+   "volume": 5242706.0,
+   "previous_close": 162.4,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "COST": {
+   "price": 1072.18,
+   "change": -9.07,
+   "change_pct": -0.84,
+   "volume": 787723.0,
+   "previous_close": 1081.25,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HON": {
+   "price": 229.385,
+   "change": -6.445,
+   "change_pct": -2.73,
+   "volume": 861394.0,
+   "previous_close": 235.83,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DASH": {
+   "price": 164.86,
+   "change": -7.645,
+   "change_pct": -4.43,
+   "volume": 1901506.0,
+   "previous_close": 172.505,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LVS": {
+   "price": 36.46,
+   "change": -0.63,
+   "change_pct": -1.7,
+   "volume": 1872459.0,
+   "previous_close": 37.09,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GLW": {
+   "price": 100.2552,
+   "change": -8.2548,
+   "change_pct": -7.61,
+   "volume": 4518440.0,
+   "previous_close": 108.51,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "COF": {
+   "price": 170.04,
+   "change": -3.62,
+   "change_pct": -2.08,
+   "volume": 2661523.0,
+   "previous_close": 173.66,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HPE": {
+   "price": 44.69,
+   "change": -2.46,
+   "change_pct": -5.22,
+   "volume": 5430044.0,
+   "previous_close": 47.15,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HRL": {
+   "price": 18.975,
+   "change": -0.435,
+   "change_pct": -2.24,
+   "volume": 3461596.0,
+   "previous_close": 19.41,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "INVH": {
+   "price": 27.1112,
+   "change": 0.0312,
+   "change_pct": 0.12,
+   "volume": 1665899.0,
+   "previous_close": 27.08,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PGR": {
+   "price": 228.34,
+   "change": -2.52,
+   "change_pct": -1.09,
+   "volume": 682142.0,
+   "previous_close": 230.86,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "JNJ": {
+   "price": 260.4,
+   "change": -6.18,
+   "change_pct": -2.32,
+   "volume": 2759306.0,
+   "previous_close": 266.58,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SN": {
+   "price": 246.05,
+   "change": -2.88,
+   "change_pct": -1.16,
+   "volume": 897927.0,
+   "previous_close": 248.93,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MCHP": {
+   "price": 57.99,
+   "change": -2.92,
+   "change_pct": -4.79,
+   "volume": 4539126.0,
+   "previous_close": 60.91,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WAT": {
+   "price": 459.63,
+   "change": -15.68,
+   "change_pct": -3.3,
+   "volume": 408160.0,
+   "previous_close": 475.31,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ON": {
+   "price": 61.97,
+   "change": -2.52,
+   "change_pct": -3.91,
+   "volume": 3699631.0,
+   "previous_close": 64.49,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AMGN": {
+   "price": 472.23,
+   "change": -9.69,
+   "change_pct": -2.01,
+   "volume": 754363.0,
+   "previous_close": 481.92,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GDDY": {
+   "price": 99.915,
+   "change": -2.185,
+   "change_pct": -2.14,
+   "volume": 1178545.0,
+   "previous_close": 102.1,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "OXY": {
+   "price": 52.785,
+   "change": -1.335,
+   "change_pct": -2.47,
+   "volume": 3711920.0,
+   "previous_close": 54.12,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AWK": {
+   "price": 157.755,
+   "change": 0.585,
+   "change_pct": 0.37,
+   "volume": 671894.0,
+   "previous_close": 157.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DLTR": {
+   "price": 143.58,
+   "change": -2.26,
+   "change_pct": -1.55,
+   "volume": 668428.0,
+   "previous_close": 145.84,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EW": {
+   "price": 105.26,
+   "change": -1.05,
+   "change_pct": -0.99,
+   "volume": 814476.0,
+   "previous_close": 106.31,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "KMB": {
+   "price": 107.89,
+   "change": -0.32,
+   "change_pct": -0.3,
+   "volume": 5776005.0,
+   "previous_close": 108.21,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LYV": {
+   "price": 193.48,
+   "change": -0.07,
+   "change_pct": -0.04,
+   "volume": 1055957.0,
+   "previous_close": 193.55,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WEC": {
+   "price": 117.88,
+   "change": -0.21,
+   "change_pct": -0.18,
+   "volume": 514638.0,
+   "previous_close": 118.09,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NUE": {
+   "price": 254.475,
+   "change": -11.745,
+   "change_pct": -4.41,
+   "volume": 387512.0,
+   "previous_close": 266.22,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HUM": {
+   "price": 433.22,
+   "change": 9.22,
+   "change_pct": 2.17,
+   "volume": 961627.0,
+   "previous_close": 424.0,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "UDR": {
+   "price": 36.5,
+   "change": 0.05,
+   "change_pct": 0.14,
+   "volume": 1055755.0,
+   "previous_close": 36.45,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "C": {
+   "price": 109.74,
+   "change": -2.81,
+   "change_pct": -2.5,
+   "volume": 5987078.0,
+   "previous_close": 112.55,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TSCO": {
+   "price": 34.84,
+   "change": -0.25,
+   "change_pct": -0.71,
+   "volume": 4124055.0,
+   "previous_close": 35.09,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ETN": {
+   "price": 321.3,
+   "change": -15.26,
+   "change_pct": -4.53,
+   "volume": 988530.0,
+   "previous_close": 336.56,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BXP": {
+   "price": 62.2019,
+   "change": -1.0581,
+   "change_pct": -1.67,
+   "volume": 452845.0,
+   "previous_close": 63.26,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BIIB": {
+   "price": 299.48,
+   "change": -2.67,
+   "change_pct": -0.88,
+   "volume": 431583.0,
+   "previous_close": 302.15,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EOG": {
+   "price": 148.43,
+   "change": -1.68,
+   "change_pct": -1.12,
+   "volume": 1654876.0,
+   "previous_close": 150.11,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "APP": {
+   "price": 438.305,
+   "change": 1.305,
+   "change_pct": 0.3,
+   "volume": 3619202.0,
+   "previous_close": 437.0,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "COHR": {
+   "price": 237.54,
+   "change": -3.22,
+   "change_pct": -1.34,
+   "volume": 4572369.0,
+   "previous_close": 240.76,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "STT": {
+   "price": 155.75,
+   "change": -2.87,
+   "change_pct": -1.81,
+   "volume": 577521.0,
+   "previous_close": 158.62,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CPAY": {
+   "price": 450.5375,
+   "change": -10.3925,
+   "change_pct": -2.25,
+   "volume": 120283.0,
+   "previous_close": 460.93,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "RVTY": {
+   "price": 148.12,
+   "change": -3.42,
+   "change_pct": -2.26,
+   "volume": 268709.0,
+   "previous_close": 151.54,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CPT": {
+   "price": 96.46,
+   "change": -0.46,
+   "change_pct": -0.47,
+   "volume": 509725.0,
+   "previous_close": 96.92,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CARR": {
+   "price": 51.87,
+   "change": -2.3,
+   "change_pct": -4.25,
+   "volume": 2703943.0,
+   "previous_close": 54.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ESS": {
+   "price": 269.8975,
+   "change": 0.8275,
+   "change_pct": 0.31,
+   "volume": 236542.0,
+   "previous_close": 269.07,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HBAN": {
+   "price": 13.62,
+   "change": -0.4,
+   "change_pct": -2.85,
+   "volume": 11639642.0,
+   "previous_close": 14.02,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LMT": {
+   "price": 620.4422,
+   "change": -1.3678,
+   "change_pct": -0.22,
+   "volume": 271259.0,
+   "previous_close": 621.81,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MCD": {
+   "price": 282.38,
+   "change": 0.08,
+   "change_pct": 0.03,
+   "volume": 1229472.0,
+   "previous_close": 282.3,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "MCO": {
-   "price": 478.32,
-   "change": -20.14,
-   "change_pct": -4.04,
-   "volume": 241983.0,
+   "price": 477.99,
+   "change": -20.47,
+   "change_pct": -4.11,
+   "volume": 291198.0,
    "previous_close": 498.46,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DTE": {
+   "price": 136.24,
+   "change": -0.76,
+   "change_pct": -0.55,
+   "volume": 436639.0,
+   "previous_close": 137.0,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CME": {
+   "price": 321.16,
+   "change": -2.2,
+   "change_pct": -0.68,
+   "volume": 777561.0,
+   "previous_close": 323.36,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NCLH": {
+   "price": 18.695,
+   "change": -0.375,
+   "change_pct": -1.97,
+   "volume": 6266722.0,
+   "previous_close": 19.07,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "A": {
+   "price": 176.59,
+   "change": -6.15,
+   "change_pct": -3.37,
+   "volume": 713161.0,
+   "previous_close": 182.74,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GOOGL": {
+   "price": 271.78,
+   "change": -10.76,
+   "change_pct": -3.81,
+   "volume": 17400390.0,
+   "previous_close": 282.54,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MLM": {
+   "price": 543.88,
+   "change": -10.29,
+   "change_pct": -1.86,
+   "volume": 222630.0,
+   "previous_close": 554.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ABBV": {
+   "price": 292.75,
+   "change": 1.21,
+   "change_pct": 0.42,
+   "volume": 2769912.0,
+   "previous_close": 291.54,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "Q": {
+   "price": 104.15,
+   "change": -6.9,
+   "change_pct": -6.21,
+   "volume": 571786.0,
+   "previous_close": 111.05,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VLTO": {
+   "price": 115.37,
+   "change": -2.94,
+   "change_pct": -2.48,
+   "volume": 565757.0,
+   "previous_close": 118.31,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GL": {
+   "price": 149.6,
+   "change": -4.87,
+   "change_pct": -3.15,
+   "volume": 134493.0,
+   "previous_close": 154.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "RL": {
+   "price": 379.89,
+   "change": -12.03,
+   "change_pct": -3.07,
+   "volume": 298147.0,
+   "previous_close": 391.92,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SYK": {
+   "price": 296.39,
+   "change": -9.46,
+   "change_pct": -3.09,
+   "volume": 962708.0,
+   "previous_close": 305.85,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BX": {
+   "price": 112.9899,
+   "change": -5.9401,
+   "change_pct": -4.99,
+   "volume": 2557349.0,
+   "previous_close": 118.93,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MSCI": {
+   "price": 648.97,
+   "change": -13.59,
+   "change_pct": -2.05,
+   "volume": 97922.0,
+   "previous_close": 662.56,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HSIC": {
+   "price": 84.8,
+   "change": -1.38,
+   "change_pct": -1.6,
+   "volume": 400979.0,
+   "previous_close": 86.18,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FICO": {
+   "price": 613.5,
+   "change": -29.67,
+   "change_pct": -4.61,
+   "volume": 212575.0,
+   "previous_close": 643.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AVY": {
+   "price": 180.6138,
+   "change": -4.0662,
+   "change_pct": -2.2,
+   "volume": 105665.0,
+   "previous_close": 184.68,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PWR": {
+   "price": 602.85,
+   "change": -37.46,
+   "change_pct": -5.85,
+   "volume": 565697.0,
+   "previous_close": 640.31,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CCI": {
+   "price": 85.85,
+   "change": -1.41,
+   "change_pct": -1.62,
+   "volume": 802520.0,
+   "previous_close": 87.26,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CPRT": {
+   "price": 31.415,
+   "change": 0.835,
+   "change_pct": 2.73,
+   "volume": 8111754.0,
+   "previous_close": 30.58,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "RDDT": {
+   "price": 93.98,
+   "change": -2.31,
+   "change_pct": -2.4,
+   "volume": 1600949.0,
+   "previous_close": 96.29,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "KEYS": {
+   "price": 288.47,
+   "change": -12.2,
+   "change_pct": -4.06,
+   "volume": 388937.0,
+   "previous_close": 300.67,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AZO": {
+   "price": 3127.185,
+   "change": 46.685,
+   "change_pct": 1.52,
+   "volume": 152168.0,
+   "previous_close": 3080.5,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PCG": {
+   "price": 14.075,
+   "change": -0.255,
+   "change_pct": -1.78,
+   "volume": 8808700.0,
+   "previous_close": 14.33,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "RMD": {
+   "price": 232.74,
+   "change": -5.43,
+   "change_pct": -2.28,
+   "volume": 268939.0,
+   "previous_close": 238.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VYLR": {
+   "price": 68.78,
+   "change": -1.84,
+   "change_pct": -2.61,
+   "volume": 990447.0,
+   "previous_close": 70.62,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "OMC": {
+   "price": 91.855,
+   "change": -2.885,
+   "change_pct": -3.05,
+   "volume": 1206203.0,
+   "previous_close": 94.74,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CRWD": {
+   "price": 235.3,
+   "change": -11.07,
+   "change_pct": -4.49,
+   "volume": 4824467.0,
+   "previous_close": 246.37,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BF.B": {
+   "price": 28.8692,
+   "change": -0.3608,
+   "change_pct": -1.23,
+   "volume": 2112917.0,
+   "previous_close": 29.23,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VMC": {
+   "price": 282.255,
+   "change": -8.375,
+   "change_pct": -2.88,
+   "volume": 489730.0,
+   "previous_close": 290.63,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LHX": {
+   "price": 266.83,
+   "change": 4.82,
+   "change_pct": 1.84,
+   "volume": 893303.0,
+   "previous_close": 262.01,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LLY": {
+   "price": 1374.52,
+   "change": -33.17,
+   "change_pct": -2.36,
+   "volume": 1225670.0,
+   "previous_close": 1407.69,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NEE": {
+   "price": 82.62,
+   "change": -2.29,
+   "change_pct": -2.7,
+   "volume": 5433164.0,
+   "previous_close": 84.91,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ZBRA": {
+   "price": 304.88,
+   "change": -18.75,
+   "change_pct": -5.79,
+   "volume": 156738.0,
+   "previous_close": 323.63,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LOW": {
+   "price": 229.51,
+   "change": -5.64,
+   "change_pct": -2.4,
+   "volume": 1052464.0,
+   "previous_close": 235.15,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ICE": {
+   "price": 180.95,
+   "change": -3.14,
+   "change_pct": -1.71,
+   "volume": 1286621.0,
+   "previous_close": 184.09,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PFG": {
+   "price": 100.47,
+   "change": -7.0,
+   "change_pct": -6.51,
+   "volume": 633031.0,
+   "previous_close": 107.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TXT": {
+   "price": 80.84,
+   "change": -1.5,
+   "change_pct": -1.82,
+   "volume": 746989.0,
+   "previous_close": 82.34,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BE": {
+   "price": 181.1301,
+   "change": -12.4599,
+   "change_pct": -6.44,
+   "volume": 7566106.0,
+   "previous_close": 193.59,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WST": {
+   "price": 363.16,
+   "change": 2.77,
+   "change_pct": 0.77,
+   "volume": 341583.0,
+   "previous_close": 360.39,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AME": {
+   "price": 236.18,
+   "change": 0.53,
+   "change_pct": 0.22,
+   "volume": 1370705.0,
+   "previous_close": 235.65,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "INTU": {
+   "price": 273.12,
+   "change": -11.32,
+   "change_pct": -3.98,
+   "volume": 2102917.0,
+   "previous_close": 284.44,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PNC": {
+   "price": 202.32,
+   "change": -5.63,
+   "change_pct": -2.71,
+   "volume": 787516.0,
+   "previous_close": 207.95,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FTNT": {
+   "price": 172.755,
+   "change": -3.055,
+   "change_pct": -1.74,
+   "volume": 2738976.0,
+   "previous_close": 175.81,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NDAQ": {
+   "price": 114.96,
+   "change": -1.06,
+   "change_pct": -0.91,
+   "volume": 4294367.0,
+   "previous_close": 116.02,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ABNB": {
+   "price": 184.33,
+   "change": -5.25,
+   "change_pct": -2.77,
+   "volume": 2297841.0,
+   "previous_close": 189.58,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AON": {
+   "price": 320.45,
+   "change": -12.51,
+   "change_pct": -3.76,
+   "volume": 755468.0,
+   "previous_close": 332.96,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ETR": {
+   "price": 105.72,
+   "change": -1.3,
+   "change_pct": -1.21,
+   "volume": 1079352.0,
+   "previous_close": 107.02,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MSI": {
+   "price": 543.52,
+   "change": -6.99,
+   "change_pct": -1.27,
+   "volume": 370744.0,
+   "previous_close": 550.51,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "INCY": {
+   "price": 116.75,
+   "change": -2.05,
+   "change_pct": -1.73,
+   "volume": 293170.0,
+   "previous_close": 118.8,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NRG": {
+   "price": 98.48,
+   "change": -2.97,
+   "change_pct": -2.93,
+   "volume": 1722606.0,
+   "previous_close": 101.45,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CMCSA": {
+   "price": 26.565,
+   "change": -0.605,
+   "change_pct": -2.23,
+   "volume": 11537213.0,
+   "previous_close": 27.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HII": {
+   "price": 306.69,
+   "change": -1.29,
+   "change_pct": -0.42,
+   "volume": 115399.0,
+   "previous_close": 307.98,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "UBER": {
+   "price": 60.84,
+   "change": -0.73,
+   "change_pct": -1.19,
+   "volume": 11785051.0,
+   "previous_close": 61.57,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DIS": {
+   "price": 132.9149,
+   "change": -0.2551,
+   "change_pct": -0.19,
+   "volume": 5196478.0,
+   "previous_close": 133.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FOX": {
+   "price": 63.05,
+   "change": -0.67,
+   "change_pct": -1.05,
+   "volume": 316071.0,
+   "previous_close": 63.72,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SYY": {
+   "price": 78.785,
+   "change": -1.355,
+   "change_pct": -1.69,
+   "volume": 888717.0,
+   "previous_close": 80.14,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BAC": {
+   "price": 45.455,
+   "change": -0.985,
+   "change_pct": -2.12,
+   "volume": 27299338.0,
+   "previous_close": 46.44,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TKO": {
+   "price": 211.44,
+   "change": -1.84,
+   "change_pct": -0.86,
+   "volume": 1373902.0,
+   "previous_close": 213.28,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SRE": {
+   "price": 79.26,
+   "change": -2.2625,
+   "change_pct": -2.78,
+   "volume": 3445133.0,
+   "previous_close": 81.5225,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WDC": {
+   "price": 297.45,
+   "change": -17.67,
+   "change_pct": -5.61,
+   "volume": 1758232.0,
+   "previous_close": 315.12,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "V": {
+   "price": 430.785,
+   "change": -8.935,
+   "change_pct": -2.03,
+   "volume": 1963452.0,
+   "previous_close": 439.72,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MPC": {
+   "price": 356.44,
+   "change": -9.46,
+   "change_pct": -2.59,
+   "volume": 1071670.0,
+   "previous_close": 365.9,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GOOG": {
+   "price": 268.06,
+   "change": -10.53,
+   "change_pct": -3.78,
+   "volume": 9681590.0,
+   "previous_close": 278.59,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DHI": {
+   "price": 143.705,
+   "change": -4.605,
+   "change_pct": -3.1,
+   "volume": 1101446.0,
+   "previous_close": 148.31,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EVRG": {
+   "price": 84.95,
+   "change": -0.51,
+   "change_pct": -0.6,
+   "volume": 586819.0,
+   "previous_close": 85.46,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "JKHY": {
+   "price": 162.215,
+   "change": 0.115,
+   "change_pct": 0.07,
+   "volume": 382197.0,
+   "previous_close": 162.1,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CF": {
+   "price": 115.175,
+   "change": -1.985,
+   "change_pct": -1.69,
+   "volume": 575618.0,
+   "previous_close": 117.16,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PCAR": {
+   "price": 107.01,
+   "change": -3.86,
+   "change_pct": -3.48,
+   "volume": 2132975.0,
+   "previous_close": 110.87,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
@@ -2000,1226 +1532,92 @@
    "session": "2026-12-10"
   },
   "EQT": {
-   "price": 50.0578,
-   "change": -1.0522,
-   "change_pct": -2.06,
-   "volume": 3161398.0,
+   "price": 50.03,
+   "change": -1.08,
+   "change_pct": -2.11,
+   "volume": 3417773.0,
    "previous_close": 51.11,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "NDAQ": {
-   "price": 114.96,
-   "change": -1.06,
-   "change_pct": -0.91,
-   "volume": 4294367.0,
-   "previous_close": 116.02,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EXPD": {
-   "price": 201.52,
-   "change": -2.38,
-   "change_pct": -1.17,
-   "volume": 290315.0,
-   "previous_close": 203.9,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WDC": {
-   "price": 301.45,
-   "change": -13.67,
-   "change_pct": -4.34,
-   "volume": 1557724.0,
-   "previous_close": 315.12,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SPG": {
-   "price": 227.51,
-   "change": -2.04,
-   "change_pct": -0.89,
-   "volume": 459326.0,
-   "previous_close": 229.55,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "APP": {
-   "price": 438.04,
-   "change": 1.04,
-   "change_pct": 0.24,
-   "volume": 3334271.0,
-   "previous_close": 437.0,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FLEX": {
-   "price": 68.1,
-   "change": -3.56,
-   "change_pct": -4.97,
-   "volume": 904560.0,
-   "previous_close": 71.66,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HLT": {
-   "price": 366.86,
-   "change": -5.11,
-   "change_pct": -1.37,
-   "volume": 399107.0,
-   "previous_close": 371.97,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PWR": {
-   "price": 606.195,
-   "change": -34.115,
-   "change_pct": -5.33,
-   "volume": 525318.0,
-   "previous_close": 640.31,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MLM": {
-   "price": 543.3,
-   "change": -10.87,
-   "change_pct": -1.96,
-   "volume": 199546.0,
-   "previous_close": 554.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "OTIS": {
-   "price": 71.57,
-   "change": -2.19,
-   "change_pct": -2.97,
-   "volume": 1265028.0,
-   "previous_close": 73.76,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BKR": {
-   "price": 46.87,
-   "change": -1.85,
-   "change_pct": -3.8,
-   "volume": 3495276.0,
-   "previous_close": 48.72,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CRM": {
-   "price": 168.715,
-   "change": -6.055,
-   "change_pct": -3.46,
-   "volume": 3611917.0,
-   "previous_close": 174.77,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LVS": {
-   "price": 36.51,
-   "change": -0.58,
-   "change_pct": -1.56,
-   "volume": 1694935.0,
-   "previous_close": 37.09,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LHX": {
-   "price": 266.83,
-   "change": 4.82,
-   "change_pct": 1.84,
-   "volume": 893303.0,
-   "previous_close": 262.01,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AMCR": {
-   "price": 42.891,
-   "change": -0.969,
-   "change_pct": -2.21,
-   "volume": 1053553.0,
-   "previous_close": 43.86,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "JPM": {
-   "price": 305.13,
-   "change": -7.56,
-   "change_pct": -2.42,
-   "volume": 3513428.0,
-   "previous_close": 312.69,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "UHS": {
-   "price": 173.45,
-   "change": -2.22,
-   "change_pct": -1.26,
-   "volume": 92010.0,
-   "previous_close": 175.67,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TMUS": {
-   "price": 161.485,
-   "change": -1.665,
-   "change_pct": -1.02,
-   "volume": 1687859.0,
-   "previous_close": 163.15,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PLTR": {
-   "price": 184.07,
-   "change": -4.34,
-   "change_pct": -2.3,
-   "volume": 8869495.0,
-   "previous_close": 188.41,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DIS": {
-   "price": 132.965,
-   "change": -0.205,
-   "change_pct": -0.15,
-   "volume": 4726875.0,
-   "previous_close": 133.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WSM": {
-   "price": 184.4,
-   "change": -5.0,
-   "change_pct": -2.64,
-   "volume": 421943.0,
-   "previous_close": 189.4,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ADP": {
-   "price": 316.3275,
-   "change": -5.5625,
-   "change_pct": -1.73,
-   "volume": 637557.0,
-   "previous_close": 321.89,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "RVTY": {
-   "price": 149.08,
-   "change": -2.46,
-   "change_pct": -1.62,
-   "volume": 247121.0,
-   "previous_close": 151.54,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DOW": {
-   "price": 27.215,
-   "change": -0.995,
-   "change_pct": -3.53,
-   "volume": 3251758.0,
-   "previous_close": 28.21,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "KR": {
-   "price": 67.17,
-   "change": -0.95,
-   "change_pct": -1.39,
-   "volume": 1318436.0,
-   "previous_close": 68.12,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GD": {
-   "price": 375.84,
-   "change": -3.58,
-   "change_pct": -0.94,
-   "volume": 266917.0,
-   "previous_close": 379.42,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CHD": {
-   "price": 110.62,
-   "change": -1.41,
-   "change_pct": -1.26,
-   "volume": 549644.0,
-   "previous_close": 112.03,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "JNJ": {
-   "price": 260.74,
-   "change": -5.84,
-   "change_pct": -2.19,
-   "volume": 2515468.0,
-   "previous_close": 266.58,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VMC": {
-   "price": 282.845,
-   "change": -7.785,
-   "change_pct": -2.68,
-   "volume": 455266.0,
-   "previous_close": 290.63,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "COHR": {
-   "price": 239.385,
-   "change": -1.375,
-   "change_pct": -0.57,
-   "volume": 4320075.0,
-   "previous_close": 240.76,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FRT": {
-   "price": 110.85,
-   "change": -1.05,
-   "change_pct": -0.94,
-   "volume": 160944.0,
-   "previous_close": 111.9,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NI": {
-   "price": 43.9523,
-   "change": -0.6577,
-   "change_pct": -1.47,
-   "volume": 2316256.0,
-   "previous_close": 44.61,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "META": {
-   "price": 647.08,
-   "change": -4.09,
-   "change_pct": -0.63,
-   "volume": 7598418.0,
-   "previous_close": 651.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FOX": {
-   "price": 63.06,
-   "change": -0.66,
-   "change_pct": -1.04,
-   "volume": 280134.0,
-   "previous_close": 63.72,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EXC": {
-   "price": 44.675,
-   "change": -0.485,
-   "change_pct": -1.07,
-   "volume": 2150041.0,
-   "previous_close": 45.16,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GWW": {
-   "price": 1429.01,
-   "change": -33.23,
-   "change_pct": -2.27,
-   "volume": 73091.0,
-   "previous_close": 1462.24,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FTNT": {
-   "price": 172.695,
-   "change": -3.115,
-   "change_pct": -1.77,
-   "volume": 2447054.0,
-   "previous_close": 175.81,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WAB": {
-   "price": 285.525,
-   "change": -7.675,
-   "change_pct": -2.62,
-   "volume": 309942.0,
-   "previous_close": 293.2,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EFX": {
-   "price": 175.04,
-   "change": -5.23,
-   "change_pct": -2.9,
-   "volume": 280827.0,
-   "previous_close": 180.27,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NFLX": {
-   "price": 60.134324,
-   "change": 0.1943,
-   "change_pct": 0.32,
-   "volume": 14976779.0,
-   "previous_close": 59.94,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BA": {
-   "price": 158.05,
-   "change": -4.35,
-   "change_pct": -2.68,
-   "volume": 4663686.0,
-   "previous_close": 162.4,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "KLAC": {
-   "price": 138.17,
-   "change": -5.43,
-   "change_pct": -3.78,
-   "volume": 3576258.0,
-   "previous_close": 143.6,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "UPS": {
-   "price": 110.12,
-   "change": -3.68,
-   "change_pct": -3.23,
-   "volume": 2665255.0,
-   "previous_close": 113.8,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BALL": {
-   "price": 64.03,
-   "change": -1.51,
-   "change_pct": -2.3,
-   "volume": 888188.0,
-   "previous_close": 65.54,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "STZ": {
-   "price": 142.335,
-   "change": -2.815,
-   "change_pct": -1.94,
-   "volume": 504939.0,
-   "previous_close": 145.15,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VICI": {
-   "price": 23.965,
-   "change": -0.355,
-   "change_pct": -1.46,
-   "volume": 2614072.0,
-   "previous_close": 24.32,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DLR": {
-   "price": 164.8,
-   "change": -5.76,
-   "change_pct": -3.38,
-   "volume": 685435.0,
-   "previous_close": 170.56,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MET": {
-   "price": 93.79,
-   "change": -5.26,
-   "change_pct": -5.31,
-   "volume": 1827911.0,
-   "previous_close": 99.05,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "YUM": {
-   "price": 167.24,
-   "change": -1.9,
-   "change_pct": -1.12,
-   "volume": 365494.0,
-   "previous_close": 169.14,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SRE": {
-   "price": 79.38,
-   "change": -2.1425,
-   "change_pct": -2.63,
-   "volume": 3038461.0,
-   "previous_close": 81.5225,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MTD": {
-   "price": 1676.76,
-   "change": -35.94,
-   "change_pct": -2.1,
-   "volume": 29571.0,
-   "previous_close": 1712.7,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "COR": {
-   "price": 354.97,
-   "change": -4.67,
-   "change_pct": -1.3,
-   "volume": 298255.0,
-   "previous_close": 359.64,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WMT": {
-   "price": 124.145,
-   "change": -2.075,
-   "change_pct": -1.64,
-   "volume": 7944555.0,
-   "previous_close": 126.22,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FDS": {
-   "price": 319.34,
-   "change": -11.12,
-   "change_pct": -3.37,
-   "volume": 100756.0,
-   "previous_close": 330.46,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SYF": {
-   "price": 63.715,
-   "change": -2.005,
-   "change_pct": -3.05,
-   "volume": 1124203.0,
-   "previous_close": 65.72,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
   "CASY": {
-   "price": 733.92,
-   "change": -3.99,
-   "change_pct": -0.54,
-   "volume": 208649.0,
+   "price": 737.1651,
+   "change": -0.7449,
+   "change_pct": -0.1,
+   "volume": 225045.0,
    "previous_close": 737.91,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "CNC": {
-   "price": 61.61,
-   "change": -2.75,
-   "change_pct": -4.27,
-   "volume": 1005121.0,
-   "previous_close": 64.36,
+  "DDOG": {
+   "price": 177.245,
+   "change": -7.585,
+   "change_pct": -4.1,
+   "volume": 2181680.0,
+   "previous_close": 184.83,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "CINF": {
-   "price": 180.96,
-   "change": -4.57,
-   "change_pct": -2.46,
-   "volume": 123141.0,
-   "previous_close": 185.53,
+  "MRK": {
+   "price": 139.875,
+   "change": -2.035,
+   "change_pct": -1.43,
+   "volume": 3348140.0,
+   "previous_close": 141.91,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "TMO": {
-   "price": 677.77,
-   "change": -18.63,
-   "change_pct": -2.68,
-   "volume": 720709.0,
-   "previous_close": 696.4,
+  "CAH": {
+   "price": 265.94,
+   "change": -1.52,
+   "change_pct": -0.57,
+   "volume": 500947.0,
+   "previous_close": 267.46,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "DAL": {
-   "price": 80.995,
-   "change": -1.145,
-   "change_pct": -1.39,
-   "volume": 1636735.0,
-   "previous_close": 82.14,
+  "APTV": {
+   "price": 35.85,
+   "change": -0.95,
+   "change_pct": -2.58,
+   "volume": 1446740.0,
+   "previous_close": 36.8,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "TPL": {
-   "price": 263.23,
-   "change": -11.42,
-   "change_pct": -4.16,
-   "volume": 150839.0,
-   "previous_close": 274.65,
+  "KIM": {
+   "price": 25.15,
+   "change": -0.14,
+   "change_pct": -0.55,
+   "volume": 6717724.0,
+   "previous_close": 25.29,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "FSLR": {
-   "price": 141.365,
-   "change": -4.955,
-   "change_pct": -3.39,
-   "volume": 755922.0,
-   "previous_close": 146.32,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CPT": {
-   "price": 96.46,
-   "change": -0.46,
-   "change_pct": -0.47,
-   "volume": 467673.0,
-   "previous_close": 96.92,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TDY": {
-   "price": 655.49,
-   "change": -7.99,
-   "change_pct": -1.2,
-   "volume": 91811.0,
-   "previous_close": 663.48,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PANW": {
-   "price": 447.57,
-   "change": -8.3,
-   "change_pct": -1.82,
-   "volume": 3220948.0,
-   "previous_close": 455.87,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TSCO": {
-   "price": 34.7615,
-   "change": -0.3285,
-   "change_pct": -0.94,
-   "volume": 3824578.0,
-   "previous_close": 35.09,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FE": {
-   "price": 45.855,
-   "change": -0.565,
-   "change_pct": -1.22,
-   "volume": 1485331.0,
-   "previous_close": 46.42,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MCHP": {
-   "price": 58.46,
-   "change": -2.45,
-   "change_pct": -4.02,
-   "volume": 4064782.0,
-   "previous_close": 60.91,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WM": {
-   "price": 242.495,
-   "change": -1.665,
-   "change_pct": -0.68,
-   "volume": 472089.0,
-   "previous_close": 244.16,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "IT": {
-   "price": 182.35,
-   "change": -3.34,
-   "change_pct": -1.8,
-   "volume": 238911.0,
-   "previous_close": 185.69,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "F": {
-   "price": 11.435,
-   "change": -0.085,
-   "change_pct": -0.74,
-   "volume": 21951011.0,
-   "previous_close": 11.52,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LII": {
-   "price": 360.185,
-   "change": -9.155,
-   "change_pct": -2.48,
-   "volume": 166396.0,
-   "previous_close": 369.34,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MDLZ": {
-   "price": 65.185,
-   "change": -1.315,
-   "change_pct": -1.98,
-   "volume": 2859681.0,
-   "previous_close": 66.5,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "RSG": {
-   "price": 246.67,
-   "change": -2.78,
-   "change_pct": -1.11,
-   "volume": 230590.0,
-   "previous_close": 249.45,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "OMC": {
-   "price": 91.84,
-   "change": -2.9,
-   "change_pct": -3.06,
-   "volume": 1028997.0,
-   "previous_close": 94.74,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WDAY": {
-   "price": 166.625,
-   "change": -5.615,
-   "change_pct": -3.26,
-   "volume": 559390.0,
-   "previous_close": 172.24,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FITB": {
-   "price": 47.55,
-   "change": -1.31,
-   "change_pct": -2.68,
-   "volume": 2552085.0,
-   "previous_close": 48.86,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CPAY": {
-   "price": 451.31,
-   "change": -9.62,
-   "change_pct": -2.09,
-   "volume": 108640.0,
-   "previous_close": 460.93,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DOV": {
-   "price": 199.16,
-   "change": -8.46,
-   "change_pct": -4.07,
-   "volume": 255634.0,
-   "previous_close": 207.62,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "IRM": {
-   "price": 103.39,
-   "change": -3.31,
-   "change_pct": -3.1,
-   "volume": 689404.0,
-   "previous_close": 106.7,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CMS": {
-   "price": 70.33,
-   "change": -0.09,
-   "change_pct": -0.13,
-   "volume": 1314810.0,
-   "previous_close": 70.42,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ADI": {
-   "price": 332.715,
-   "change": -12.795,
-   "change_pct": -3.7,
-   "volume": 1151468.0,
-   "previous_close": 345.51,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AXON": {
-   "price": 395.14,
-   "change": -14.76,
-   "change_pct": -3.6,
-   "volume": 823009.0,
-   "previous_close": 409.9,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CAT": {
-   "price": 536.45,
-   "change": -38.42,
-   "change_pct": -6.68,
-   "volume": 2475418.0,
-   "previous_close": 574.87,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AVY": {
-   "price": 180.615,
-   "change": -4.065,
-   "change_pct": -2.2,
-   "volume": 95649.0,
-   "previous_close": 184.68,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FIX": {
-   "price": 1096.75,
-   "change": -63.13,
-   "change_pct": -5.44,
-   "volume": 158082.0,
-   "previous_close": 1159.88,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HII": {
-   "price": 307.51,
-   "change": -0.47,
-   "change_pct": -0.15,
-   "volume": 101196.0,
-   "previous_close": 307.98,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AWK": {
-   "price": 156.595,
-   "change": -0.575,
-   "change_pct": -0.37,
-   "volume": 543188.0,
-   "previous_close": 157.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EQIX": {
-   "price": 992.9775,
-   "change": -22.6025,
-   "change_pct": -2.23,
-   "volume": 139042.0,
-   "previous_close": 1015.58,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BF.B": {
-   "price": 28.8692,
-   "change": -0.3608,
-   "change_pct": -1.23,
-   "volume": 2112917.0,
-   "previous_close": 29.23,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "XYL": {
-   "price": 96.545,
-   "change": -2.625,
-   "change_pct": -2.65,
-   "volume": 863885.0,
-   "previous_close": 99.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EXPE": {
-   "price": 250.37,
-   "change": -9.24,
-   "change_pct": -3.56,
-   "volume": 374390.0,
-   "previous_close": 259.61,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TROW": {
-   "price": 98.71,
-   "change": -2.72,
-   "change_pct": -2.68,
-   "volume": 659871.0,
-   "previous_close": 101.43,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PEG": {
-   "price": 73.5145,
-   "change": -1.4755,
-   "change_pct": -1.97,
-   "volume": 819594.0,
-   "previous_close": 74.99,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ECHO": {
-   "price": 94.57,
-   "change": -1.86,
-   "change_pct": -1.93,
-   "volume": 1365199.0,
-   "previous_close": 96.43,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PCAR": {
-   "price": 108.5,
-   "change": -2.37,
+  "KMI": {
+   "price": 32.205,
+   "change": -0.705,
    "change_pct": -2.14,
-   "volume": 1995338.0,
-   "previous_close": 110.87,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "INVH": {
-   "price": 27.03,
-   "change": -0.05,
-   "change_pct": -0.18,
-   "volume": 1356460.0,
-   "previous_close": 27.08,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HSIC": {
-   "price": 84.56,
-   "change": -1.62,
-   "change_pct": -1.88,
-   "volume": 369933.0,
-   "previous_close": 86.18,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ARES": {
-   "price": 130.55,
-   "change": -3.92,
-   "change_pct": -2.92,
-   "volume": 817546.0,
-   "previous_close": 134.47,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BAX": {
-   "price": 25.36,
-   "change": -0.55,
-   "change_pct": -2.12,
-   "volume": 1406603.0,
-   "previous_close": 25.91,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MNST": {
-   "price": 42.695,
-   "change": -1.405,
-   "change_pct": -3.19,
-   "volume": 2727747.0,
-   "previous_close": 44.1,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "V": {
-   "price": 431.37,
-   "change": -8.35,
-   "change_pct": -1.9,
-   "volume": 1829728.0,
-   "previous_close": 439.72,
+   "volume": 4971367.0,
+   "previous_close": 32.91,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "IEX": {
-   "price": 228.32,
-   "change": -6.1,
-   "change_pct": -2.6,
-   "volume": 170782.0,
+   "price": 226.73,
+   "change": -7.69,
+   "change_pct": -3.28,
+   "volume": 193697.0,
    "previous_close": 234.42,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "SBUX": {
-   "price": 104.22,
-   "change": -3.86,
-   "change_pct": -3.57,
-   "volume": 2014966.0,
-   "previous_close": 108.08,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LYV": {
-   "price": 192.395,
-   "change": -1.155,
-   "change_pct": -0.6,
-   "volume": 874475.0,
-   "previous_close": 193.55,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PGR": {
-   "price": 227.9,
-   "change": -2.96,
-   "change_pct": -1.28,
-   "volume": 613455.0,
-   "previous_close": 230.86,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HSY": {
-   "price": 174.29,
-   "change": -3.99,
-   "change_pct": -2.24,
-   "volume": 758916.0,
-   "previous_close": 178.28,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "RKT": {
-   "price": 14.99,
-   "change": -0.44,
-   "change_pct": -2.85,
-   "volume": 21073085.0,
-   "previous_close": 15.43,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EVRG": {
-   "price": 84.825,
-   "change": -0.635,
-   "change_pct": -0.74,
-   "volume": 503101.0,
-   "previous_close": 85.46,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "RL": {
-   "price": 380.0435,
-   "change": -11.8765,
-   "change_pct": -3.03,
-   "volume": 267644.0,
-   "previous_close": 391.92,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ES": {
-   "price": 70.6444,
-   "change": -0.5356,
-   "change_pct": -0.75,
-   "volume": 833906.0,
-   "previous_close": 71.18,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SCHW": {
-   "price": 92.52,
-   "change": -0.89,
-   "change_pct": -0.95,
-   "volume": 4842755.0,
-   "previous_close": 93.41,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FANG": {
-   "price": 180.9,
-   "change": -1.35,
-   "change_pct": -0.74,
-   "volume": 983279.0,
-   "previous_close": 182.25,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ALLE": {
-   "price": 183.6025,
-   "change": -5.0275,
-   "change_pct": -2.67,
-   "volume": 259397.0,
-   "previous_close": 188.63,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HIG": {
-   "price": 130.34,
-   "change": -3.03,
-   "change_pct": -2.27,
-   "volume": 660188.0,
-   "previous_close": 133.37,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AMD": {
-   "price": 416.87,
-   "change": -20.98,
-   "change_pct": -4.79,
-   "volume": 13444106.0,
-   "previous_close": 437.85,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CEG": {
-   "price": 234.57,
-   "change": -7.75,
-   "change_pct": -3.2,
-   "volume": 1684882.0,
-   "previous_close": 242.32,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SMCI": {
-   "price": 22.725,
-   "change": -1.145,
-   "change_pct": -4.8,
-   "volume": 16427651.0,
-   "previous_close": 23.87,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "EG": {
-   "price": 413.39,
-   "change": -0.64,
-   "change_pct": -0.15,
-   "volume": 466257.0,
-   "previous_close": 414.03,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TSLA": {
-   "price": 350.54,
-   "change": 1.52,
-   "change_pct": 0.44,
-   "volume": 18455948.0,
-   "previous_close": 349.02,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AZO": {
-   "price": 3137.12,
-   "change": 56.62,
-   "change_pct": 1.84,
-   "volume": 128552.0,
-   "previous_close": 3080.5,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SJM": {
-   "price": 129.97,
-   "change": -2.47,
-   "change_pct": -1.86,
-   "volume": 674626.0,
-   "previous_close": 132.44,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "XOM": {
-   "price": 161.43,
-   "change": -1.88,
-   "change_pct": -1.15,
-   "volume": 4282642.0,
-   "previous_close": 163.31,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SNDK": {
-   "price": 87.59,
-   "change": -5.83,
-   "change_pct": -6.24,
-   "volume": 62013280.0,
-   "previous_close": 93.42,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SO": {
-   "price": 93.85,
-   "change": -0.69,
-   "change_pct": -0.73,
-   "volume": 1302013.0,
-   "previous_close": 94.54,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TXN": {
-   "price": 271.67,
-   "change": -12.85,
-   "change_pct": -4.52,
-   "volume": 2471057.0,
-   "previous_close": 284.52,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ARE": {
-   "price": 37.74,
-   "change": -0.4,
-   "change_pct": -1.05,
-   "volume": 754553.0,
-   "previous_close": 38.14,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "REG": {
-   "price": 74.77,
-   "change": -0.53,
-   "change_pct": -0.7,
-   "volume": 449276.0,
-   "previous_close": 75.3,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CFG": {
-   "price": 56.63,
-   "change": -1.26,
-   "change_pct": -2.18,
-   "volume": 1660409.0,
-   "previous_close": 57.89,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AIG": {
-   "price": 76.62,
-   "change": -2.17,
-   "change_pct": -2.75,
-   "volume": 1164754.0,
-   "previous_close": 78.79,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "STX": {
-   "price": 512.71,
-   "change": -25.21,
-   "change_pct": -4.69,
-   "volume": 1683940.0,
-   "previous_close": 537.92,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FOXA": {
-   "price": 71.02,
-   "change": -0.01,
-   "change_pct": -0.01,
-   "volume": 6875983.0,
-   "previous_close": 71.03,
-   "market_status": "Market Open",
-   "session": "2026-12-09"
-  },
-  "SOLV": {
-   "price": 84.495,
-   "change": -2.315,
-   "change_pct": -2.67,
-   "volume": 175262.0,
-   "previous_close": 86.81,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GILD": {
-   "price": 169.57,
-   "change": -2.0,
-   "change_pct": -1.17,
-   "volume": 1921361.0,
-   "previous_close": 171.57,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HPE": {
-   "price": 45.03,
-   "change": -2.12,
-   "change_pct": -4.5,
-   "volume": 4876497.0,
-   "previous_close": 47.15,
+  "MTB": {
+   "price": 195.85,
+   "change": -4.68,
+   "change_pct": -2.33,
+   "volume": 367099.0,
+   "previous_close": 200.53,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
@@ -3232,42 +1630,6 @@
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "DASH": {
-   "price": 165.16,
-   "change": -7.345,
-   "change_pct": -4.26,
-   "volume": 1707839.0,
-   "previous_close": 172.505,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VEEV": {
-   "price": 272.51,
-   "change": -3.71,
-   "change_pct": -1.34,
-   "volume": 395590.0,
-   "previous_close": 276.22,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NOW": {
-   "price": 80.7,
-   "change": -3.28,
-   "change_pct": -3.91,
-   "volume": 9807489.0,
-   "previous_close": 83.98,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ORCL": {
-   "price": 97.535,
-   "change": -1.815,
-   "change_pct": -1.83,
-   "volume": 19065015.0,
-   "previous_close": 99.35,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
   "GM": {
    "price": 82.594,
    "change": -1.116,
@@ -3277,237 +1639,768 @@
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
+  "DECK": {
+   "price": 74.4,
+   "change": -4.02,
+   "change_pct": -5.13,
+   "volume": 1833939.0,
+   "previous_close": 78.42,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VICI": {
+   "price": 23.975,
+   "change": -0.345,
+   "change_pct": -1.42,
+   "volume": 3217614.0,
+   "previous_close": 24.32,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
   "PSA": {
-   "price": 331.585,
-   "change": -4.345,
-   "change_pct": -1.29,
-   "volume": 178704.0,
+   "price": 331.88,
+   "change": -4.05,
+   "change_pct": -1.21,
+   "volume": 200542.0,
    "previous_close": 335.93,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "COIN": {
-   "price": 99.475,
-   "change": -7.915,
-   "change_pct": -7.37,
-   "volume": 5438828.0,
-   "previous_close": 107.39,
+  "ROP": {
+   "price": 477.225,
+   "change": -6.505,
+   "change_pct": -1.34,
+   "volume": 275582.0,
+   "previous_close": 483.73,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "PNW": {
-   "price": 99.975,
-   "change": -1.585,
-   "change_pct": -1.56,
-   "volume": 518010.0,
-   "previous_close": 101.56,
+  "T": {
+   "price": 22.315,
+   "change": -0.015,
+   "change_pct": -0.07,
+   "volume": 24657467.0,
+   "previous_close": 22.33,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "JCI": {
-   "price": 135.525,
-   "change": -3.745,
-   "change_pct": -2.69,
-   "volume": 1179557.0,
-   "previous_close": 139.27,
+  "DG": {
+   "price": 133.865,
+   "change": -0.805,
+   "change_pct": -0.6,
+   "volume": 1004738.0,
+   "previous_close": 134.67,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "ABBV": {
-   "price": 290.425,
-   "change": -1.115,
-   "change_pct": -0.38,
-   "volume": 2515570.0,
-   "previous_close": 291.54,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WRB": {
-   "price": 75.255,
-   "change": -1.245,
-   "change_pct": -1.63,
-   "volume": 351619.0,
-   "previous_close": 76.5,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "IR": {
-   "price": 84.065,
-   "change": -4.035,
-   "change_pct": -4.58,
-   "volume": 1082404.0,
-   "previous_close": 88.1,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CDW": {
-   "price": 172.83,
-   "change": -10.84,
-   "change_pct": -5.9,
-   "volume": 331734.0,
-   "previous_close": 183.67,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CRL": {
-   "price": 329.93,
-   "change": -11.41,
-   "change_pct": -3.34,
-   "volume": 178882.0,
-   "previous_close": 341.34,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "COP": {
-   "price": 135.9,
-   "change": -0.22,
-   "change_pct": -0.16,
-   "volume": 2234007.0,
-   "previous_close": 136.12,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DVN": {
-   "price": 43.14,
-   "change": -0.31,
-   "change_pct": -0.71,
-   "volume": 4569551.0,
-   "previous_close": 43.45,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CBRE": {
-   "price": 135.865,
-   "change": -4.605,
-   "change_pct": -3.28,
-   "volume": 380740.0,
-   "previous_close": 140.47,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GEN": {
-   "price": 32.065,
-   "change": -0.595,
-   "change_pct": -1.82,
-   "volume": 1959638.0,
-   "previous_close": 32.66,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "RDDT": {
-   "price": 93.85,
-   "change": -2.44,
-   "change_pct": -2.53,
-   "volume": 1397377.0,
-   "previous_close": 96.29,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MMM": {
-   "price": 186.99,
-   "change": -5.74,
-   "change_pct": -2.98,
-   "volume": 1459218.0,
-   "previous_close": 192.73,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MPC": {
-   "price": 359.965,
-   "change": -5.935,
-   "change_pct": -1.62,
-   "volume": 969862.0,
-   "previous_close": 365.9,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GEV": {
-   "price": 698.39,
-   "change": -43.1,
-   "change_pct": -5.81,
-   "volume": 2141323.0,
-   "previous_close": 741.49,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "REGN": {
-   "price": 1044.41,
-   "change": -7.6,
-   "change_pct": -0.72,
-   "volume": 355407.0,
-   "previous_close": 1052.01,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DPZ": {
-   "price": 363.575,
-   "change": -6.345,
-   "change_pct": -1.72,
-   "volume": 178606.0,
-   "previous_close": 369.92,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MSCI": {
-   "price": 649.46,
-   "change": -13.1,
-   "change_pct": -1.98,
-   "volume": 76556.0,
-   "previous_close": 662.56,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LMT": {
-   "price": 620.965,
-   "change": -0.845,
-   "change_pct": -0.14,
-   "volume": 252539.0,
-   "previous_close": 621.81,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BR": {
-   "price": 194.62,
-   "change": -0.44,
-   "change_pct": -0.23,
-   "volume": 996098.0,
-   "previous_close": 195.06,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ITW": {
-   "price": 277.705,
-   "change": -7.985,
+  "SPGI": {
+   "price": 461.7,
+   "change": -13.27,
    "change_pct": -2.79,
-   "volume": 366008.0,
-   "previous_close": 285.69,
+   "volume": 556553.0,
+   "previous_close": 474.97,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "ACGL": {
-   "price": 102.225,
-   "change": -1.415,
-   "change_pct": -1.37,
-   "volume": 551832.0,
-   "previous_close": 103.64,
+  "HD": {
+   "price": 344.09,
+   "change": -6.53,
+   "change_pct": -1.86,
+   "volume": 1527477.0,
+   "previous_close": 350.62,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "PPG": {
-   "price": 119.81,
-   "change": -3.33,
-   "change_pct": -2.7,
-   "volume": 518566.0,
-   "previous_close": 123.14,
+  "YUM": {
+   "price": 168.06,
+   "change": -1.08,
+   "change_pct": -0.64,
+   "volume": 450216.0,
+   "previous_close": 169.14,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NVDA": {
+   "price": 125.6999,
+   "change": -7.1201,
+   "change_pct": -5.36,
+   "volume": 162975853.0,
+   "previous_close": 132.82,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TPL": {
+   "price": 263.125,
+   "change": -11.525,
+   "change_pct": -4.2,
+   "volume": 187506.0,
+   "previous_close": 274.65,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HAL": {
+   "price": 30.225,
+   "change": -1.245,
+   "change_pct": -3.96,
+   "volume": 4297567.0,
+   "previous_close": 31.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CAT": {
+   "price": 531.995,
+   "change": -42.875,
+   "change_pct": -7.46,
+   "volume": 2758474.0,
+   "previous_close": 574.87,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FDX": {
+   "price": 299.725,
+   "change": -7.435,
+   "change_pct": -2.42,
+   "volume": 519056.0,
+   "previous_close": 307.16,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ROST": {
+   "price": 189.66,
+   "change": -5.33,
+   "change_pct": -2.73,
+   "volume": 946165.0,
+   "previous_close": 194.99,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "APO": {
+   "price": 114.12,
+   "change": -4.99,
+   "change_pct": -4.19,
+   "volume": 1766627.0,
+   "previous_close": 119.11,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AVGO": {
+   "price": 324.555,
+   "change": 8.185,
+   "change_pct": 2.59,
+   "volume": 32787728.0,
+   "previous_close": 316.37,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MS": {
+   "price": 163.075,
+   "change": -5.365,
+   "change_pct": -3.19,
+   "volume": 2794724.0,
+   "previous_close": 168.44,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SPG": {
+   "price": 227.86,
+   "change": -1.69,
+   "change_pct": -0.74,
+   "volume": 537816.0,
+   "previous_close": 229.55,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PAYX": {
+   "price": 112.84,
+   "change": -2.57,
+   "change_pct": -2.23,
+   "volume": 946697.0,
+   "previous_close": 115.41,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HLT": {
+   "price": 366.21,
+   "change": -5.76,
+   "change_pct": -1.55,
+   "volume": 452279.0,
+   "previous_close": 371.97,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ALL": {
+   "price": 263.19,
+   "change": -1.95,
+   "change_pct": -0.74,
+   "volume": 460234.0,
+   "previous_close": 265.14,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AAPL": {
+   "price": 342.635,
+   "change": -9.635,
+   "change_pct": -2.74,
+   "volume": 16151667.0,
+   "previous_close": 352.27,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TJX": {
+   "price": 133.46,
+   "change": -4.15,
+   "change_pct": -3.02,
+   "volume": 2359243.0,
+   "previous_close": 137.61,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "UNP": {
+   "price": 291.0,
+   "change": -3.0,
+   "change_pct": -1.02,
+   "volume": 1915790.0,
+   "previous_close": 294.0,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DELL": {
+   "price": 334.53,
+   "change": -19.48,
+   "change_pct": -5.5,
+   "volume": 3437742.0,
+   "previous_close": 354.01,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AMD": {
+   "price": 412.21,
+   "change": -25.64,
+   "change_pct": -5.86,
+   "volume": 14485188.0,
+   "previous_close": 437.85,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "RSG": {
+   "price": 247.04,
+   "change": -2.41,
+   "change_pct": -0.97,
+   "volume": 278998.0,
+   "previous_close": 249.45,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AXP": {
+   "price": 304.1,
+   "change": -7.62,
+   "change_pct": -2.44,
+   "volume": 1196778.0,
+   "previous_close": 311.72,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GD": {
+   "price": 375.87,
+   "change": -3.55,
+   "change_pct": -0.94,
+   "volume": 335784.0,
+   "previous_close": 379.42,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EME": {
+   "price": 632.94,
+   "change": -34.11,
+   "change_pct": -5.11,
+   "volume": 130041.0,
+   "previous_close": 667.05,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CHTR": {
+   "price": 176.54,
+   "change": -5.53,
+   "change_pct": -3.04,
+   "volume": 1273454.0,
+   "previous_close": 182.07,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "F": {
+   "price": 11.3399,
+   "change": -0.1801,
+   "change_pct": -1.56,
+   "volume": 24265956.0,
+   "previous_close": 11.52,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MKC": {
+   "price": 47.73,
+   "change": -0.44,
+   "change_pct": -0.91,
+   "volume": 1164095.0,
+   "previous_close": 48.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WYNN": {
+   "price": 82.77,
+   "change": -1.87,
+   "change_pct": -2.21,
+   "volume": 440208.0,
+   "previous_close": 84.64,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ARES": {
+   "price": 130.01,
+   "change": -4.46,
+   "change_pct": -3.32,
+   "volume": 871703.0,
+   "previous_close": 134.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PLTR": {
+   "price": 183.1701,
+   "change": -5.2399,
+   "change_pct": -2.78,
+   "volume": 9338184.0,
+   "previous_close": 188.41,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EXPE": {
+   "price": 248.655,
+   "change": -10.955,
+   "change_pct": -4.22,
+   "volume": 429616.0,
+   "previous_close": 259.61,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CSGP": {
+   "price": 32.44,
+   "change": -1.24,
+   "change_pct": -3.68,
+   "volume": 1515593.0,
+   "previous_close": 33.68,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CVX": {
+   "price": 210.14,
+   "change": -2.23,
+   "change_pct": -1.05,
+   "volume": 3105214.0,
+   "previous_close": 212.37,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PEP": {
+   "price": 134.77,
+   "change": -2.33,
+   "change_pct": -1.7,
+   "volume": 6255592.0,
+   "previous_close": 137.1,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ALGN": {
+   "price": 147.345,
+   "change": -6.525,
+   "change_pct": -4.24,
+   "volume": 322721.0,
+   "previous_close": 153.87,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "IP": {
+   "price": 29.78,
+   "change": -1.43,
+   "change_pct": -4.58,
+   "volume": 2990322.0,
+   "previous_close": 31.21,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "L": {
+   "price": 107.5,
+   "change": -1.58,
+   "change_pct": -1.45,
+   "volume": 422279.0,
+   "previous_close": 109.08,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EL": {
+   "price": 107.13,
+   "change": -5.29,
+   "change_pct": -4.71,
+   "volume": 1687752.0,
+   "previous_close": 112.42,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WELL": {
+   "price": 252.755,
+   "change": 0.345,
+   "change_pct": 0.14,
+   "volume": 703899.0,
+   "previous_close": 252.41,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FCX": {
+   "price": 51.375,
+   "change": -2.515,
+   "change_pct": -4.67,
+   "volume": 5962370.0,
+   "previous_close": 53.89,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GNRC": {
+   "price": 207.98,
+   "change": -13.85,
+   "change_pct": -6.24,
+   "volume": 405268.0,
+   "previous_close": 221.83,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BALL": {
+   "price": 63.935,
+   "change": -1.605,
+   "change_pct": -2.45,
+   "volume": 971116.0,
+   "previous_close": 65.54,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CHRW": {
+   "price": 145.25,
+   "change": 0.25,
+   "change_pct": 0.17,
+   "volume": 2815070.0,
+   "previous_close": 145.0,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "LIN": {
-   "price": 510.15,
-   "change": -9.81,
-   "change_pct": -1.89,
-   "volume": 602269.0,
+   "price": 510.205,
+   "change": -9.755,
+   "change_pct": -1.88,
+   "volume": 648760.0,
    "previous_close": 519.96,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MOS": {
+   "price": 20.76,
+   "change": 0.6,
+   "change_pct": 2.98,
+   "volume": 8323190.0,
+   "previous_close": 20.16,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WY": {
+   "price": 20.5,
+   "change": 0.38,
+   "change_pct": 1.89,
+   "volume": 8158799.0,
+   "previous_close": 20.12,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DVN": {
+   "price": 42.955,
+   "change": -0.495,
+   "change_pct": -1.14,
+   "volume": 4961557.0,
+   "previous_close": 43.45,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CDNS": {
+   "price": 298.37,
+   "change": -13.5,
+   "change_pct": -4.33,
+   "volume": 593886.0,
+   "previous_close": 311.87,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TDY": {
+   "price": 651.285015,
+   "change": -12.195,
+   "change_pct": -1.84,
+   "volume": 109093.0,
+   "previous_close": 663.48,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TRGP": {
+   "price": 307.67,
+   "change": -4.92,
+   "change_pct": -1.57,
+   "volume": 386897.0,
+   "previous_close": 312.59,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AMCR": {
+   "price": 42.835,
+   "change": -1.025,
+   "change_pct": -2.34,
+   "volume": 1157016.0,
+   "previous_close": 43.86,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PKG": {
+   "price": 239.47,
+   "change": -5.83,
+   "change_pct": -2.38,
+   "volume": 197368.0,
+   "previous_close": 245.3,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DLR": {
+   "price": 164.22,
+   "change": -6.34,
+   "change_pct": -3.72,
+   "volume": 793496.0,
+   "previous_close": 170.56,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DHR": {
+   "price": 223.645,
+   "change": -7.005,
+   "change_pct": -3.04,
+   "volume": 999490.0,
+   "previous_close": 230.65,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WFC": {
+   "price": 77.075,
+   "change": -2.295,
+   "change_pct": -2.89,
+   "volume": 5667809.0,
+   "previous_close": 79.37,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WMT": {
+   "price": 124.63,
+   "change": -1.59,
+   "change_pct": -1.26,
+   "volume": 8628020.0,
+   "previous_close": 126.22,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "STLD": {
+   "price": 213.8325,
+   "change": -11.3375,
+   "change_pct": -5.04,
+   "volume": 329428.0,
+   "previous_close": 225.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TROW": {
+   "price": 98.1,
+   "change": -3.33,
+   "change_pct": -3.28,
+   "volume": 756428.0,
+   "previous_close": 101.43,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CL": {
+   "price": 97.31,
+   "change": -2.16,
+   "change_pct": -2.17,
+   "volume": 1638977.0,
+   "previous_close": 99.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PNW": {
+   "price": 100.29,
+   "change": -1.27,
+   "change_pct": -1.25,
+   "volume": 580290.0,
+   "previous_close": 101.56,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ACN": {
+   "price": 239.86,
+   "change": -3.84,
+   "change_pct": -1.58,
+   "volume": 1463523.0,
+   "previous_close": 243.7,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "UAL": {
+   "price": 103.21,
+   "change": -3.11,
+   "change_pct": -2.93,
+   "volume": 1166061.0,
+   "previous_close": 106.32,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VRT": {
+   "price": 170.64,
+   "change": -14.39,
+   "change_pct": -7.78,
+   "volume": 2964854.0,
+   "previous_close": 185.03,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AMZN": {
+   "price": 249.835,
+   "change": -7.715,
+   "change_pct": -3.0,
+   "volume": 16480854.0,
+   "previous_close": 257.55,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "STX": {
+   "price": 508.39,
+   "change": -29.53,
+   "change_pct": -5.49,
+   "volume": 2019893.0,
+   "previous_close": 537.92,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ILMN": {
+   "price": 202.515,
+   "change": -9.425,
+   "change_pct": -4.45,
+   "volume": 477076.0,
+   "previous_close": 211.94,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PTC": {
+   "price": 196.295,
+   "change": -0.555,
+   "change_pct": -0.28,
+   "volume": 876140.0,
+   "previous_close": 196.85,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ZTS": {
+   "price": 81.07,
+   "change": -2.31,
+   "change_pct": -2.77,
+   "volume": 1258041.0,
+   "previous_close": 83.38,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EBAY": {
+   "price": 106.6661,
+   "change": -1.4839,
+   "change_pct": -1.37,
+   "volume": 4507524.0,
+   "previous_close": 108.15,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TXN": {
+   "price": 270.07,
+   "change": -14.45,
+   "change_pct": -5.08,
+   "volume": 2737615.0,
+   "previous_close": 284.52,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MET": {
+   "price": 93.3,
+   "change": -5.75,
+   "change_pct": -5.81,
+   "volume": 2004868.0,
+   "previous_close": 99.05,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MDLZ": {
+   "price": 65.35,
+   "change": -1.15,
+   "change_pct": -1.73,
+   "volume": 3238800.0,
+   "previous_close": 66.5,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BSX": {
+   "price": 42.8515,
+   "change": -1.0185,
+   "change_pct": -2.32,
+   "volume": 5357039.0,
+   "previous_close": 43.87,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VLO": {
+   "price": 344.025,
+   "change": -3.535,
+   "change_pct": -1.02,
+   "volume": 931422.0,
+   "previous_close": 347.56,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PODD": {
+   "price": 133.5,
+   "change": -3.74,
+   "change_pct": -2.73,
+   "volume": 621175.0,
+   "previous_close": 137.24,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CRM": {
+   "price": 167.815,
+   "change": -6.955,
+   "change_pct": -3.98,
+   "volume": 3978993.0,
+   "previous_close": 174.77,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CFG": {
+   "price": 56.3,
+   "change": -1.59,
+   "change_pct": -2.75,
+   "volume": 2040821.0,
+   "previous_close": 57.89,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CNC": {
+   "price": 61.67,
+   "change": -2.69,
+   "change_pct": -4.18,
+   "volume": 1185579.0,
+   "previous_close": 64.36,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
@@ -3520,363 +2413,1047 @@
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "DRI": {
-   "price": 231.51,
-   "change": -2.38,
-   "change_pct": -1.02,
-   "volume": 257114.0,
-   "previous_close": 233.89,
+  "VRSK": {
+   "price": 211.19,
+   "change": 2.64,
+   "change_pct": 1.27,
+   "volume": 1201200.0,
+   "previous_close": 208.55,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "CLX": {
-   "price": 112.635,
-   "change": -2.305,
-   "change_pct": -2.01,
-   "volume": 747395.0,
-   "previous_close": 114.94,
+  "JPM": {
+   "price": 304.88,
+   "change": -7.81,
+   "change_pct": -2.5,
+   "volume": 3801892.0,
+   "previous_close": 312.69,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "O": {
-   "price": 58.782,
-   "change": -0.518,
-   "change_pct": -0.87,
-   "volume": 1872312.0,
-   "previous_close": 59.3,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LYB": {
-   "price": 51.115,
-   "change": -1.885,
-   "change_pct": -3.56,
-   "volume": 1543292.0,
-   "previous_close": 53.0,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TXT": {
-   "price": 81.25,
-   "change": -1.09,
-   "change_pct": -1.32,
-   "volume": 674448.0,
-   "previous_close": 82.34,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HUBB": {
-   "price": 427.01,
-   "change": -15.47,
-   "change_pct": -3.5,
-   "volume": 155338.0,
-   "previous_close": 442.48,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NEE": {
-   "price": 82.57,
-   "change": -2.34,
-   "change_pct": -2.76,
-   "volume": 4782254.0,
-   "previous_close": 84.91,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "GE": {
-   "price": 337.19,
-   "change": -8.93,
-   "change_pct": -2.58,
-   "volume": 1506959.0,
-   "previous_close": 346.12,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "UNH": {
-   "price": 350.325,
-   "change": -9.355,
-   "change_pct": -2.6,
-   "volume": 2547904.0,
-   "previous_close": 359.68,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BG": {
-   "price": 88.355,
-   "change": 0.235,
-   "change_pct": 0.27,
-   "volume": 262611.0,
-   "previous_close": 88.12,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HPQ": {
-   "price": 29.29,
-   "change": -1.82,
-   "change_pct": -5.85,
-   "volume": 3672439.0,
-   "previous_close": 31.11,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "IVZ": {
-   "price": 28.3,
-   "change": -0.7,
-   "change_pct": -2.41,
-   "volume": 3523853.0,
-   "previous_close": 29.0,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ROK": {
-   "price": 392.079,
-   "change": -7.231,
-   "change_pct": -1.81,
-   "volume": 417866.0,
-   "previous_close": 399.31,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NWSA": {
-   "price": 26.22,
-   "change": -0.72,
-   "change_pct": -2.67,
-   "volume": 831183.0,
-   "previous_close": 26.94,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FDXF": {
-   "price": 118.365,
-   "change": -4.755,
-   "change_pct": -3.86,
-   "volume": 405440.0,
-   "previous_close": 123.12,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AJG": {
-   "price": 276.145,
-   "change": -7.605,
-   "change_pct": -2.68,
-   "volume": 287979.0,
-   "previous_close": 283.75,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PAYX": {
-   "price": 112.93,
-   "change": -2.48,
-   "change_pct": -2.15,
-   "volume": 830526.0,
-   "previous_close": 115.41,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TER": {
-   "price": 216.91,
-   "change": -11.75,
-   "change_pct": -5.14,
-   "volume": 899058.0,
-   "previous_close": 228.66,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SLB": {
-   "price": 47.05,
-   "change": -1.55,
-   "change_pct": -3.19,
-   "volume": 4295211.0,
-   "previous_close": 48.6,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NTRS": {
-   "price": 158.29,
-   "change": -10.98,
-   "change_pct": -6.49,
-   "volume": 1692516.0,
-   "previous_close": 169.27,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AKAM": {
-   "price": 109.25,
-   "change": -4.55,
-   "change_pct": -4.0,
-   "volume": 2148848.0,
-   "previous_close": 113.8,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "WYNN": {
-   "price": 82.825,
-   "change": -1.815,
-   "change_pct": -2.14,
-   "volume": 396646.0,
-   "previous_close": 84.64,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "INCY": {
-   "price": 116.905,
-   "change": -1.895,
-   "change_pct": -1.6,
-   "volume": 263864.0,
-   "previous_close": 118.8,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DGX": {
-   "price": 266.59,
-   "change": -3.32,
-   "change_pct": -1.23,
-   "volume": 282124.0,
-   "previous_close": 269.91,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MA": {
-   "price": 665.16,
-   "change": -11.54,
-   "change_pct": -1.71,
-   "volume": 741955.0,
-   "previous_close": 676.7,
+  "APD": {
+   "price": 299.565,
+   "change": -9.455,
+   "change_pct": -3.06,
+   "volume": 314419.0,
+   "previous_close": 309.02,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "OKE": {
-   "price": 92.41,
-   "change": -0.8,
-   "change_pct": -0.86,
-   "volume": 1003091.0,
+   "price": 92.11,
+   "change": -1.1,
+   "change_pct": -1.18,
+   "volume": 1100324.0,
    "previous_close": 93.21,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "HON": {
-   "price": 229.94,
-   "change": -5.89,
-   "change_pct": -2.5,
-   "volume": 774241.0,
-   "previous_close": 235.83,
+  "BMY": {
+   "price": 61.605,
+   "change": -0.745,
+   "change_pct": -1.19,
+   "volume": 4804459.0,
+   "previous_close": 62.35,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MSFT": {
+   "price": 443.4,
+   "change": -14.49,
+   "change_pct": -3.16,
+   "volume": 10606915.0,
+   "previous_close": 457.89,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HSY": {
+   "price": 175.645,
+   "change": -2.635,
+   "change_pct": -1.48,
+   "volume": 822013.0,
+   "previous_close": 178.28,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VTRS": {
+   "price": 19.615,
+   "change": -0.575,
+   "change_pct": -2.85,
+   "volume": 2514733.0,
+   "previous_close": 20.19,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GILD": {
+   "price": 169.49,
+   "change": -2.08,
+   "change_pct": -1.21,
+   "volume": 2039253.0,
+   "previous_close": 171.57,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PG": {
+   "price": 173.835,
+   "change": -2.695,
+   "change_pct": -1.53,
+   "volume": 2845758.0,
+   "previous_close": 176.53,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HOOD": {
+   "price": 69.87,
+   "change": -4.48,
+   "change_pct": -6.03,
+   "volume": 10233176.0,
+   "previous_close": 74.35,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ABT": {
+   "price": 102.845,
+   "change": -2.235,
+   "change_pct": -2.13,
+   "volume": 2112539.0,
+   "previous_close": 105.08,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ROL": {
+   "price": 35.98,
+   "change": -1.39,
+   "change_pct": -3.72,
+   "volume": 3223090.0,
+   "previous_close": 37.37,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TMO": {
+   "price": 675.615,
+   "change": -20.785,
+   "change_pct": -2.98,
+   "volume": 780139.0,
+   "previous_close": 696.4,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DE": {
+   "price": 638.61,
+   "change": -25.27,
+   "change_pct": -3.81,
+   "volume": 408437.0,
+   "previous_close": 663.88,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DOW": {
+   "price": 27.09,
+   "change": -1.12,
+   "change_pct": -3.97,
+   "volume": 3562588.0,
+   "previous_close": 28.21,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GWW": {
+   "price": 1425.37,
+   "change": -36.87,
+   "change_pct": -2.52,
+   "volume": 80510.0,
+   "previous_close": 1462.24,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ED": {
+   "price": 118.74,
+   "change": -0.15,
+   "change_pct": -0.13,
+   "volume": 493867.0,
+   "previous_close": 118.89,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SYF": {
+   "price": 63.635,
+   "change": -2.085,
+   "change_pct": -3.17,
+   "volume": 1423249.0,
+   "previous_close": 65.72,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BRO": {
+   "price": 73.56,
+   "change": -1.24,
+   "change_pct": -1.66,
+   "volume": 831736.0,
+   "previous_close": 74.8,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CHD": {
+   "price": 110.49,
+   "change": -1.54,
+   "change_pct": -1.37,
+   "volume": 604934.0,
+   "previous_close": 112.03,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EG": {
+   "price": 413.39,
+   "change": -0.64,
+   "change_pct": -0.15,
+   "volume": 466257.0,
+   "previous_close": 414.03,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TER": {
+   "price": 212.78,
+   "change": -15.88,
+   "change_pct": -6.94,
+   "volume": 1014838.0,
+   "previous_close": 228.66,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "KR": {
+   "price": 67.46,
+   "change": -0.66,
+   "change_pct": -0.97,
+   "volume": 1517885.0,
+   "previous_close": 68.12,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TWLO": {
+   "price": 173.45,
+   "change": -7.47,
+   "change_pct": -4.13,
+   "volume": 923402.0,
+   "previous_close": 180.92,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CVS": {
+   "price": 82.6558,
+   "change": -1.1042,
+   "change_pct": -1.32,
+   "volume": 3327177.0,
+   "previous_close": 83.76,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HWM": {
+   "price": 225.49,
+   "change": -7.68,
+   "change_pct": -3.29,
+   "volume": 565168.0,
+   "previous_close": 233.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FDS": {
+   "price": 319.56,
+   "change": -10.9,
+   "change_pct": -3.3,
+   "volume": 115126.0,
+   "previous_close": 330.46,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "NTAP": {
-   "price": 177.73,
-   "change": -3.09,
-   "change_pct": -1.71,
-   "volume": 813573.0,
+   "price": 175.52,
+   "change": -5.3,
+   "change_pct": -2.93,
+   "volume": 924980.0,
    "previous_close": 180.82,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "RTX": {
-   "price": 204.205,
-   "change": -1.415,
+  "LITE": {
+   "price": 559.096,
+   "change": -23.524,
+   "change_pct": -4.04,
+   "volume": 2424868.0,
+   "previous_close": 582.62,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PNR": {
+   "price": 68.16,
+   "change": -2.37,
+   "change_pct": -3.36,
+   "volume": 641843.0,
+   "previous_close": 70.53,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "COP": {
+   "price": 135.52,
+   "change": -0.6,
+   "change_pct": -0.44,
+   "volume": 2486437.0,
+   "previous_close": 136.12,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CBOE": {
+   "price": 375.26,
+   "change": -8.56,
+   "change_pct": -2.23,
+   "volume": 338716.0,
+   "previous_close": 383.82,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LEN": {
+   "price": 76.225,
+   "change": -2.995,
+   "change_pct": -3.78,
+   "volume": 1847719.0,
+   "previous_close": 79.22,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "REGN": {
+   "price": 1044.715,
+   "change": -7.295,
    "change_pct": -0.69,
-   "volume": 1443149.0,
-   "previous_close": 205.62,
+   "volume": 374646.0,
+   "previous_close": 1052.01,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "UAL": {
-   "price": 103.505,
-   "change": -2.815,
-   "change_pct": -2.65,
-   "volume": 1042166.0,
-   "previous_close": 106.32,
+  "NOW": {
+   "price": 80.19,
+   "change": -3.79,
+   "change_pct": -4.51,
+   "volume": 10819411.0,
+   "previous_close": 83.98,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "ALGN": {
-   "price": 148.15,
-   "change": -5.72,
-   "change_pct": -3.72,
-   "volume": 246940.0,
-   "previous_close": 153.87,
+  "JCI": {
+   "price": 134.71,
+   "change": -4.56,
+   "change_pct": -3.27,
+   "volume": 1320983.0,
+   "previous_close": 139.27,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "GRMN": {
-   "price": 281.24,
-   "change": -5.44,
-   "change_pct": -1.9,
-   "volume": 223455.0,
-   "previous_close": 286.68,
+  "LUV": {
+   "price": 41.435,
+   "change": -1.405,
+   "change_pct": -3.28,
+   "volume": 2916865.0,
+   "previous_close": 42.84,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "BIIB": {
-   "price": 299.6,
-   "change": -2.55,
-   "change_pct": -0.84,
-   "volume": 391949.0,
-   "previous_close": 302.15,
+  "NFLX": {
+   "price": 60.06,
+   "change": 0.12,
+   "change_pct": 0.2,
+   "volume": 16882310.0,
+   "previous_close": 59.94,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "QCOM": {
-   "price": 154.753,
-   "change": -6.217,
-   "change_pct": -3.86,
-   "volume": 2798622.0,
-   "previous_close": 160.97,
+  "LRCX": {
+   "price": 178.73,
+   "change": -12.99,
+   "change_pct": -6.78,
+   "volume": 6144040.0,
+   "previous_close": 191.72,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "ROP": {
-   "price": 476.675,
-   "change": -7.055,
-   "change_pct": -1.46,
-   "volume": 247508.0,
-   "previous_close": 483.73,
+  "SW": {
+   "price": 38.765,
+   "change": -2.395,
+   "change_pct": -5.82,
+   "volume": 1668522.0,
+   "previous_close": 41.16,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "VRT": {
-   "price": 172.71,
-   "change": -12.32,
-   "change_pct": -6.66,
-   "volume": 2634110.0,
-   "previous_close": 185.03,
+  "HAS": {
+   "price": 117.875,
+   "change": -2.325,
+   "change_pct": -1.93,
+   "volume": 1701512.0,
+   "previous_close": 120.2,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "SYY": {
-   "price": 78.88,
-   "change": -1.26,
-   "change_pct": -1.57,
-   "volume": 770840.0,
-   "previous_close": 80.14,
+  "JBL": {
+   "price": 230.325,
+   "change": -9.865,
+   "change_pct": -4.11,
+   "volume": 332694.0,
+   "previous_close": 240.19,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MA": {
+   "price": 664.715,
+   "change": -11.985,
+   "change_pct": -1.77,
+   "volume": 801945.0,
+   "previous_close": 676.7,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CSCO": {
+   "price": 117.115,
+   "change": -3.455,
+   "change_pct": -2.87,
+   "volume": 11661225.0,
+   "previous_close": 120.57,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EMR": {
+   "price": 154.29,
+   "change": -7.17,
+   "change_pct": -4.44,
+   "volume": 1530510.0,
+   "previous_close": 161.46,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BLK": {
+   "price": 1106.4651,
+   "change": -33.0449,
+   "change_pct": -2.9,
+   "volume": 224180.0,
+   "previous_close": 1139.51,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GEV": {
+   "price": 693.0,
+   "change": -48.49,
+   "change_pct": -6.54,
+   "volume": 2306831.0,
+   "previous_close": 741.49,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DOC": {
+   "price": 20.0595,
+   "change": -0.1405,
+   "change_pct": -0.7,
+   "volume": 2391577.0,
+   "previous_close": 20.2,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NXPI": {
+   "price": 253.48,
+   "change": -8.58,
+   "change_pct": -3.27,
+   "volume": 1473056.0,
+   "previous_close": 262.06,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ES": {
+   "price": 70.775,
+   "change": -0.405,
+   "change_pct": -0.57,
+   "volume": 954731.0,
+   "previous_close": 71.18,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SWKS": {
+   "price": 75.905,
+   "change": -2.415,
+   "change_pct": -3.08,
+   "volume": 628665.0,
+   "previous_close": 78.32,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "IT": {
+   "price": 182.02,
+   "change": -3.67,
+   "change_pct": -1.98,
+   "volume": 266305.0,
+   "previous_close": 185.69,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ADI": {
+   "price": 330.79,
+   "change": -14.72,
+   "change_pct": -4.26,
+   "volume": 1271585.0,
+   "previous_close": 345.51,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DXCM": {
+   "price": 76.365,
+   "change": -1.495,
+   "change_pct": -1.92,
+   "volume": 1892563.0,
+   "previous_close": 77.86,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MRNA": {
+   "price": 238.02,
+   "change": -12.34,
+   "change_pct": -4.93,
+   "volume": 2476622.0,
+   "previous_close": 250.36,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PH": {
+   "price": 930.1525,
+   "change": -35.7475,
+   "change_pct": -3.7,
+   "volume": 191505.0,
+   "previous_close": 965.9,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BG": {
+   "price": 88.29,
+   "change": 0.17,
+   "change_pct": 0.19,
+   "volume": 308775.0,
+   "previous_close": 88.12,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CCL": {
+   "price": 29.0301,
+   "change": -0.7699,
+   "change_pct": -2.58,
+   "volume": 8049351.0,
+   "previous_close": 29.8,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "OTIS": {
+   "price": 71.435,
+   "change": -2.325,
+   "change_pct": -3.15,
+   "volume": 1589030.0,
+   "previous_close": 73.76,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ITW": {
+   "price": 277.21,
+   "change": -8.48,
+   "change_pct": -2.97,
+   "volume": 405770.0,
+   "previous_close": 285.69,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "XOM": {
+   "price": 160.48,
+   "change": -2.83,
+   "change_pct": -1.73,
+   "volume": 4687116.0,
+   "previous_close": 163.31,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CNP": {
+   "price": 41.18,
+   "change": -0.55,
+   "change_pct": -1.32,
+   "volume": 5588969.0,
+   "previous_close": 41.73,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ADBE": {
+   "price": 199.57,
+   "change": -8.53,
+   "change_pct": -4.1,
+   "volume": 9350940.0,
+   "previous_close": 208.1,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PM": {
+   "price": 183.065,
+   "change": -4.405,
+   "change_pct": -2.35,
+   "volume": 1706765.0,
+   "previous_close": 187.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TYL": {
+   "price": 416.63,
+   "change": -5.75,
+   "change_pct": -1.36,
+   "volume": 219217.0,
+   "previous_close": 422.38,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EXR": {
+   "price": 158.03,
+   "change": -1.73,
+   "change_pct": -1.08,
+   "volume": 219342.0,
+   "previous_close": 159.76,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PPG": {
+   "price": 119.35,
+   "change": -3.79,
+   "change_pct": -3.08,
+   "volume": 573827.0,
+   "previous_close": 123.14,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "IVZ": {
+   "price": 28.135,
+   "change": -0.865,
+   "change_pct": -2.98,
+   "volume": 3927961.0,
+   "previous_close": 29.0,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TT": {
+   "price": 407.87,
+   "change": -0.82,
+   "change_pct": -0.2,
+   "volume": 1166230.0,
+   "previous_close": 408.69,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HIG": {
+   "price": 130.34,
+   "change": -3.03,
+   "change_pct": -2.27,
+   "volume": 739067.0,
+   "previous_close": 133.37,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "META": {
+   "price": 643.435,
+   "change": -7.735,
+   "change_pct": -1.19,
+   "volume": 8162996.0,
+   "previous_close": 651.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EIX": {
+   "price": 63.165,
+   "change": -0.565,
+   "change_pct": -0.89,
+   "volume": 814341.0,
+   "previous_close": 63.73,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ODFL": {
+   "price": 170.22,
+   "change": -6.92,
+   "change_pct": -3.91,
+   "volume": 723519.0,
+   "previous_close": 177.14,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VRTX": {
+   "price": 532.045,
+   "change": -9.025,
+   "change_pct": -1.67,
+   "volume": 239016.0,
+   "previous_close": 541.07,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DRI": {
+   "price": 231.135,
+   "change": -2.755,
+   "change_pct": -1.18,
+   "volume": 288799.0,
+   "previous_close": 233.89,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "MRVL": {
-   "price": 148.44,
-   "change": -5.44,
-   "change_pct": -3.54,
-   "volume": 11315729.0,
+   "price": 147.0299,
+   "change": -6.8501,
+   "change_pct": -4.45,
+   "volume": 12057491.0,
    "previous_close": 153.88,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "WAT": {
-   "price": 461.55,
-   "change": -13.76,
-   "change_pct": -2.89,
-   "volume": 379535.0,
-   "previous_close": 475.31,
+  "PPL": {
+   "price": 34.065,
+   "change": -0.39,
+   "change_pct": -1.13,
+   "volume": 3913605.0,
+   "previous_close": 34.455,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "WMB": {
-   "price": 71.9532,
-   "change": -1.3868,
-   "change_pct": -1.89,
-   "volume": 2503937.0,
-   "previous_close": 73.34,
+  "LYB": {
+   "price": 50.8,
+   "change": -2.2,
+   "change_pct": -4.15,
+   "volume": 1704384.0,
+   "previous_close": 53.0,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PHM": {
+   "price": 123.8,
+   "change": -4.25,
+   "change_pct": -3.32,
+   "volume": 729420.0,
+   "previous_close": 128.05,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MCK": {
+   "price": 1070.65,
+   "change": -2.76,
+   "change_pct": -0.26,
+   "volume": 232106.0,
+   "previous_close": 1073.41,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SNDK": {
+   "price": 86.348,
+   "change": -7.072,
+   "change_pct": -7.57,
+   "volume": 66462175.0,
+   "previous_close": 93.42,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "COR": {
+   "price": 355.74,
+   "change": -3.9,
+   "change_pct": -1.08,
+   "volume": 332890.0,
+   "previous_close": 359.64,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "XYL": {
+   "price": 96.35,
+   "change": -2.82,
+   "change_pct": -2.84,
+   "volume": 918741.0,
+   "previous_close": 99.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FIS": {
+   "price": 23.415,
+   "change": -1.285,
+   "change_pct": -5.2,
+   "volume": 8344592.0,
+   "previous_close": 24.7,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LULU": {
+   "price": 93.77,
+   "change": -5.87,
+   "change_pct": -5.89,
+   "volume": 3524838.0,
+   "previous_close": 99.64,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ANET": {
+   "price": 189.26,
+   "change": -5.74,
+   "change_pct": -2.94,
+   "volume": 3018480.0,
+   "previous_close": 195.0,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HONA": {
+   "price": 163.61,
+   "change": -7.78,
+   "change_pct": -4.54,
+   "volume": 1426048.0,
+   "previous_close": 171.39,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FERG": {
+   "price": 247.565,
+   "change": -12.255,
+   "change_pct": -4.72,
+   "volume": 298399.0,
+   "previous_close": 259.82,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ALB": {
+   "price": 77.86,
+   "change": -3.98,
+   "change_pct": -4.86,
+   "volume": 1004126.0,
+   "previous_close": 81.84,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CDW": {
+   "price": 172.71,
+   "change": -10.96,
+   "change_pct": -5.97,
+   "volume": 370254.0,
+   "previous_close": 183.67,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "JBHT": {
+   "price": 225.63,
+   "change": -7.41,
+   "change_pct": -3.18,
+   "volume": 742081.0,
+   "previous_close": 233.04,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MAS": {
+   "price": 83.04,
+   "change": -2.32,
+   "change_pct": -2.72,
+   "volume": 595244.0,
+   "previous_close": 85.36,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LDOS": {
+   "price": 142.23,
+   "change": -0.16,
+   "change_pct": -0.11,
+   "volume": 356898.0,
+   "previous_close": 142.39,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ADM": {
+   "price": 62.1398,
+   "change": -1.6202,
+   "change_pct": -2.54,
+   "volume": 1104427.0,
+   "previous_close": 63.76,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "KLAC": {
+   "price": 136.29,
+   "change": -7.31,
+   "change_pct": -5.09,
+   "volume": 4025692.0,
+   "previous_close": 143.6,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SOLV": {
+   "price": 84.815,
+   "change": -1.995,
+   "change_pct": -2.3,
+   "volume": 203182.0,
+   "previous_close": 86.81,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VST": {
+   "price": 131.39,
+   "change": -5.65,
+   "change_pct": -4.12,
+   "volume": 2255020.0,
+   "previous_close": 137.04,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SNA": {
+   "price": 345.6451,
+   "change": -9.0949,
+   "change_pct": -2.56,
+   "volume": 117953.0,
+   "previous_close": 354.74,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "RJF": {
+   "price": 155.24,
+   "change": -3.3,
+   "change_pct": -2.08,
+   "volume": 448971.0,
+   "previous_close": 158.54,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VTR": {
+   "price": 88.46,
+   "change": -0.33,
+   "change_pct": -0.37,
+   "volume": 1160365.0,
+   "previous_close": 88.79,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MPWR": {
+   "price": 1299.88,
+   "change": -57.92,
+   "change_pct": -4.27,
+   "volume": 234195.0,
+   "previous_close": 1357.8,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "COO": {
+   "price": 59.98,
+   "change": -1.15,
+   "change_pct": -1.88,
+   "volume": 827149.0,
+   "previous_close": 61.13,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HPQ": {
+   "price": 29.365,
+   "change": -1.745,
+   "change_pct": -5.61,
+   "volume": 4060636.0,
+   "previous_close": 31.11,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SJM": {
+   "price": 130.465,
+   "change": -1.975,
+   "change_pct": -1.49,
+   "volume": 722089.0,
+   "previous_close": 132.44,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CBRE": {
+   "price": 135.4,
+   "change": -5.07,
+   "change_pct": -3.61,
+   "volume": 465776.0,
+   "previous_close": 140.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LH": {
+   "price": 377.2,
+   "change": -9.18,
+   "change_pct": -2.38,
+   "volume": 177260.0,
+   "previous_close": 386.38,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "IBKR": {
+   "price": 77.45,
+   "change": -2.28,
+   "change_pct": -2.86,
+   "volume": 2509563.0,
+   "previous_close": 79.73,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HUBB": {
+   "price": 424.57,
+   "change": -17.91,
+   "change_pct": -4.05,
+   "volume": 175644.0,
+   "previous_close": 442.48,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "KEY": {
+   "price": 18.405,
+   "change": -0.575,
+   "change_pct": -3.03,
+   "volume": 8824773.0,
+   "previous_close": 18.98,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SBUX": {
+   "price": 103.855,
+   "change": -4.225,
+   "change_pct": -3.91,
+   "volume": 2308788.0,
+   "previous_close": 108.08,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TDG": {
+   "price": 1273.185,
+   "change": -4.805,
+   "change_pct": -0.38,
+   "volume": 220303.0,
+   "previous_close": 1277.99,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ECL": {
+   "price": 301.64,
+   "change": -8.17,
+   "change_pct": -2.64,
+   "volume": 469848.0,
+   "previous_close": 309.81,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "UNH": {
+   "price": 350.0751,
+   "change": -9.6049,
+   "change_pct": -2.67,
+   "volume": 2741534.0,
+   "previous_close": 359.68,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GPC": {
+   "price": 127.35,
+   "change": 3.13,
+   "change_pct": 2.52,
+   "volume": 2106427.0,
+   "previous_close": 124.22,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BKNG": {
+   "price": 152.2,
+   "change": -3.22,
+   "change_pct": -2.07,
+   "volume": 2094720.0,
+   "previous_close": 155.42,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
@@ -3889,642 +3466,1065 @@
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "ODFL": {
-   "price": 171.01,
-   "change": -6.13,
-   "change_pct": -3.46,
-   "volume": 662716.0,
-   "previous_close": 177.14,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MCK": {
-   "price": 1069.22,
-   "change": -4.19,
-   "change_pct": -0.39,
-   "volume": 209827.0,
-   "previous_close": 1073.41,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "OKTA": {
-   "price": 198.87,
-   "change": -9.69,
-   "change_pct": -4.65,
-   "volume": 1716118.0,
-   "previous_close": 208.56,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "IQV": {
-   "price": 257.34,
-   "change": -3.35,
-   "change_pct": -1.29,
-   "volume": 460345.0,
-   "previous_close": 260.69,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VTRS": {
-   "price": 19.73,
-   "change": -0.46,
-   "change_pct": -2.28,
-   "volume": 2226586.0,
-   "previous_close": 20.19,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VRTX": {
-   "price": 530.34,
-   "change": -10.73,
-   "change_pct": -1.98,
-   "volume": 218515.0,
-   "previous_close": 541.07,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LUV": {
-   "price": 41.595,
-   "change": -1.245,
-   "change_pct": -2.91,
-   "volume": 2607065.0,
-   "previous_close": 42.84,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PLD": {
-   "price": 125.6,
-   "change": -1.7,
-   "change_pct": -1.34,
-   "volume": 1227095.0,
-   "previous_close": 127.3,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ICE": {
-   "price": 180.83,
-   "change": -3.26,
-   "change_pct": -1.77,
-   "volume": 1143711.0,
-   "previous_close": 184.09,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AMZN": {
-   "price": 250.825,
-   "change": -6.725,
-   "change_pct": -2.61,
-   "volume": 14975947.0,
-   "previous_close": 257.55,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VLTO": {
-   "price": 115.54,
-   "change": -2.77,
-   "change_pct": -2.34,
-   "volume": 389631.0,
-   "previous_close": 118.31,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CMI": {
-   "price": 425.56,
-   "change": -16.41,
-   "change_pct": -3.71,
-   "volume": 490441.0,
-   "previous_close": 441.97,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MSI": {
-   "price": 543.5,
-   "change": -7.01,
-   "change_pct": -1.27,
-   "volume": 319723.0,
-   "previous_close": 550.51,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AMAT": {
-   "price": 304.75,
-   "change": -21.23,
-   "change_pct": -6.51,
-   "volume": 3277517.0,
-   "previous_close": 325.98,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "APO": {
-   "price": 114.49,
-   "change": -4.62,
-   "change_pct": -3.88,
-   "volume": 1588315.0,
-   "previous_close": 119.11,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "CL": {
-   "price": 97.435,
-   "change": -2.035,
-   "change_pct": -2.05,
-   "volume": 1443306.0,
-   "previous_close": 99.47,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ED": {
-   "price": 118.18,
-   "change": -0.71,
-   "change_pct": -0.6,
-   "volume": 430702.0,
-   "previous_close": 118.89,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VYLR": {
-   "price": 68.5,
-   "change": -2.12,
-   "change_pct": -3.0,
-   "volume": 890529.0,
-   "previous_close": 70.62,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "DVA": {
-   "price": 159.545,
-   "change": -1.535,
-   "change_pct": -0.95,
-   "volume": 145895.0,
-   "previous_close": 161.08,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FTV": {
-   "price": 64.525,
-   "change": -2.395,
-   "change_pct": -3.58,
-   "volume": 759402.0,
-   "previous_close": 66.92,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ATO": {
-   "price": 168.235,
-   "change": -1.385,
-   "change_pct": -0.82,
-   "volume": 360529.0,
-   "previous_close": 169.62,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "VMRK": {
-   "price": 65.72,
-   "change": 0.22,
-   "change_pct": 0.34,
-   "volume": 1892013.0,
-   "previous_close": 65.5,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "HRL": {
-   "price": 18.925,
-   "change": -0.485,
-   "change_pct": -2.5,
-   "volume": 3188275.0,
-   "previous_close": 19.41,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NDSN": {
-   "price": 320.82,
-   "change": -10.65,
-   "change_pct": -3.21,
-   "volume": 96054.0,
-   "previous_close": 331.47,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NXPI": {
-   "price": 256.105,
-   "change": -5.955,
-   "change_pct": -2.27,
-   "volume": 1381688.0,
-   "previous_close": 262.06,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PSX": {
-   "price": 246.785,
-   "change": -2.885,
-   "change_pct": -1.16,
-   "volume": 932116.0,
-   "previous_close": 249.67,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "KO": {
-   "price": 94.18,
-   "change": -1.9,
-   "change_pct": -1.98,
-   "volume": 7389915.0,
-   "previous_close": 96.08,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "FIS": {
-   "price": 23.545,
-   "change": -1.155,
-   "change_pct": -4.68,
-   "volume": 7388950.0,
-   "previous_close": 24.7,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ADM": {
-   "price": 62.4703,
-   "change": -1.2897,
-   "change_pct": -2.02,
-   "volume": 937625.0,
-   "previous_close": 63.76,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "AMT": {
-   "price": 188.34,
-   "change": -2.31,
-   "change_pct": -1.21,
-   "volume": 570250.0,
-   "previous_close": 190.65,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SBAC": {
-   "price": 180.96,
-   "change": -4.43,
-   "change_pct": -2.39,
-   "volume": 215126.0,
-   "previous_close": 185.39,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "PRU": {
-   "price": 111.245,
-   "change": -6.405,
-   "change_pct": -5.44,
-   "volume": 888938.0,
-   "previous_close": 117.65,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "TJX": {
-   "price": 133.88,
-   "change": -3.73,
-   "change_pct": -2.71,
-   "volume": 2160719.0,
-   "previous_close": 137.61,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "L": {
-   "price": 107.55,
-   "change": -1.53,
-   "change_pct": -1.4,
-   "volume": 387992.0,
-   "previous_close": 109.08,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ORLY": {
-   "price": 91.025,
-   "change": -0.115,
-   "change_pct": -0.13,
-   "volume": 2000439.0,
-   "previous_close": 91.14,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "ULTA": {
-   "price": 631.66,
-   "change": -26.3,
-   "change_pct": -4.0,
-   "volume": 343030.0,
-   "previous_close": 657.96,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SNPS": {
-   "price": 446.83,
-   "change": -10.5,
-   "change_pct": -2.3,
-   "volume": 1014460.0,
-   "previous_close": 457.33,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "RMD": {
-   "price": 232.7,
-   "change": -5.47,
-   "change_pct": -2.3,
-   "volume": 248834.0,
-   "previous_close": 238.17,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "BE": {
-   "price": 182.095,
-   "change": -11.495,
-   "change_pct": -5.94,
-   "volume": 6928356.0,
-   "previous_close": 193.59,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "SN": {
-   "price": 247.22,
-   "change": -1.71,
-   "change_pct": -0.69,
-   "volume": 834441.0,
-   "previous_close": 248.93,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "LULU": {
-   "price": 94.16,
-   "change": -5.48,
-   "change_pct": -5.5,
-   "volume": 3352431.0,
-   "previous_close": 99.64,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
   "IBM": {
-   "price": 276.015,
-   "change": -7.575,
-   "change_pct": -2.67,
-   "volume": 4291232.0,
+   "price": 275.3,
+   "change": -8.29,
+   "change_pct": -2.92,
+   "volume": 4534577.0,
    "previous_close": 283.59,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "OXY": {
-   "price": 53.2423,
-   "change": -0.8777,
-   "change_pct": -1.62,
-   "volume": 3225391.0,
-   "previous_close": 54.12,
+  "DGX": {
+   "price": 266.01,
+   "change": -3.9,
+   "change_pct": -1.44,
+   "volume": 310806.0,
+   "previous_close": 269.91,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "MU": {
-   "price": 731.59,
-   "change": -7.49,
-   "change_pct": -1.01,
-   "volume": 29861700.0,
-   "previous_close": 739.08,
+  "MNST": {
+   "price": 42.78,
+   "change": -1.32,
+   "change_pct": -2.99,
+   "volume": 3134276.0,
+   "previous_close": 44.1,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "LH": {
-   "price": 377.19,
-   "change": -9.19,
-   "change_pct": -2.38,
-   "volume": 141560.0,
-   "previous_close": 386.38,
+  "TFC": {
+   "price": 43.135,
+   "change": -1.315,
+   "change_pct": -2.96,
+   "volume": 3479483.0,
+   "previous_close": 44.45,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "ZBRA": {
-   "price": 305.91,
-   "change": -17.72,
-   "change_pct": -5.48,
-   "volume": 147082.0,
-   "previous_close": 323.63,
+  "CIEN": {
+   "price": 230.54,
+   "change": -33.71,
+   "change_pct": -12.76,
+   "volume": 3931108.0,
+   "previous_close": 264.25,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "BEN": {
-   "price": 32.96,
-   "change": -0.87,
-   "change_pct": -2.57,
-   "volume": 1168487.0,
-   "previous_close": 33.83,
+  "WM": {
+   "price": 242.64,
+   "change": -1.52,
+   "change_pct": -0.62,
+   "volume": 540053.0,
+   "previous_close": 244.16,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "LRCX": {
-   "price": 181.33,
-   "change": -10.39,
-   "change_pct": -5.42,
-   "volume": 5091854.0,
-   "previous_close": 191.72,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MO": {
-   "price": 77.405,
-   "change": -1.155,
-   "change_pct": -1.47,
-   "volume": 2315086.0,
-   "previous_close": 78.56,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "MAA": {
-   "price": 114.9,
-   "change": -0.43,
-   "change_pct": -0.37,
-   "volume": 358433.0,
-   "previous_close": 115.33,
-   "market_status": "Market Open",
-   "session": "2026-12-10"
-  },
-  "NUE": {
-   "price": 257.165,
-   "change": -9.055,
+  "GEHC": {
+   "price": 77.795,
+   "change": -2.735,
    "change_pct": -3.4,
-   "volume": 351866.0,
-   "previous_close": 266.22,
+   "volume": 1164179.0,
+   "previous_close": 80.53,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "STT": {
-   "price": 156.55,
-   "change": -2.07,
-   "change_pct": -1.31,
-   "volume": 503326.0,
-   "previous_close": 158.62,
+  "STZ": {
+   "price": 141.95,
+   "change": -3.2,
+   "change_pct": -2.2,
+   "volume": 567551.0,
+   "previous_close": 145.15,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "GOOG": {
-   "price": 269.09,
-   "change": -9.5,
-   "change_pct": -3.41,
-   "volume": 8758972.0,
-   "previous_close": 278.59,
+  "RF": {
+   "price": 25.13,
+   "change": -0.65,
+   "change_pct": -2.52,
+   "volume": 7179451.0,
+   "previous_close": 25.78,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "KEY": {
-   "price": 18.52,
-   "change": -0.46,
-   "change_pct": -2.42,
-   "volume": 7712809.0,
-   "previous_close": 18.98,
+  "VRSN": {
+   "price": 324.415,
+   "change": -2.835,
+   "change_pct": -0.87,
+   "volume": 176346.0,
+   "previous_close": 327.25,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "DUK": {
-   "price": 129.11,
-   "change": -0.67,
-   "change_pct": -0.52,
-   "volume": 1628667.0,
-   "previous_close": 129.78,
+  "AJG": {
+   "price": 276.91,
+   "change": -6.84,
+   "change_pct": -2.41,
+   "volume": 336840.0,
+   "previous_close": 283.75,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "DLTR": {
-   "price": 144.18,
-   "change": -1.66,
-   "change_pct": -1.14,
-   "volume": 564911.0,
-   "previous_close": 145.84,
+  "SNPS": {
+   "price": 443.115,
+   "change": -14.215,
+   "change_pct": -3.11,
+   "volume": 1141579.0,
+   "previous_close": 457.33,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "GDDY": {
-   "price": 100.3475,
-   "change": -1.7525,
-   "change_pct": -1.72,
-   "volume": 1107793.0,
-   "previous_close": 102.1,
+  "FLEX": {
+   "price": 67.08,
+   "change": -4.58,
+   "change_pct": -6.39,
+   "volume": 1079837.0,
+   "previous_close": 71.66,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "IDXX": {
+   "price": 706.985,
+   "change": -12.485,
+   "change_pct": -1.74,
+   "volume": 131885.0,
+   "previous_close": 719.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AMT": {
+   "price": 188.43,
+   "change": -2.22,
+   "change_pct": -1.16,
+   "volume": 621846.0,
+   "previous_close": 190.65,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
   "CSX": {
-   "price": 48.475,
-   "change": -1.225,
-   "change_pct": -2.46,
-   "volume": 4637988.0,
+   "price": 48.455,
+   "change": -1.245,
+   "change_pct": -2.51,
+   "volume": 4972446.0,
    "previous_close": 49.7,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "PM": {
-   "price": 183.02,
-   "change": -4.45,
-   "change_pct": -2.37,
-   "volume": 1446274.0,
-   "previous_close": 187.47,
+  "PFE": {
+   "price": 28.24,
+   "change": -0.13,
+   "change_pct": -0.46,
+   "volume": 17514576.0,
+   "previous_close": 28.37,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "CDNS": {
-   "price": 301.14,
-   "change": -10.73,
-   "change_pct": -3.44,
-   "volume": 549461.0,
-   "previous_close": 311.87,
+  "CLX": {
+   "price": 112.315,
+   "change": -2.625,
+   "change_pct": -2.28,
+   "volume": 812632.0,
+   "previous_close": 114.94,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "MPWR": {
-   "price": 1309.69,
-   "change": -48.11,
-   "change_pct": -3.54,
-   "volume": 213381.0,
-   "previous_close": 1357.8,
+  "IQV": {
+   "price": 256.275,
+   "change": -4.415,
+   "change_pct": -1.69,
+   "volume": 493014.0,
+   "previous_close": 260.69,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "PTC": {
-   "price": 196.51,
-   "change": -0.34,
-   "change_pct": -0.17,
-   "volume": 689698.0,
-   "previous_close": 196.85,
+  "CMS": {
+   "price": 70.7,
+   "change": 0.28,
+   "change_pct": 0.4,
+   "volume": 1610930.0,
+   "previous_close": 70.42,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "AAPL": {
-   "price": 343.11,
-   "change": -9.16,
-   "change_pct": -2.6,
-   "volume": 14440498.0,
-   "previous_close": 352.27,
+  "NWS": {
+   "price": 29.57,
+   "change": -0.84,
+   "change_pct": -2.76,
+   "volume": 293660.0,
+   "previous_close": 30.41,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "MRNA": {
-   "price": 236.6,
-   "change": -13.76,
-   "change_pct": -5.5,
-   "volume": 2314280.0,
-   "previous_close": 250.36,
+  "RTX": {
+   "price": 204.67,
+   "change": -0.95,
+   "change_pct": -0.46,
+   "volume": 1601758.0,
+   "previous_close": 205.62,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "HUM": {
-   "price": 433.42,
-   "change": 9.42,
-   "change_pct": 2.22,
-   "volume": 880972.0,
-   "previous_close": 424.0,
+  "AXON": {
+   "price": 394.35,
+   "change": -15.55,
+   "change_pct": -3.79,
+   "volume": 931932.0,
+   "previous_close": 409.9,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "VST": {
-   "price": 132.0,
-   "change": -5.04,
-   "change_pct": -3.68,
-   "volume": 1965405.0,
-   "previous_close": 137.04,
+  "BR": {
+   "price": 194.91,
+   "change": -0.15,
+   "change_pct": -0.08,
+   "volume": 1042482.0,
+   "previous_close": 195.06,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "ANET": {
-   "price": 190.73,
-   "change": -4.27,
-   "change_pct": -2.19,
-   "volume": 2698644.0,
-   "previous_close": 195.0,
+  "ELV": {
+   "price": 384.99,
+   "change": 1.97,
+   "change_pct": 0.51,
+   "volume": 1737853.0,
+   "previous_close": 383.02,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "EOG": {
-   "price": 149.08,
-   "change": -1.03,
-   "change_pct": -0.69,
-   "volume": 1487897.0,
-   "previous_close": 150.11,
+  "IFF": {
+   "price": 81.03,
+   "change": -1.9,
+   "change_pct": -2.29,
+   "volume": 643005.0,
+   "previous_close": 82.93,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "PFG": {
-   "price": 100.58,
-   "change": -6.89,
-   "change_pct": -6.41,
-   "volume": 574464.0,
-   "previous_close": 107.47,
+  "APH": {
+   "price": 73.075,
+   "change": -4.245,
+   "change_pct": -5.49,
+   "volume": 4850464.0,
+   "previous_close": 77.32,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "CPRT": {
-   "price": 31.35,
-   "change": 0.77,
-   "change_pct": 2.52,
-   "volume": 7586162.0,
-   "previous_close": 30.58,
+  "NWSA": {
+   "price": 26.32,
+   "change": -0.62,
+   "change_pct": -2.3,
+   "volume": 985233.0,
+   "previous_close": 26.94,
    "market_status": "Market Open",
    "session": "2026-12-10"
   },
-  "HOOD": {
-   "price": 70.11,
+  "RCL": {
+   "price": 326.5,
+   "change": -9.83,
+   "change_pct": -2.92,
+   "volume": 568294.0,
+   "previous_close": 336.33,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WTW": {
+   "price": 344.29,
+   "change": -11.3,
+   "change_pct": -3.18,
+   "volume": 267648.0,
+   "previous_close": 355.59,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FANG": {
+   "price": 180.495,
+   "change": -1.755,
+   "change_pct": -0.96,
+   "volume": 1140136.0,
+   "previous_close": 182.25,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MDT": {
+   "price": 90.11,
+   "change": -2.89,
+   "change_pct": -3.11,
+   "volume": 4158519.0,
+   "previous_close": 93.0,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DUK": {
+   "price": 129.45,
+   "change": -0.33,
+   "change_pct": -0.25,
+   "volume": 1816363.0,
+   "previous_close": 129.78,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ORLY": {
+   "price": 90.71,
+   "change": -0.43,
+   "change_pct": -0.47,
+   "volume": 2196443.0,
+   "previous_close": 91.14,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EFX": {
+   "price": 175.325,
+   "change": -4.945,
+   "change_pct": -2.74,
+   "volume": 313027.0,
+   "previous_close": 180.27,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TTWO": {
+   "price": 225.35,
+   "change": -15.16,
+   "change_pct": -6.3,
+   "volume": 2254364.0,
+   "previous_close": 240.51,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CI": {
+   "price": 265.4101,
+   "change": -2.7799,
+   "change_pct": -1.04,
+   "volume": 671065.0,
+   "previous_close": 268.19,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CMG": {
+   "price": 39.235,
+   "change": -1.565,
+   "change_pct": -3.84,
+   "volume": 7577116.0,
+   "previous_close": 40.8,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AEP": {
+   "price": 124.485,
+   "change": -3.185,
+   "change_pct": -2.49,
+   "volume": 1429314.0,
+   "previous_close": 127.67,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WDAY": {
+   "price": 166.56,
+   "change": -5.68,
+   "change_pct": -3.3,
+   "volume": 624309.0,
+   "previous_close": 172.24,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FISV": {
+   "price": 49.285,
+   "change": -2.295,
+   "change_pct": -4.45,
+   "volume": 3570564.0,
+   "previous_close": 51.58,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FSLR": {
+   "price": 141.0,
+   "change": -5.32,
+   "change_pct": -3.64,
+   "volume": 856028.0,
+   "previous_close": 146.32,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "REG": {
+   "price": 74.9725,
+   "change": -0.3275,
+   "change_pct": -0.43,
+   "volume": 540711.0,
+   "previous_close": 75.3,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TMUS": {
+   "price": 161.255,
+   "change": -1.895,
+   "change_pct": -1.16,
+   "volume": 1849585.0,
+   "previous_close": 163.15,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "COIN": {
+   "price": 99.36,
+   "change": -8.03,
+   "change_pct": -7.48,
+   "volume": 5723195.0,
+   "previous_close": 107.39,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GIS": {
+   "price": 31.535,
+   "change": -0.515,
+   "change_pct": -1.61,
+   "volume": 4927473.0,
+   "previous_close": 32.05,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "J": {
+   "price": 150.12,
+   "change": -1.98,
+   "change_pct": -1.3,
+   "volume": 153421.0,
+   "previous_close": 152.1,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CRL": {
+   "price": 328.46,
+   "change": -12.88,
+   "change_pct": -3.77,
+   "volume": 193470.0,
+   "previous_close": 341.34,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "LII": {
+   "price": 358.53,
+   "change": -10.81,
+   "change_pct": -2.93,
+   "volume": 184644.0,
+   "previous_close": 369.34,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FAST": {
+   "price": 51.96,
+   "change": -1.48,
+   "change_pct": -2.77,
+   "volume": 2551809.0,
+   "previous_close": 53.44,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CEG": {
+   "price": 234.265,
+   "change": -8.055,
+   "change_pct": -3.32,
+   "volume": 1889011.0,
+   "previous_close": 242.32,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TSN": {
+   "price": 62.62,
+   "change": 0.01,
+   "change_pct": 0.02,
+   "volume": 800860.0,
+   "previous_close": 62.61,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "KO": {
+   "price": 94.45,
+   "change": -1.63,
+   "change_pct": -1.7,
+   "volume": 8027286.0,
+   "previous_close": 96.08,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DAL": {
+   "price": 80.77,
+   "change": -1.37,
+   "change_pct": -1.67,
+   "volume": 1785163.0,
+   "previous_close": 82.14,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "PLD": {
+   "price": 125.355,
+   "change": -1.945,
+   "change_pct": -1.53,
+   "volume": 1338225.0,
+   "previous_close": 127.3,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "OKTA": {
+   "price": 197.87,
+   "change": -10.69,
+   "change_pct": -5.13,
+   "volume": 1851975.0,
+   "previous_close": 208.56,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WMB": {
+   "price": 71.75,
+   "change": -1.59,
+   "change_pct": -2.17,
+   "volume": 2772839.0,
+   "previous_close": 73.34,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VEEV": {
+   "price": 270.855,
+   "change": -5.365,
+   "change_pct": -1.94,
+   "volume": 507604.0,
+   "previous_close": 276.22,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FRT": {
+   "price": 110.94,
+   "change": -0.96,
+   "change_pct": -0.86,
+   "volume": 176612.0,
+   "previous_close": 111.9,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MAA": {
+   "price": 114.73,
+   "change": -0.6,
+   "change_pct": -0.52,
+   "volume": 411923.0,
+   "previous_close": 115.33,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "KKR": {
+   "price": 89.01,
+   "change": -3.88,
+   "change_pct": -4.18,
+   "volume": 2347989.0,
+   "previous_close": 92.89,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ATO": {
+   "price": 168.65,
+   "change": -0.97,
+   "change_pct": -0.57,
+   "volume": 395113.0,
+   "previous_close": 169.62,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GPN": {
+   "price": 86.59,
+   "change": -5.59,
+   "change_pct": -6.06,
+   "volume": 1528950.0,
+   "previous_close": 92.18,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NOC": {
+   "price": 573.19,
+   "change": 1.06,
+   "change_pct": 0.19,
+   "volume": 188976.0,
+   "previous_close": 572.13,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "HCA": {
+   "price": 473.015,
+   "change": -3.035,
+   "change_pct": -0.64,
+   "volume": 532026.0,
+   "previous_close": 476.05,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MRSH": {
+   "price": 208.6883,
+   "change": -4.4817,
+   "change_pct": -2.1,
+   "volume": 1023823.0,
+   "previous_close": 213.17,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "RKT": {
+   "price": 14.975,
+   "change": -0.455,
+   "change_pct": -2.95,
+   "volume": 22741124.0,
+   "previous_close": 15.43,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AKAM": {
+   "price": 108.88,
+   "change": -4.92,
+   "change_pct": -4.32,
+   "volume": 2369023.0,
+   "previous_close": 113.8,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SBAC": {
+   "price": 180.725,
+   "change": -4.665,
+   "change_pct": -2.52,
+   "volume": 241519.0,
+   "previous_close": 185.39,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BDX": {
+   "price": 204.15,
+   "change": -6.3,
+   "change_pct": -2.99,
+   "volume": 677764.0,
+   "previous_close": 210.45,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AIG": {
+   "price": 76.48,
+   "change": -2.31,
+   "change_pct": -2.93,
+   "volume": 1254317.0,
+   "previous_close": 78.79,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AIZ": {
+   "price": 307.22,
+   "change": -6.0,
+   "change_pct": -1.92,
+   "volume": 152413.0,
+   "previous_close": 313.22,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "EQIX": {
+   "price": 991.71,
+   "change": -23.87,
+   "change_pct": -2.35,
+   "volume": 153828.0,
+   "previous_close": 1015.58,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NVR": {
+   "price": 5321.12,
+   "change": -244.03,
+   "change_pct": -4.38,
+   "volume": 17420.0,
+   "previous_close": 5565.15,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "TEL": {
+   "price": 201.78,
+   "change": -8.24,
+   "change_pct": -3.92,
+   "volume": 598196.0,
+   "previous_close": 210.02,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "STE": {
+   "price": 248.44,
+   "change": -8.6,
+   "change_pct": -3.35,
+   "volume": 177956.0,
+   "previous_close": 257.04,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NEM": {
+   "price": 108.26,
+   "change": -6.32,
+   "change_pct": -5.52,
+   "volume": 3019129.0,
+   "previous_close": 114.58,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SLB": {
+   "price": 46.61,
+   "change": -1.99,
+   "change_pct": -4.09,
+   "volume": 4739844.0,
+   "previous_close": 48.6,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AMP": {
+   "price": 476.625,
+   "change": -13.475,
+   "change_pct": -2.75,
+   "volume": 199504.0,
+   "previous_close": 490.1,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BBY": {
+   "price": 99.4733,
+   "change": -1.4467,
+   "change_pct": -1.43,
+   "volume": 814496.0,
+   "previous_close": 100.92,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MGM": {
+   "price": 32.66,
+   "change": -0.64,
+   "change_pct": -1.92,
+   "volume": 1350318.0,
+   "previous_close": 33.3,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SKYD": {
+   "price": 6.965,
+   "change": 0.515,
+   "change_pct": 7.98,
+   "volume": 15662746.0,
+   "previous_close": 6.45,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "UPS": {
+   "price": 109.63,
+   "change": -4.17,
+   "change_pct": -3.66,
+   "volume": 2822162.0,
+   "previous_close": 113.8,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CTSH": {
+   "price": 62.55,
+   "change": -1.04,
+   "change_pct": -1.64,
+   "volume": 1464541.0,
+   "previous_close": 63.59,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SO": {
+   "price": 94.12,
+   "change": -0.42,
+   "change_pct": -0.44,
+   "volume": 1508822.0,
+   "previous_close": 94.54,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "GRMN": {
+   "price": 280.12,
+   "change": -6.56,
+   "change_pct": -2.29,
+   "volume": 243197.0,
+   "previous_close": 286.68,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MU": {
+   "price": 721.88,
+   "change": -17.2,
+   "change_pct": -2.33,
+   "volume": 31807602.0,
+   "previous_close": 739.08,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ADSK": {
+   "price": 230.84,
+   "change": -6.6,
+   "change_pct": -2.78,
+   "volume": 472603.0,
+   "previous_close": 237.44,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AFL": {
+   "price": 120.235,
+   "change": -4.295,
+   "change_pct": -3.45,
+   "volume": 446180.0,
+   "previous_close": 124.53,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "VMRK": {
+   "price": 65.98,
+   "change": 0.48,
+   "change_pct": 0.73,
+   "volume": 2133953.0,
+   "previous_close": 65.5,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SWK": {
+   "price": 101.47,
+   "change": -5.51,
+   "change_pct": -5.15,
+   "volume": 1064024.0,
+   "previous_close": 106.98,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FOXA": {
+   "price": 71.02,
+   "change": -0.01,
+   "change_pct": -0.01,
+   "volume": 6875983.0,
+   "previous_close": 71.03,
+   "market_status": "Market Open",
+   "session": "2026-12-09"
+  },
+  "FIX": {
+   "price": 1083.11,
+   "change": -76.77,
+   "change_pct": -6.62,
+   "volume": 187691.0,
+   "previous_close": 1159.88,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "IR": {
+   "price": 83.66,
+   "change": -4.44,
+   "change_pct": -5.04,
+   "volume": 1183547.0,
+   "previous_close": 88.1,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WRB": {
+   "price": 75.335,
+   "change": -1.165,
+   "change_pct": -1.52,
+   "volume": 387268.0,
+   "previous_close": 76.5,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WAB": {
+   "price": 283.94,
+   "change": -9.26,
+   "change_pct": -3.16,
+   "volume": 339090.0,
+   "previous_close": 293.2,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DPZ": {
+   "price": 366.3,
+   "change": -3.62,
+   "change_pct": -0.98,
+   "volume": 199567.0,
+   "previous_close": 369.92,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BNY": {
+   "price": 139.7,
+   "change": -2.73,
+   "change_pct": -1.92,
+   "volume": 1050145.0,
+   "previous_close": 142.43,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "DOV": {
+   "price": 197.55,
+   "change": -10.07,
+   "change_pct": -4.85,
+   "volume": 294198.0,
+   "previous_close": 207.62,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "MAR": {
+   "price": 419.86,
+   "change": -6.47,
+   "change_pct": -1.52,
+   "volume": 479810.0,
+   "previous_close": 426.33,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "WSM": {
+   "price": 183.435,
+   "change": -5.965,
+   "change_pct": -3.15,
+   "volume": 485416.0,
+   "previous_close": 189.4,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "NI": {
+   "price": 43.99,
+   "change": -0.62,
+   "change_pct": -1.39,
+   "volume": 2550146.0,
+   "previous_close": 44.61,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "KDP": {
+   "price": 32.835,
+   "change": -1.345,
+   "change_pct": -3.94,
+   "volume": 10361113.0,
+   "previous_close": 34.18,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CMI": {
+   "price": 421.715,
+   "change": -20.255,
+   "change_pct": -4.58,
+   "volume": 538763.0,
+   "previous_close": 441.97,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "UHS": {
+   "price": 174.96,
+   "change": -0.71,
+   "change_pct": -0.4,
+   "volume": 121623.0,
+   "previous_close": 175.67,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "AMAT": {
+   "price": 300.63,
+   "change": -25.35,
+   "change_pct": -7.78,
+   "volume": 3596827.0,
+   "previous_close": 325.98,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "ACGL": {
+   "price": 102.355,
+   "change": -1.285,
+   "change_pct": -1.24,
+   "volume": 604278.0,
+   "previous_close": 103.64,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "SHW": {
+   "price": 346.565,
+   "change": -12.575,
+   "change_pct": -3.5,
+   "volume": 492177.0,
+   "previous_close": 359.14,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FE": {
+   "price": 45.855,
+   "change": -0.565,
+   "change_pct": -1.22,
+   "volume": 2023610.0,
+   "previous_close": 46.42,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "INTC": {
+   "price": 53.685,
+   "change": -3.865,
+   "change_pct": -6.72,
+   "volume": 49485090.0,
+   "previous_close": 57.55,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FTV": {
+   "price": 64.301,
+   "change": -2.619,
+   "change_pct": -3.91,
+   "volume": 827512.0,
+   "previous_close": 66.92,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "O": {
+   "price": 58.85,
+   "change": -0.45,
+   "change_pct": -0.76,
+   "volume": 2059060.0,
+   "previous_close": 59.3,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "FDXF": {
+   "price": 117.95,
+   "change": -5.17,
+   "change_pct": -4.2,
+   "volume": 457800.0,
+   "previous_close": 123.12,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "P": {
+   "price": 108.98,
+   "change": -4.3,
+   "change_pct": -3.8,
+   "volume": 940083.0,
+   "previous_close": 113.28,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "URI": {
+   "price": 1069.235,
+   "change": -99.235,
+   "change_pct": -8.49,
+   "volume": 312583.0,
+   "previous_close": 1168.47,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BAX": {
+   "price": 25.285,
+   "change": -0.625,
+   "change_pct": -2.41,
+   "volume": 1519858.0,
+   "previous_close": 25.91,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "BKR": {
+   "price": 46.72,
+   "change": -2.0,
+   "change_pct": -4.11,
+   "volume": 4043025.0,
+   "previous_close": 48.72,
+   "market_status": "Market Open",
+   "session": "2026-12-10"
+  },
+  "CINF": {
+   "price": 181.29,
    "change": -4.24,
-   "change_pct": -5.7,
-   "volume": 9185229.0,
-   "previous_close": 74.35,
+   "change_pct": -2.29,
+   "volume": 149005.0,
+   "previous_close": 185.53,
    "market_status": "Market Open",
    "session": "2026-12-10"
   }
@@ -4545,7 +4545,7 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-10",
-   "price": 316.3275,
+   "price": 316.175,
    "yield_pct": 0.6
   },
   {
@@ -4563,8 +4563,8 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-10",
-   "price": 153.22,
-   "yield_pct": 0.27
+   "price": 152.2,
+   "yield_pct": 0.28
   },
   {
    "symbol": "CME",
@@ -4581,8 +4581,8 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-10",
-   "price": 320.25,
-   "yield_pct": 0.41
+   "price": 321.16,
+   "yield_pct": 0.4
   },
   {
    "symbol": "WMT",
@@ -4599,7 +4599,7 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-10",
-   "price": 124.145,
+   "price": 124.63,
    "yield_pct": 0.2
   },
   {
@@ -4617,7 +4617,7 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-11",
-   "price": 647.08,
+   "price": 643.435,
    "yield_pct": 0.08
   },
   {
@@ -4635,7 +4635,7 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-11",
-   "price": 74.77,
+   "price": 74.9725,
    "yield_pct": 1.07
   },
   {
@@ -4653,8 +4653,8 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-14",
-   "price": 363.575,
-   "yield_pct": 0.55
+   "price": 366.3,
+   "yield_pct": 0.54
   },
   {
    "symbol": "GILD",
@@ -4671,7 +4671,7 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-14",
-   "price": 169.57,
+   "price": 169.49,
    "yield_pct": 0.48
   },
   {
@@ -4689,7 +4689,7 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-14",
-   "price": 210.56,
+   "price": 211.19,
    "yield_pct": 0.24
   },
   {
@@ -4707,8 +4707,8 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-15",
-   "price": 98.71,
-   "yield_pct": 1.32
+   "price": 98.1,
+   "yield_pct": 1.33
   },
   {
    "symbol": "NDSN",
@@ -4725,7 +4725,7 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-16",
-   "price": 320.82,
+   "price": 319.62,
    "yield_pct": 0.29
   },
   {
@@ -4743,8 +4743,8 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-17",
-   "price": 13.695,
-   "yield_pct": 1.13
+   "price": 13.62,
+   "yield_pct": 1.14
   },
   {
    "symbol": "PCAR",
@@ -4761,8 +4761,8 @@
    "book_closure_from": null,
    "book_closure_to": null,
    "last_buy_date": "2026-12-17",
-   "price": 108.5,
-   "yield_pct": 1.66
+   "price": 107.01,
+   "yield_pct": 1.68
   }
  ],
  "market_status": "Market Open"
