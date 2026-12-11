@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T04:40:39+00:00",
+  "generated_at": "2026-12-11T21:15:36+00:00",
   "period_years": 3,
   "companies": 66,
   "errors": {},
@@ -10,7 +10,7 @@
  "summary": {
   "events": 194,
   "median_drop_ratio": 0.89,
-  "quick_recovery_share": 0.68,
+  "quick_recovery_share": 0.67,
   "median_recovery_days": 4
  },
  "upcoming": [],
@@ -1624,7 +1624,7 @@
    "events": 4,
    "median_drop_ratio": 1.01,
    "median_recovery_days": 6,
-   "quick_recovery_share": 0.33,
+   "quick_recovery_share": 0.25,
    "avg_capture_10d_pct": 0.8,
    "recent": [
     {
@@ -1635,7 +1635,7 @@
      "yield_pct": 2.45,
      "drop_ratio": 1.09,
      "recovery_days": null,
-     "recovery_known": false,
+     "recovery_known": true,
      "capture_5d_pct": -0.02,
      "capture_10d_pct": -2.15,
      "capture_20d_pct": -6.78
