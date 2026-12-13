@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T20:24:16+00:00",
+  "generated_at": "2026-12-13T19:47:21+00:00",
   "market": "US",
   "universe": "S&P 500",
   "period_years": 3,
@@ -9,10 +9,10 @@
   "sec_failed": 0
  },
  "summary": {
-  "events": 150,
-  "median_drop_ratio": 1.0350000000000001,
+  "events": 149,
+  "median_drop_ratio": 1.04,
   "quick_recovery_share": 0.82,
-  "median_recovery_days": 1
+  "median_recovery_days": 1.5
  },
  "upcoming": [
   {
@@ -410,14 +410,14 @@
    "payment_date": "2027-01-27",
    "last_buy_date": "2027-01-07",
    "ex_date": "2027-01-08",
-   "expected_drop_rs": 0.73,
+   "expected_drop_rs": 0.77,
    "expected_drop_basis": "own history",
-   "median_recovery_days": 1,
+   "median_recovery_days": 1.5,
    "score": 72.3,
    "signal": "BUY",
    "verdict": "WORTH_A_LOOK",
    "reasons": [
-    "Price recovered within 20 trading days after 100% of 9 past dividends"
+    "Price recovered within 20 trading days after 100% of 8 past dividends"
    ]
   },
   {
@@ -1229,11 +1229,11 @@
    ]
   },
   "NTAP": {
-   "events": 9,
-   "median_drop_ratio": 1.41,
-   "median_recovery_days": 1,
+   "events": 8,
+   "median_drop_ratio": 1.49,
+   "median_recovery_days": 1.5,
    "quick_recovery_share": 1.0,
-   "avg_capture_10d_pct": 0.45,
+   "avg_capture_10d_pct": 0.06,
    "recent": [
     {
      "ex_date": "2026-10-09",

@@ -1,6 +1,6 @@
 # BetaLens back-test
 
-3053 company-month observations, 561 with enough data for a signal, from 2022-10-31 to 2026-08-31. Look-back setting: 3 year(s).
+3051 company-month observations, 561 with enough data for a signal, from 2022-10-31 to 2026-08-31. Look-back setting: 3 year(s).
 
 Read this as indicative, not proof. Only today's KSE-100 members are tested, the window is a few years, and monthly samples overlap. Share returns here exclude dividends while the KSE-100 is a total-return index, so out-performance is understated by roughly each share's dividend yield.
 
@@ -15,7 +15,7 @@ Read this as indicative, not proof. Only today's KSE-100 members are tested, the
 | HOLD | 287 | 3.9 | -1.08 | 37.6 | 47.0 |
 | SELL | 148 | 6.93 | 0.12 | 38.5 | 52.0 |
 | STRONG_SELL | 66 | 7.75 | -0.73 | 37.9 | 48.5 |
-| INSUFFICIENT_DATA | 2492 | 11.41 | -0.66 | 36.9 | 61.9 |
+| INSUFFICIENT_DATA | 2490 | 11.43 | -0.65 | 36.9 | 62.0 |
 
 ### By score rank each month (Q1 = top fifth)
 
@@ -46,7 +46,7 @@ Overall score rank correlation with later out-performance: 0.127 (positive in 63
 | dividend | 0.097 | 11 | 63.6 |
 | valuation | 0.046 | 42 | 66.7 |
 | revenue_growth | 0.045 | 30 | 66.7 |
-| price_trend | 0.021 | 47 | 55.3 |
+| price_trend | 0.022 | 47 | 55.3 |
 | profitability | -0.035 | 42 | 40.5 |
 | earnings_growth | -0.047 | 30 | 33.3 |
 
@@ -61,7 +61,7 @@ Overall score rank correlation with later out-performance: 0.127 (positive in 63
 | HOLD | 195 | 13.47 | 0.09 | 36.4 | 59.0 |
 | SELL | 122 | 14.56 | -3.12 | 35.2 | 59.0 |
 | STRONG_SELL | 51 | 14.73 | -3.38 | 37.3 | 52.9 |
-| INSUFFICIENT_DATA | 2443 | 27.14 | -0.01 | 36.1 | 70.7 |
+| INSUFFICIENT_DATA | 2441 | 27.17 | -0.0 | 36.1 | 70.7 |
 
 ### By score rank each month (Q1 = top fifth)
 
@@ -92,7 +92,7 @@ Overall score rank correlation with later out-performance: 0.225 (positive in 66
 | valuation | 0.057 | 39 | 61.5 |
 | dividend | 0.048 | 8 | 25.0 |
 | revenue_growth | 0.036 | 27 | 70.4 |
-| price_trend | -0.007 | 44 | 43.2 |
+| price_trend | -0.006 | 44 | 43.2 |
 | profitability | -0.045 | 39 | 35.9 |
 | earnings_growth | -0.064 | 27 | 40.7 |
 
