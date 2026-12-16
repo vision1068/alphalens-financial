@@ -1,13 +1,39 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T04:40:50+00:00",
+  "generated_at": "2026-12-16T00:40:58+00:00",
   "period_years": 3,
-  "companies": 54,
+  "companies": 66,
   "errors": {},
   "universe": "Shariah-compliant (KMIALLSHR) members of KSE100, plus Shariah-compliant companies with a cash dividend closing within 30 days",
   "shariah_only": true
  },
  "payouts": [
+  {
+   "announced": "2026-03-16",
+   "period_end": "2025-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 400.0,
+   "amount_per_share": 40.0,
+   "book_closure_from": "2026-04-23",
+   "book_closure_to": "2026-04-30",
+   "symbol": "ABOT",
+   "price": 1038.81
+  },
+  {
+   "announced": "2025-02-20",
+   "period_end": "2024-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 100.0,
+   "amount_per_share": 10.0,
+   "book_closure_from": "2025-04-16",
+   "book_closure_to": "2025-04-23",
+   "symbol": "ABOT",
+   "price": 1038.81
+  },
   {
    "announced": "2026-08-24",
    "period_end": "2026-06-30",
@@ -19,7 +45,7 @@
    "book_closure_from": "2026-09-03",
    "book_closure_to": "2026-09-04",
    "symbol": "AGP",
-   "price": 152.0
+   "price": 151.28
   },
   {
    "announced": "2026-03-24",
@@ -32,7 +58,7 @@
    "book_closure_from": "2026-04-14",
    "book_closure_to": "2026-04-20",
    "symbol": "AGP",
-   "price": 152.0
+   "price": 151.28
   },
   {
    "announced": "2025-08-27",
@@ -45,7 +71,7 @@
    "book_closure_from": "2025-09-04",
    "book_closure_to": "2025-09-05",
    "symbol": "AGP",
-   "price": 152.0
+   "price": 151.28
   },
   {
    "announced": "2025-02-28",
@@ -58,7 +84,7 @@
    "book_closure_from": "2025-04-03",
    "book_closure_to": "2025-04-10",
    "symbol": "AGP",
-   "price": 152.0
+   "price": 151.28
   },
   {
    "announced": "2025-10-23",
@@ -71,7 +97,7 @@
    "book_closure_from": "2025-11-04",
    "book_closure_to": "2025-11-06",
    "symbol": "AIRLINK",
-   "price": 107.95
+   "price": 106.3
   },
   {
    "announced": "2025-09-29",
@@ -84,7 +110,7 @@
    "book_closure_from": "2025-10-16",
    "book_closure_to": "2025-10-22",
    "symbol": "AIRLINK",
-   "price": 107.95
+   "price": 106.3
   },
   {
    "announced": "2025-02-28",
@@ -97,7 +123,7 @@
    "book_closure_from": "2025-03-12",
    "book_closure_to": "2025-03-14",
    "symbol": "AIRLINK",
-   "price": 107.95
+   "price": 106.3
   },
   {
    "announced": "2026-08-27",
@@ -110,7 +136,7 @@
    "book_closure_from": "2026-10-13",
    "book_closure_to": "2026-10-19",
    "symbol": "APL",
-   "price": 568.5
+   "price": 568.9
   },
   {
    "announced": "2026-02-24",
@@ -123,7 +149,7 @@
    "book_closure_from": "2025-03-03",
    "book_closure_to": "2025-03-05",
    "symbol": "APL",
-   "price": 568.5
+   "price": 568.9
   },
   {
    "announced": "2025-08-11",
@@ -136,7 +162,7 @@
    "book_closure_from": "2025-10-21",
    "book_closure_to": "2025-10-27",
    "symbol": "APL",
-   "price": 568.5
+   "price": 568.9
   },
   {
    "announced": "2025-01-27",
@@ -149,7 +175,7 @@
    "book_closure_from": "2025-02-10",
    "book_closure_to": "2025-02-12",
    "symbol": "APL",
-   "price": 568.5
+   "price": 568.9
   },
   {
    "announced": "2026-08-27",
@@ -162,7 +188,7 @@
    "book_closure_from": "2026-10-13",
    "book_closure_to": "2026-10-19",
    "symbol": "ATRL",
-   "price": 863.8
+   "price": 851.28
   },
   {
    "announced": "2026-02-24",
@@ -175,7 +201,7 @@
    "book_closure_from": "2025-03-09",
    "book_closure_to": "2025-03-11",
    "symbol": "ATRL",
-   "price": 863.8
+   "price": 851.28
   },
   {
    "announced": "2025-08-11",
@@ -188,7 +214,7 @@
    "book_closure_from": "2025-10-21",
    "book_closure_to": "2025-10-27",
    "symbol": "ATRL",
-   "price": 863.8
+   "price": 851.28
   },
   {
    "announced": "2025-01-27",
@@ -201,7 +227,7 @@
    "book_closure_from": "2025-02-10",
    "book_closure_to": "2025-02-12",
    "symbol": "ATRL",
-   "price": 863.8
+   "price": 851.28
   },
   {
    "announced": "2026-08-21",
@@ -214,7 +240,7 @@
    "book_closure_from": "2026-10-06",
    "book_closure_to": "2026-10-13",
    "symbol": "CHCC",
-   "price": 293.99
+   "price": 291.59
   },
   {
    "announced": "2026-08-21",
@@ -227,7 +253,7 @@
    "book_closure_from": "2026-10-06",
    "book_closure_to": "2026-10-13",
    "symbol": "CHCC",
-   "price": 293.99
+   "price": 291.59
   },
   {
    "announced": "2026-02-18",
@@ -240,7 +266,7 @@
    "book_closure_from": "2026-02-28",
    "book_closure_to": "2026-03-02",
    "symbol": "CHCC",
-   "price": 293.99
+   "price": 291.59
   },
   {
    "announced": "2025-08-21",
@@ -253,7 +279,7 @@
    "book_closure_from": "2025-10-02",
    "book_closure_to": "2025-10-09",
    "symbol": "CHCC",
-   "price": 293.99
+   "price": 291.59
   },
   {
    "announced": "2025-02-21",
@@ -266,7 +292,7 @@
    "book_closure_from": "2025-03-03",
    "book_closure_to": "2025-03-04",
    "symbol": "CHCC",
-   "price": 293.99
+   "price": 291.59
   },
   {
    "announced": "2026-02-02",
@@ -279,7 +305,7 @@
    "book_closure_from": "2026-03-03",
    "book_closure_to": "2026-03-10",
    "symbol": "COLG",
-   "price": 1295.0
+   "price": 1304.29
   },
   {
    "announced": "2025-01-27",
@@ -292,7 +318,7 @@
    "book_closure_from": "2025-02-07",
    "book_closure_to": "2025-02-09",
    "symbol": "COLG",
-   "price": 1295.0
+   "price": 1304.29
   },
   {
    "announced": "2025-10-02",
@@ -305,7 +331,7 @@
    "book_closure_from": "2025-10-21",
    "book_closure_to": "2025-10-27",
    "symbol": "CPHL",
-   "price": 59.5
+   "price": 58.68
   },
   {
    "announced": "2026-07-15",
@@ -318,7 +344,7 @@
    "book_closure_from": "2026-07-25",
    "book_closure_to": "2026-07-27",
    "symbol": "DCR",
-   "price": 38.75
+   "price": 38.73
   },
   {
    "announced": "2026-03-31",
@@ -331,7 +357,7 @@
    "book_closure_from": "2026-04-10",
    "book_closure_to": "2026-04-12",
    "symbol": "DCR",
-   "price": 38.75
+   "price": 38.73
   },
   {
    "announced": "2025-12-18",
@@ -344,7 +370,7 @@
    "book_closure_from": "2025-12-30",
    "book_closure_to": "2026-01-01",
    "symbol": "DCR",
-   "price": 38.75
+   "price": 38.73
   },
   {
    "announced": "2025-10-10",
@@ -357,7 +383,7 @@
    "book_closure_from": "2025-10-22",
    "book_closure_to": "2025-10-21",
    "symbol": "DCR",
-   "price": 38.75
+   "price": 38.73
   },
   {
    "announced": "2025-03-27",
@@ -370,7 +396,7 @@
    "book_closure_from": "2025-04-10",
    "book_closure_to": "2025-04-12",
    "symbol": "DCR",
-   "price": 38.75
+   "price": 38.73
   },
   {
    "announced": "2025-01-07",
@@ -383,7 +409,7 @@
    "book_closure_from": "2025-01-17",
    "book_closure_to": "2025-01-19",
    "symbol": "DCR",
-   "price": 38.75
+   "price": 38.73
   },
   {
    "announced": "2026-08-27",
@@ -396,7 +422,7 @@
    "book_closure_from": "2026-10-20",
    "book_closure_to": "2026-10-27",
    "symbol": "DGKC",
-   "price": 203.25
+   "price": 200.39
   },
   {
    "announced": "2025-08-28",
@@ -409,7 +435,7 @@
    "book_closure_from": "2025-10-15",
    "book_closure_to": "2025-10-28",
    "symbol": "DGKC",
-   "price": 203.25
+   "price": 200.39
   },
   {
    "announced": "2026-10-19",
@@ -422,7 +448,7 @@
    "book_closure_from": "2026-11-02",
    "book_closure_to": "2026-11-03",
    "symbol": "EFERT",
-   "price": 219.75
+   "price": 222.96
   },
   {
    "announced": "2026-07-30",
@@ -435,7 +461,7 @@
    "book_closure_from": "2026-08-11",
    "book_closure_to": "2026-08-12",
    "symbol": "EFERT",
-   "price": 219.75
+   "price": 222.96
   },
   {
    "announced": "2026-04-20",
@@ -448,7 +474,7 @@
    "book_closure_from": "2026-05-05",
    "book_closure_to": "2026-05-06",
    "symbol": "EFERT",
-   "price": 219.75
+   "price": 222.96
   },
   {
    "announced": "2026-02-12",
@@ -461,7 +487,7 @@
    "book_closure_from": "2026-03-17",
    "book_closure_to": "2026-03-25",
    "symbol": "EFERT",
-   "price": 219.75
+   "price": 222.96
   },
   {
    "announced": "2025-10-15",
@@ -474,7 +500,7 @@
    "book_closure_from": "2025-10-28",
    "book_closure_to": "2025-10-29",
    "symbol": "EFERT",
-   "price": 219.75
+   "price": 222.96
   },
   {
    "announced": "2025-07-30",
@@ -487,7 +513,7 @@
    "book_closure_from": "2025-08-12",
    "book_closure_to": "2025-08-14",
    "symbol": "EFERT",
-   "price": 219.75
+   "price": 222.96
   },
   {
    "announced": "2025-04-22",
@@ -500,7 +526,7 @@
    "book_closure_from": "2025-05-05",
    "book_closure_to": "2025-06-06",
    "symbol": "EFERT",
-   "price": 219.75
+   "price": 222.96
   },
   {
    "announced": "2025-02-10",
@@ -513,7 +539,7 @@
    "book_closure_from": "2025-03-18",
    "book_closure_to": "2025-03-24",
    "symbol": "EFERT",
-   "price": 219.75
+   "price": 222.96
   },
   {
    "announced": "2026-10-22",
@@ -526,7 +552,7 @@
    "book_closure_from": "2026-11-05",
    "book_closure_to": "2026-11-07",
    "symbol": "FABL",
-   "price": 94.0
+   "price": 93.56
   },
   {
    "announced": "2026-08-06",
@@ -539,7 +565,7 @@
    "book_closure_from": "2026-08-20",
    "book_closure_to": "2026-08-22",
    "symbol": "FABL",
-   "price": 94.0
+   "price": 93.56
   },
   {
    "announced": "2026-04-23",
@@ -552,7 +578,7 @@
    "book_closure_from": "2026-05-01",
    "book_closure_to": "2026-05-03",
    "symbol": "FABL",
-   "price": 94.0
+   "price": 93.56
   },
   {
    "announced": "2026-02-19",
@@ -565,7 +591,7 @@
    "book_closure_from": "2026-03-20",
    "book_closure_to": "2026-03-26",
    "symbol": "FABL",
-   "price": 94.0
+   "price": 93.56
   },
   {
    "announced": "2025-10-23",
@@ -578,7 +604,7 @@
    "book_closure_from": "2025-11-06",
    "book_closure_to": "2025-11-08",
    "symbol": "FABL",
-   "price": 94.0
+   "price": 93.56
   },
   {
    "announced": "2025-08-28",
@@ -591,7 +617,7 @@
    "book_closure_from": "2025-09-11",
    "book_closure_to": "2025-09-13",
    "symbol": "FABL",
-   "price": 94.0
+   "price": 93.56
   },
   {
    "announced": "2025-04-24",
@@ -604,7 +630,7 @@
    "book_closure_from": "2025-05-08",
    "book_closure_to": "2025-05-10",
    "symbol": "FABL",
-   "price": 94.0
+   "price": 93.56
   },
   {
    "announced": "2025-02-20",
@@ -617,7 +643,7 @@
    "book_closure_from": "2025-03-19",
    "book_closure_to": "2025-03-25",
    "symbol": "FABL",
-   "price": 94.0
+   "price": 93.56
   },
   {
    "announced": "2026-03-09",
@@ -630,7 +656,7 @@
    "book_closure_from": "2026-04-10",
    "book_closure_to": "2026-04-17",
    "symbol": "FATIMA",
-   "price": 149.98
+   "price": 149.03
   },
   {
    "announced": "2025-08-27",
@@ -643,7 +669,7 @@
    "book_closure_from": "2025-09-09",
    "book_closure_to": "2025-09-10",
    "symbol": "FATIMA",
-   "price": 149.98
+   "price": 149.03
   },
   {
    "announced": "2025-03-14",
@@ -656,7 +682,7 @@
    "book_closure_from": "2025-04-11",
    "book_closure_to": "2025-04-18",
    "symbol": "FATIMA",
-   "price": 149.98
+   "price": 149.03
   },
   {
    "announced": "2026-08-11",
@@ -669,7 +695,7 @@
    "book_closure_from": "2026-08-22",
    "book_closure_to": "2026-08-28",
    "symbol": "FCCL",
-   "price": 59.49
+   "price": 59.05
   },
   {
    "announced": "2025-08-11",
@@ -682,7 +708,7 @@
    "book_closure_from": "2025-09-24",
    "book_closure_to": "2025-09-30",
    "symbol": "FCCL",
-   "price": 59.49
+   "price": 59.05
   },
   {
    "announced": "2026-10-28",
@@ -695,7 +721,7 @@
    "book_closure_from": "2026-11-09",
    "book_closure_to": "2026-11-11",
    "symbol": "FFC",
-   "price": 578.65
+   "price": 578.39
   },
   {
    "announced": "2026-07-29",
@@ -708,7 +734,7 @@
    "book_closure_from": "2026-08-11",
    "book_closure_to": "2026-08-13",
    "symbol": "FFC",
-   "price": 578.65
+   "price": 578.39
   },
   {
    "announced": "2026-04-29",
@@ -721,7 +747,7 @@
    "book_closure_from": "2026-05-12",
    "book_closure_to": "2026-05-14",
    "symbol": "FFC",
-   "price": 578.65
+   "price": 578.39
   },
   {
    "announced": "2026-01-29",
@@ -734,7 +760,7 @@
    "book_closure_from": "2026-03-09",
    "book_closure_to": "2026-03-16",
    "symbol": "FFC",
-   "price": 578.65
+   "price": 578.39
   },
   {
    "announced": "2025-10-23",
@@ -747,7 +773,7 @@
    "book_closure_from": "2025-11-05",
    "book_closure_to": "2025-11-07",
    "symbol": "FFC",
-   "price": 578.65
+   "price": 578.39
   },
   {
    "announced": "2025-07-29",
@@ -760,7 +786,7 @@
    "book_closure_from": "2025-08-11",
    "book_closure_to": "2025-08-13",
    "symbol": "FFC",
-   "price": 578.65
+   "price": 578.39
   },
   {
    "announced": "2025-04-28",
@@ -773,7 +799,7 @@
    "book_closure_from": "2025-05-11",
    "book_closure_to": "2025-05-13",
    "symbol": "FFC",
-   "price": 578.65
+   "price": 578.39
   },
   {
    "announced": "2025-01-29",
@@ -786,7 +812,7 @@
    "book_closure_from": "2025-03-23",
    "book_closure_to": "2025-03-25",
    "symbol": "FFC",
-   "price": 578.65
+   "price": 578.39
   },
   {
    "announced": "2026-08-06",
@@ -799,7 +825,20 @@
    "book_closure_from": "2026-10-01",
    "book_closure_to": "2026-10-09",
    "symbol": "FHAM",
-   "price": 28.52
+   "price": 28.36
+  },
+  {
+   "announced": "2026-08-05",
+   "period_end": "2026-06-30",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 50.0,
+   "amount_per_share": 5.0,
+   "book_closure_from": "2026-09-21",
+   "book_closure_to": "2026-09-28",
+   "symbol": "GADT",
+   "price": 296.13
   },
   {
    "announced": "2026-09-17",
@@ -812,7 +851,7 @@
    "book_closure_from": "2026-10-06",
    "book_closure_to": "2026-10-13",
    "symbol": "GAL",
-   "price": 513.45
+   "price": 510.28
   },
   {
    "announced": "2025-09-29",
@@ -825,7 +864,7 @@
    "book_closure_from": "2025-10-17",
    "book_closure_to": "2025-10-25",
    "symbol": "GAL",
-   "price": 513.45
+   "price": 510.28
   },
   {
    "announced": "2026-10-28",
@@ -838,7 +877,7 @@
    "book_closure_from": "2026-11-10",
    "book_closure_to": "2026-11-12",
    "symbol": "GHGL",
-   "price": 38.39
+   "price": 37.48
   },
   {
    "announced": "2026-08-27",
@@ -851,7 +890,7 @@
    "book_closure_from": "2026-10-22",
    "book_closure_to": "2026-10-28",
    "symbol": "GHGL",
-   "price": 38.39
+   "price": 37.48
   },
   {
    "announced": "2026-07-01",
@@ -864,7 +903,7 @@
    "book_closure_from": "2026-07-04",
    "book_closure_to": "2026-07-07",
    "symbol": "GHGL",
-   "price": 38.39
+   "price": 37.48
   },
   {
    "announced": "2026-02-25",
@@ -877,7 +916,7 @@
    "book_closure_from": "2025-03-11",
    "book_closure_to": "2025-03-13",
    "symbol": "GHGL",
-   "price": 38.39
+   "price": 37.48
   },
   {
    "announced": "2025-10-28",
@@ -890,7 +929,7 @@
    "book_closure_from": "2025-11-11",
    "book_closure_to": null,
    "symbol": "GHGL",
-   "price": 38.39
+   "price": 37.48
   },
   {
    "announced": "2025-09-30",
@@ -903,7 +942,202 @@
    "book_closure_from": "2025-10-22",
    "book_closure_to": "2025-10-28",
    "symbol": "GHGL",
-   "price": 38.39
+   "price": 37.48
+  },
+  {
+   "announced": "2026-09-17",
+   "period_end": "2026-06-30",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 120.0,
+   "amount_per_share": 12.0,
+   "book_closure_from": "2026-10-06",
+   "book_closure_to": "2026-10-13",
+   "symbol": "GHNI",
+   "price": 1141.29
+  },
+  {
+   "announced": "2025-09-29",
+   "period_end": "2025-06-30",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 100.0,
+   "amount_per_share": 10.0,
+   "book_closure_from": "2025-10-17",
+   "book_closure_to": "2025-10-25",
+   "symbol": "GHNI",
+   "price": 1141.29
+  },
+  {
+   "announced": "2026-08-25",
+   "period_end": "2026-06-30",
+   "period_type": "HYR",
+   "kind": "cash",
+   "stage": "interim",
+   "percent": 70.0,
+   "amount_per_share": 7.0,
+   "book_closure_from": "2026-09-03",
+   "book_closure_to": "2026-09-04",
+   "symbol": "GLAXO",
+   "price": 332.53
+  },
+  {
+   "announced": "2026-03-26",
+   "period_end": "2025-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 120.0,
+   "amount_per_share": 12.0,
+   "book_closure_from": "2026-04-23",
+   "book_closure_to": "2026-04-30",
+   "symbol": "GLAXO",
+   "price": 332.53
+  },
+  {
+   "announced": "2025-08-26",
+   "period_end": "2025-06-30",
+   "period_type": "HYR",
+   "kind": "cash",
+   "stage": "interim",
+   "percent": 50.0,
+   "amount_per_share": 5.0,
+   "book_closure_from": "2025-09-09",
+   "book_closure_to": "2025-09-11",
+   "symbol": "GLAXO",
+   "price": 332.53
+  },
+  {
+   "announced": "2025-03-24",
+   "period_end": "2024-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 100.0,
+   "amount_per_share": 10.0,
+   "book_closure_from": "2025-04-22",
+   "book_closure_to": "2025-04-28",
+   "symbol": "GLAXO",
+   "price": 332.53
+  },
+  {
+   "announced": "2026-08-27",
+   "period_end": "2026-06-30",
+   "period_type": "HYR",
+   "kind": "cash",
+   "stage": "interim",
+   "percent": 100.0,
+   "amount_per_share": 10.0,
+   "book_closure_from": "2026-09-08",
+   "book_closure_to": "2026-09-09",
+   "symbol": "HALEON",
+   "price": 667.36
+  },
+  {
+   "announced": "2026-03-03",
+   "period_end": "2025-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 150.0,
+   "amount_per_share": 15.0,
+   "book_closure_from": "2026-04-22",
+   "book_closure_to": "2026-04-28",
+   "symbol": "HALEON",
+   "price": 667.36
+  },
+  {
+   "announced": "2025-10-27",
+   "period_end": "2025-09-30",
+   "period_type": "IIIQ",
+   "kind": "cash",
+   "stage": "interim",
+   "percent": 50.0,
+   "amount_per_share": 5.0,
+   "book_closure_from": "2025-11-06",
+   "book_closure_to": "2025-11-07",
+   "symbol": "HALEON",
+   "price": 667.36
+  },
+  {
+   "announced": "2025-08-26",
+   "period_end": "2025-06-30",
+   "period_type": "HYR",
+   "kind": "cash",
+   "stage": "interim",
+   "percent": 100.0,
+   "amount_per_share": 10.0,
+   "book_closure_from": "2025-09-04",
+   "book_closure_to": "2025-09-05",
+   "symbol": "HALEON",
+   "price": 667.36
+  },
+  {
+   "announced": "2025-02-06",
+   "period_end": "2024-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 150.0,
+   "amount_per_share": 15.0,
+   "book_closure_from": "2025-03-13",
+   "book_closure_to": "2025-03-20",
+   "symbol": "HALEON",
+   "price": 667.36
+  },
+  {
+   "announced": "2026-05-19",
+   "period_end": null,
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 90.0,
+   "amount_per_share": 9.0,
+   "book_closure_from": "2026-06-16",
+   "book_closure_to": "2026-06-29",
+   "symbol": "HCAR",
+   "price": 192.61
+  },
+  {
+   "announced": "2025-05-23",
+   "period_end": "2025-03-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 80.0,
+   "amount_per_share": 8.0,
+   "book_closure_from": "2025-06-12",
+   "book_closure_to": "2025-06-24",
+   "symbol": "HCAR",
+   "price": 192.61
+  },
+  {
+   "announced": "2026-04-07",
+   "period_end": "2025-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 500.0,
+   "amount_per_share": 50.0,
+   "book_closure_from": "2026-04-23",
+   "book_closure_to": "2026-04-30",
+   "symbol": "HINOON",
+   "price": 969.26
+  },
+  {
+   "announced": "2025-03-26",
+   "period_end": "2024-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 400.0,
+   "amount_per_share": 40.0,
+   "book_closure_from": "2025-04-22",
+   "book_closure_to": "2025-04-29",
+   "symbol": "HINOON",
+   "price": 969.26
   },
   {
    "announced": "2026-10-28",
@@ -916,7 +1150,7 @@
    "book_closure_from": "2026-11-10",
    "book_closure_to": "2026-11-12",
    "symbol": "HUBC",
-   "price": 211.28
+   "price": 209.96
   },
   {
    "announced": "2026-08-27",
@@ -929,7 +1163,7 @@
    "book_closure_from": "2026-10-13",
    "book_closure_to": "2026-10-20",
    "symbol": "HUBC",
-   "price": 211.28
+   "price": 209.96
   },
   {
    "announced": "2026-04-22",
@@ -942,7 +1176,7 @@
    "book_closure_from": "2026-05-06",
    "book_closure_to": "2026-05-08",
    "symbol": "HUBC",
-   "price": 211.28
+   "price": 209.96
   },
   {
    "announced": "2026-02-24",
@@ -955,7 +1189,7 @@
    "book_closure_from": "2025-03-09",
    "book_closure_to": "2025-03-11",
    "symbol": "HUBC",
-   "price": 211.28
+   "price": 209.96
   },
   {
    "announced": "2025-10-30",
@@ -968,7 +1202,7 @@
    "book_closure_from": "2025-11-12",
    "book_closure_to": "2025-11-14",
    "symbol": "HUBC",
-   "price": 211.28
+   "price": 209.96
   },
   {
    "announced": "2025-09-03",
@@ -981,7 +1215,7 @@
    "book_closure_from": "2025-10-08",
    "book_closure_to": "2025-10-15",
    "symbol": "HUBC",
-   "price": 211.28
+   "price": 209.96
   },
   {
    "announced": "2025-02-26",
@@ -994,7 +1228,7 @@
    "book_closure_from": "2025-03-11",
    "book_closure_to": "2025-03-13",
    "symbol": "HUBC",
-   "price": 211.28
+   "price": 209.96
   },
   {
    "announced": "2026-09-10",
@@ -1007,7 +1241,7 @@
    "book_closure_from": "2026-10-07",
    "book_closure_to": "2026-10-14",
    "symbol": "ILP",
-   "price": 102.4
+   "price": 102.73
   },
   {
    "announced": "2026-02-06",
@@ -1020,7 +1254,7 @@
    "book_closure_from": "2026-02-17",
    "book_closure_to": "2026-02-18",
    "symbol": "ILP",
-   "price": 102.4
+   "price": 102.73
   },
   {
    "announced": "2025-09-10",
@@ -1033,7 +1267,7 @@
    "book_closure_from": "2025-10-03",
    "book_closure_to": "2025-10-10",
    "symbol": "ILP",
-   "price": 102.4
+   "price": 102.73
   },
   {
    "announced": "2026-10-06",
@@ -1046,7 +1280,7 @@
    "book_closure_from": "2026-10-23",
    "book_closure_to": "2026-10-30",
    "symbol": "IMAGE",
-   "price": 22.19
+   "price": 21.84
   },
   {
    "announced": "2025-10-07",
@@ -1059,7 +1293,7 @@
    "book_closure_from": "2025-10-23",
    "book_closure_to": "2025-10-28",
    "symbol": "IMAGE",
-   "price": 22.19
+   "price": 21.84
   },
   {
    "announced": "2025-04-28",
@@ -1072,7 +1306,46 @@
    "book_closure_from": "2025-05-13",
    "book_closure_to": "2025-05-15",
    "symbol": "IMAGE",
-   "price": 22.19
+   "price": 21.84
+  },
+  {
+   "announced": "2026-08-21",
+   "period_end": "2026-06-30",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 50.0,
+   "amount_per_share": 5.0,
+   "book_closure_from": "2026-09-29",
+   "book_closure_to": "2026-10-07",
+   "symbol": "INIL",
+   "price": 144.66
+  },
+  {
+   "announced": "2026-01-29",
+   "period_end": "2025-12-31",
+   "period_type": "HYR",
+   "kind": "cash",
+   "stage": "interim",
+   "percent": 20.0,
+   "amount_per_share": 2.0,
+   "book_closure_from": "2026-02-10",
+   "book_closure_to": "2026-02-12",
+   "symbol": "INIL",
+   "price": 144.66
+  },
+  {
+   "announced": "2025-08-22",
+   "period_end": "2025-06-30",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 40.0,
+   "amount_per_share": 4.0,
+   "book_closure_from": "2025-09-18",
+   "book_closure_to": "2025-09-26",
+   "symbol": "INIL",
+   "price": 144.66
   },
   {
    "announced": "2026-08-20",
@@ -1085,7 +1358,7 @@
    "book_closure_from": "2026-09-29",
    "book_closure_to": "2026-10-05",
    "symbol": "ISL",
-   "price": 81.61
+   "price": 81.79
   },
   {
    "announced": "2026-01-27",
@@ -1098,7 +1371,7 @@
    "book_closure_from": "2026-02-10",
    "book_closure_to": "2026-02-12",
    "symbol": "ISL",
-   "price": 81.61
+   "price": 81.79
   },
   {
    "announced": "2025-08-20",
@@ -1111,7 +1384,7 @@
    "book_closure_from": "2025-09-17",
    "book_closure_to": "2025-09-24",
    "symbol": "ISL",
-   "price": 81.61
+   "price": 81.79
   },
   {
    "announced": "2026-09-15",
@@ -1124,7 +1397,7 @@
    "book_closure_from": "2026-09-30",
    "book_closure_to": "2026-10-17",
    "symbol": "JVDC",
-   "price": 136.4
+   "price": 133.94
   },
   {
    "announced": "2025-09-09",
@@ -1137,7 +1410,7 @@
    "book_closure_from": "2025-10-10",
    "book_closure_to": "2025-10-18",
    "symbol": "JVDC",
-   "price": 136.4
+   "price": 133.94
   },
   {
    "announced": "2025-08-08",
@@ -1150,7 +1423,7 @@
    "book_closure_from": "2025-10-10",
    "book_closure_to": "2025-10-16",
    "symbol": "KTML",
-   "price": 43.85
+   "price": 43.5
   },
   {
    "announced": "2026-08-04",
@@ -1163,7 +1436,7 @@
    "book_closure_from": "2026-09-19",
    "book_closure_to": "2026-09-25",
    "symbol": "LCI",
-   "price": 180.9
+   "price": 178.97
   },
   {
    "announced": "2026-01-27",
@@ -1176,7 +1449,7 @@
    "book_closure_from": "2026-02-09",
    "book_closure_to": "2026-02-11",
    "symbol": "LCI",
-   "price": 180.9
+   "price": 178.97
   },
   {
    "announced": "2025-08-01",
@@ -1189,7 +1462,7 @@
    "book_closure_from": "2025-09-20",
    "book_closure_to": "2025-09-26",
    "symbol": "LCI",
-   "price": 180.9
+   "price": 178.97
   },
   {
    "announced": "2025-01-28",
@@ -1202,7 +1475,7 @@
    "book_closure_from": "2025-02-10",
    "book_closure_to": "2025-02-12",
    "symbol": "LCI",
-   "price": 180.9
+   "price": 178.97
   },
   {
    "announced": "2026-08-10",
@@ -1215,7 +1488,7 @@
    "book_closure_from": "2026-09-18",
    "book_closure_to": "2026-09-25",
    "symbol": "LUCK",
-   "price": 418.9
+   "price": 419.3
   },
   {
    "announced": "2025-08-11",
@@ -1228,7 +1501,7 @@
    "book_closure_from": "2025-09-19",
    "book_closure_to": "2025-09-26",
    "symbol": "LUCK",
-   "price": 418.9
+   "price": 419.3
   },
   {
    "announced": "2026-08-07",
@@ -1241,7 +1514,7 @@
    "book_closure_from": "2026-09-22",
    "book_closure_to": "2026-09-25",
    "symbol": "MARI",
-   "price": 697.85
+   "price": 698.73
   },
   {
    "announced": "2026-01-26",
@@ -1254,7 +1527,7 @@
    "book_closure_from": "2026-02-03",
    "book_closure_to": "2026-02-05",
    "symbol": "MARI",
-   "price": 697.85
+   "price": 698.73
   },
   {
    "announced": "2025-08-11",
@@ -1267,7 +1540,7 @@
    "book_closure_from": "2025-09-22",
    "book_closure_to": "2025-09-26",
    "symbol": "MARI",
-   "price": 697.85
+   "price": 698.73
   },
   {
    "announced": "2026-10-22",
@@ -1280,7 +1553,7 @@
    "book_closure_from": "2026-11-04",
    "book_closure_to": "2026-11-05",
    "symbol": "MEBL",
-   "price": 541.2
+   "price": 540.88
   },
   {
    "announced": "2026-04-23",
@@ -1293,7 +1566,7 @@
    "book_closure_from": "2026-05-06",
    "book_closure_to": "2026-05-07",
    "symbol": "MEBL",
-   "price": 541.2
+   "price": 540.88
   },
   {
    "announced": "2026-02-09",
@@ -1306,7 +1579,7 @@
    "book_closure_from": "2026-03-25",
    "book_closure_to": "2026-03-27",
    "symbol": "MEBL",
-   "price": 541.2
+   "price": 540.88
   },
   {
    "announced": "2025-10-27",
@@ -1319,7 +1592,7 @@
    "book_closure_from": "2025-11-05",
    "book_closure_to": "2025-11-07",
    "symbol": "MEBL",
-   "price": 541.2
+   "price": 540.88
   },
   {
    "announced": "2025-08-13",
@@ -1332,7 +1605,7 @@
    "book_closure_from": "2025-08-27",
    "book_closure_to": "2025-08-28",
    "symbol": "MEBL",
-   "price": 541.2
+   "price": 540.88
   },
   {
    "announced": "2025-04-21",
@@ -1345,7 +1618,7 @@
    "book_closure_from": "2025-05-02",
    "book_closure_to": "2025-05-04",
    "symbol": "MEBL",
-   "price": 541.2
+   "price": 540.88
   },
   {
    "announced": "2025-02-13",
@@ -1358,7 +1631,7 @@
    "book_closure_from": "2025-03-24",
    "book_closure_to": "2025-03-27",
    "symbol": "MEBL",
-   "price": 541.2
+   "price": 540.88
   },
   {
    "announced": "2026-09-16",
@@ -1371,7 +1644,7 @@
    "book_closure_from": "2026-10-20",
    "book_closure_to": "2026-10-27",
    "symbol": "MTL",
-   "price": 295.72
+   "price": 293.85
   },
   {
    "announced": "2026-02-17",
@@ -1384,7 +1657,7 @@
    "book_closure_from": "2026-03-04",
    "book_closure_to": "2026-04-06",
    "symbol": "MTL",
-   "price": 295.72
+   "price": 293.85
   },
   {
    "announced": "2025-09-15",
@@ -1397,7 +1670,7 @@
    "book_closure_from": "2025-10-17",
    "book_closure_to": "2025-10-24",
    "symbol": "MTL",
-   "price": 295.72
+   "price": 293.85
   },
   {
    "announced": "2025-02-19",
@@ -1410,7 +1683,7 @@
    "book_closure_from": "2025-03-05",
    "book_closure_to": "2025-03-07",
    "symbol": "MTL",
-   "price": 295.72
+   "price": 293.85
   },
   {
    "announced": "2026-09-28",
@@ -1423,7 +1696,7 @@
    "book_closure_from": "2026-10-09",
    "book_closure_to": "2026-10-23",
    "symbol": "NCPL",
-   "price": 45.23
+   "price": 43.54
   },
   {
    "announced": "2026-04-28",
@@ -1436,7 +1709,7 @@
    "book_closure_from": "2026-05-11",
    "book_closure_to": "2026-05-12",
    "symbol": "NCPL",
-   "price": 45.23
+   "price": 43.54
   },
   {
    "announced": "2025-04-25",
@@ -1449,7 +1722,7 @@
    "book_closure_from": "2025-05-07",
    "book_closure_to": "2025-05-08",
    "symbol": "NCPL",
-   "price": 45.23
+   "price": 43.54
   },
   {
    "announced": "2024-11-13",
@@ -1462,7 +1735,7 @@
    "book_closure_from": "2024-11-25",
    "book_closure_to": "2024-11-26",
    "symbol": "NCPL",
-   "price": 45.23
+   "price": 43.54
   },
   {
    "announced": "2026-10-22",
@@ -1475,7 +1748,7 @@
    "book_closure_from": "2026-11-02",
    "book_closure_to": "2026-11-04",
    "symbol": "NESTLE",
-   "price": 7115.0
+   "price": 7090.01
   },
   {
    "announced": "2026-07-23",
@@ -1488,7 +1761,7 @@
    "book_closure_from": "2026-08-05",
    "book_closure_to": "2026-08-07",
    "symbol": "NESTLE",
-   "price": 7115.0
+   "price": 7090.01
   },
   {
    "announced": "2026-02-19",
@@ -1501,7 +1774,7 @@
    "book_closure_from": "2026-04-10",
    "book_closure_to": "2026-04-17",
    "symbol": "NESTLE",
-   "price": 7115.0
+   "price": 7090.01
   },
   {
    "announced": "2025-10-16",
@@ -1514,7 +1787,7 @@
    "book_closure_from": "2025-10-27",
    "book_closure_to": "2025-10-29",
    "symbol": "NESTLE",
-   "price": 7115.0
+   "price": 7090.01
   },
   {
    "announced": "2025-07-24",
@@ -1527,7 +1800,7 @@
    "book_closure_from": "2025-08-06",
    "book_closure_to": "2025-08-08",
    "symbol": "NESTLE",
-   "price": 7115.0
+   "price": 7090.01
   },
   {
    "announced": "2025-02-13",
@@ -1540,7 +1813,7 @@
    "book_closure_from": "2025-04-15",
    "book_closure_to": "2025-04-22",
    "symbol": "NESTLE",
-   "price": 7115.0
+   "price": 7090.01
   },
   {
    "announced": "2026-09-30",
@@ -1553,7 +1826,7 @@
    "book_closure_from": "2026-10-21",
    "book_closure_to": "2026-10-28",
    "symbol": "NML",
-   "price": 129.65
+   "price": 128.08
   },
   {
    "announced": "2025-09-30",
@@ -1566,7 +1839,7 @@
    "book_closure_from": "2025-10-21",
    "book_closure_to": "2025-10-28",
    "symbol": "NML",
-   "price": 129.65
+   "price": 128.08
   },
   {
    "announced": "2026-10-30",
@@ -1579,7 +1852,7 @@
    "book_closure_from": "2026-11-11",
    "book_closure_to": "2026-11-12",
    "symbol": "OGDC",
-   "price": 285.88
+   "price": 283.85
   },
   {
    "announced": "2026-09-08",
@@ -1592,7 +1865,7 @@
    "book_closure_from": "2026-10-09",
    "book_closure_to": "2026-10-16",
    "symbol": "OGDC",
-   "price": 285.88
+   "price": 283.85
   },
   {
    "announced": "2026-04-29",
@@ -1605,7 +1878,7 @@
    "book_closure_from": "2026-05-12",
    "book_closure_to": "2026-05-13",
    "symbol": "OGDC",
-   "price": 285.88
+   "price": 283.85
   },
   {
    "announced": "2026-02-23",
@@ -1618,7 +1891,7 @@
    "book_closure_from": "2026-03-07",
    "book_closure_to": "2026-03-09",
    "symbol": "OGDC",
-   "price": 285.88
+   "price": 283.85
   },
   {
    "announced": "2025-10-29",
@@ -1631,7 +1904,7 @@
    "book_closure_from": "2025-11-11",
    "book_closure_to": "2025-11-12",
    "symbol": "OGDC",
-   "price": 285.88
+   "price": 283.85
   },
   {
    "announced": "2025-09-23",
@@ -1644,7 +1917,7 @@
    "book_closure_from": "2025-10-23",
    "book_closure_to": "2025-10-24",
    "symbol": "OGDC",
-   "price": 285.88
+   "price": 283.85
   },
   {
    "announced": "2025-04-30",
@@ -1657,7 +1930,7 @@
    "book_closure_from": "2025-05-13",
    "book_closure_to": "2025-05-15",
    "symbol": "OGDC",
-   "price": 285.88
+   "price": 283.85
   },
   {
    "announced": "2025-09-29",
@@ -1670,7 +1943,7 @@
    "book_closure_from": "2025-10-21",
    "book_closure_to": "2025-10-28",
    "symbol": "PIOC",
-   "price": 270.0
+   "price": 268.22
   },
   {
    "announced": "2025-02-28",
@@ -1683,7 +1956,33 @@
    "book_closure_from": "2025-03-10",
    "book_closure_to": "2025-03-12",
    "symbol": "PIOC",
-   "price": 270.0
+   "price": 268.22
+  },
+  {
+   "announced": "2026-03-26",
+   "period_end": "2025-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 160.0,
+   "amount_per_share": 16.0,
+   "book_closure_from": "2026-04-23",
+   "book_closure_to": "2026-04-30",
+   "symbol": "PKGS",
+   "price": 625.35
+  },
+  {
+   "announced": "2025-03-26",
+   "period_end": "2024-12-31",
+   "period_type": "YR",
+   "kind": "cash",
+   "stage": "final",
+   "percent": 150.0,
+   "amount_per_share": 15.0,
+   "book_closure_from": "2025-04-23",
+   "book_closure_to": "2025-04-30",
+   "symbol": "PKGS",
+   "price": 625.35
   },
   {
    "announced": "2026-10-29",
@@ -1696,7 +1995,7 @@
    "book_closure_from": "2026-11-12",
    "book_closure_to": "2026-11-16",
    "symbol": "PPL",
-   "price": 206.89
+   "price": 204.92
   },
   {
    "announced": "2026-09-15",
@@ -1709,7 +2008,7 @@
    "book_closure_from": "2026-10-21",
    "book_closure_to": "2026-10-19",
    "symbol": "PPL",
-   "price": 206.89
+   "price": 204.92
   },
   {
    "announced": "2026-04-29",
@@ -1722,7 +2021,7 @@
    "book_closure_from": "2026-05-14",
    "book_closure_to": "2026-05-18",
    "symbol": "PPL",
-   "price": 206.89
+   "price": 204.92
   },
   {
    "announced": "2026-02-13",
@@ -1735,7 +2034,7 @@
    "book_closure_from": "2026-02-27",
    "book_closure_to": "2026-03-03",
    "symbol": "PPL",
-   "price": 206.89
+   "price": 204.92
   },
   {
    "announced": "2025-10-29",
@@ -1748,7 +2047,7 @@
    "book_closure_from": "2025-11-12",
    "book_closure_to": "2025-11-14",
    "symbol": "PPL",
-   "price": 206.89
+   "price": 204.92
   },
   {
    "announced": "2025-09-19",
@@ -1761,7 +2060,7 @@
    "book_closure_from": "2025-10-21",
    "book_closure_to": "2025-10-27",
    "symbol": "PPL",
-   "price": 206.89
+   "price": 204.92
   },
   {
    "announced": "2025-04-29",
@@ -1774,7 +2073,7 @@
    "book_closure_from": "2025-05-13",
    "book_closure_to": "2025-05-15",
    "symbol": "PPL",
-   "price": 206.89
+   "price": 204.92
   },
   {
    "announced": "2025-02-28",
@@ -1787,7 +2086,7 @@
    "book_closure_from": "2025-03-14",
    "book_closure_to": "2025-03-18",
    "symbol": "PPL",
-   "price": 206.89
+   "price": 204.92
   },
   {
    "announced": "2026-09-25",
@@ -1800,7 +2099,7 @@
    "book_closure_from": "2026-10-21",
    "book_closure_to": "2026-10-28",
    "symbol": "PSO",
-   "price": 355.65
+   "price": 353.08
   },
   {
    "announced": "2025-08-19",
@@ -1813,7 +2112,7 @@
    "book_closure_from": "2025-10-17",
    "book_closure_to": "2025-10-24",
    "symbol": "PSO",
-   "price": 355.65
+   "price": 353.08
   },
   {
    "announced": "2026-10-27",
@@ -1826,7 +2125,7 @@
    "book_closure_from": "2026-11-09",
    "book_closure_to": "2026-11-11",
    "symbol": "SAZEW",
-   "price": 1302.93
+   "price": 1259.48
   },
   {
    "announced": "2026-04-20",
@@ -1839,7 +2138,7 @@
    "book_closure_from": "2026-05-01",
    "book_closure_to": "2026-05-03",
    "symbol": "SAZEW",
-   "price": 1302.93
+   "price": 1259.48
   },
   {
    "announced": "2026-01-27",
@@ -1852,7 +2151,7 @@
    "book_closure_from": "2026-02-10",
    "book_closure_to": "2026-02-12",
    "symbol": "SAZEW",
-   "price": 1302.93
+   "price": 1259.48
   },
   {
    "announced": "2025-10-15",
@@ -1865,7 +2164,7 @@
    "book_closure_from": "2025-10-29",
    "book_closure_to": "2025-10-31",
    "symbol": "SAZEW",
-   "price": 1302.93
+   "price": 1259.48
   },
   {
    "announced": "2025-09-01",
@@ -1878,7 +2177,7 @@
    "book_closure_from": "2025-09-19",
    "book_closure_to": "2025-09-25",
    "symbol": "SAZEW",
-   "price": 1302.93
+   "price": 1259.48
   },
   {
    "announced": "2025-02-24",
@@ -1891,7 +2190,7 @@
    "book_closure_from": "2025-03-10",
    "book_closure_to": "2025-03-12",
    "symbol": "SAZEW",
-   "price": 1302.93
+   "price": 1259.48
   },
   {
    "announced": "2026-09-25",
@@ -1904,7 +2203,7 @@
    "book_closure_from": "2026-10-15",
    "book_closure_to": "2026-10-22",
    "symbol": "SEARL",
-   "price": 77.01
+   "price": 76.43
   },
   {
    "announced": "2026-09-15",
@@ -1917,7 +2216,7 @@
    "book_closure_from": "2026-10-16",
    "book_closure_to": "2026-10-24",
    "symbol": "SHFA",
-   "price": 437.97
+   "price": 436.43
   },
   {
    "announced": "2025-09-08",
@@ -1930,7 +2229,7 @@
    "book_closure_from": "2025-10-17",
    "book_closure_to": "2025-10-25",
    "symbol": "SHFA",
-   "price": 437.97
+   "price": 436.43
   },
   {
    "announced": "2026-11-06",
@@ -1943,7 +2242,7 @@
    "book_closure_from": "2026-11-20",
    "book_closure_to": "2026-11-27",
    "symbol": "SNGP",
-   "price": 86.45
+   "price": 85.15
   },
   {
    "announced": "2025-11-03",
@@ -1956,7 +2255,7 @@
    "book_closure_from": "2025-11-21",
    "book_closure_to": "2025-11-27",
    "symbol": "SNGP",
-   "price": 86.45
+   "price": 85.15
   },
   {
    "announced": "2025-04-28",
@@ -1969,7 +2268,7 @@
    "book_closure_from": "2025-05-15",
    "book_closure_to": "2025-05-22",
    "symbol": "SNGP",
-   "price": 86.45
+   "price": 85.15
   },
   {
    "announced": "2026-03-18",
@@ -1982,7 +2281,7 @@
    "book_closure_from": "2026-04-23",
    "book_closure_to": "2026-04-29",
    "symbol": "SRVI",
-   "price": 169.75
+   "price": 167.6
   },
   {
    "announced": "2025-03-26",
@@ -1995,7 +2294,7 @@
    "book_closure_from": "2025-04-22",
    "book_closure_to": "2025-04-28",
    "symbol": "SRVI",
-   "price": 169.75
+   "price": 167.6
   },
   {
    "announced": "2025-11-05",
@@ -2008,7 +2307,7 @@
    "book_closure_from": "2025-11-20",
    "book_closure_to": "2025-11-27",
    "symbol": "SSGC",
-   "price": 22.99
+   "price": 22.85
   },
   {
    "announced": "2026-10-06",
@@ -2021,7 +2320,7 @@
    "book_closure_from": "2026-10-22",
    "book_closure_to": "2026-10-28",
    "symbol": "SSOM",
-   "price": 595.0
+   "price": 643.55
   },
   {
    "announced": "2025-10-06",
@@ -2034,7 +2333,7 @@
    "book_closure_from": "2025-10-22",
    "book_closure_to": "2025-10-28",
    "symbol": "SSOM",
-   "price": 595.0
+   "price": 643.55
   },
   {
    "announced": "2026-04-07",
@@ -2047,7 +2346,7 @@
    "book_closure_from": "2026-05-04",
    "book_closure_to": "2026-05-11",
    "symbol": "SYS",
-   "price": 118.96
+   "price": 119.08
   },
   {
    "announced": "2025-03-24",
@@ -2060,7 +2359,46 @@
    "book_closure_from": "2025-04-22",
    "book_closure_to": "2025-04-28",
    "symbol": "SYS",
-   "price": 118.96
+   "price": 119.08
+  },
+  {
+   "announced": "2026-02-24",
+   "period_end": "2025-12-31",
+   "period_type": "HYR",
+   "kind": "cash",
+   "stage": "interim",
+   "percent": 50.0,
+   "amount_per_share": 5.0,
+   "book_closure_from": "2025-03-06",
+   "book_closure_to": "2025-03-09",
+   "symbol": "TGL",
+   "price": 187.64
+  },
+  {
+   "announced": "2025-04-25",
+   "period_end": "2025-03-31",
+   "period_type": "IIIQ",
+   "kind": "cash",
+   "stage": "interim",
+   "percent": 20.0,
+   "amount_per_share": 2.0,
+   "book_closure_from": "2025-05-09",
+   "book_closure_to": "2025-05-13",
+   "symbol": "TGL",
+   "price": 187.64
+  },
+  {
+   "announced": "2025-02-21",
+   "period_end": "2024-12-31",
+   "period_type": "HYR",
+   "kind": "cash",
+   "stage": "interim",
+   "percent": 20.0,
+   "amount_per_share": 2.0,
+   "book_closure_from": "2025-03-06",
+   "book_closure_to": "2025-03-10",
+   "symbol": "TGL",
+   "price": 187.64
   },
   {
    "announced": "2026-11-06",
@@ -2073,7 +2411,7 @@
    "book_closure_from": "2026-11-19",
    "book_closure_to": "2026-11-27",
    "symbol": "THCCL",
-   "price": 73.99
+   "price": 72.67
   },
   {
    "announced": "2025-02-03",
@@ -2086,7 +2424,7 @@
    "book_closure_from": "2025-02-10",
    "book_closure_to": "2025-02-12",
    "symbol": "THCCL",
-   "price": 73.99
+   "price": 72.67
   },
   {
    "announced": "2026-10-23",
@@ -2099,7 +2437,7 @@
    "book_closure_from": "2026-11-05",
    "book_closure_to": "2026-11-07",
    "symbol": "UPFL",
-   "price": 26498.99
+   "price": 26043.29
   },
   {
    "announced": "2026-08-27",
@@ -2112,7 +2450,7 @@
    "book_closure_from": "2026-09-08",
    "book_closure_to": null,
    "symbol": "UPFL",
-   "price": 26498.99
+   "price": 26043.29
   },
   {
    "announced": "2026-04-28",
@@ -2125,7 +2463,7 @@
    "book_closure_from": "2026-05-11",
    "book_closure_to": "2026-05-13",
    "symbol": "UPFL",
-   "price": 26498.99
+   "price": 26043.29
   },
   {
    "announced": "2026-02-24",
@@ -2138,7 +2476,7 @@
    "book_closure_from": "2026-04-18",
    "book_closure_to": "2026-04-22",
    "symbol": "UPFL",
-   "price": 26498.99
+   "price": 26043.29
   },
   {
    "announced": "2025-10-23",
@@ -2151,7 +2489,7 @@
    "book_closure_from": "2025-11-05",
    "book_closure_to": "2025-11-07",
    "symbol": "UPFL",
-   "price": 26498.99
+   "price": 26043.29
   },
   {
    "announced": "2025-08-20",
@@ -2164,7 +2502,7 @@
    "book_closure_from": "2025-09-03",
    "book_closure_to": "2025-09-05",
    "symbol": "UPFL",
-   "price": 26498.99
+   "price": 26043.29
   },
   {
    "announced": "2025-04-24",
@@ -2177,7 +2515,7 @@
    "book_closure_from": "2025-05-09",
    "book_closure_to": "2025-05-11",
    "symbol": "UPFL",
-   "price": 26498.99
+   "price": 26043.29
   },
   {
    "announced": "2025-03-03",
@@ -2190,7 +2528,7 @@
    "book_closure_from": "2025-04-18",
    "book_closure_to": "2025-04-22",
    "symbol": "UPFL",
-   "price": 26498.99
+   "price": 26043.29
   }
  ]
 }
